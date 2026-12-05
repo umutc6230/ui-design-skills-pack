@@ -1,6 +1,6 @@
 ---
 name: command-palette-ui
-description: Ctrl+K benzeri komut paleti, hızlı arama, shortcut chipleri ve klavye öncelikli etkileşim tasarımı üretir. Bu skill, kullanıcı hızlı komut, arama, launcher, AI tool manager veya klavye odaklı uygulamalarda kullanılır.
+description: Creates keyboard-first command palette and launcher interfaces inspired by Raycast, Spotlight, and VS Code. Use for fast search, quick actions, and shortcut-driven desktop tools. / Klavye odaklı hızlı arama, komut çalıştırma ve launcher masaüstü arayüzleri üretir.
 ---
 
 # Skill 04 — Command Palette UI

@@ -1,6 +1,6 @@
 ---
 name: minimal-sidebar-ui
-description: Sade sol menü, geniş boşluk, açık arka plan, ince çizgiler ve düşük görsel gürültü ile temiz masaüstü uygulaması üretir. Bu skill, kullanıcı iş uygulamaları, ayar panelleri, CRUD ekranları, küçük masaüstü yönetim araçları için kullanılır.
+description: Creates clean minimal left-sidebar desktop apps for CRUD tools, business panels, and internal utilities. Use when clarity, fast scanning, and low visual noise matter most. / CRUD uygulamaları, yönetim panelleri ve sade iş araçları için temiz sol menülü minimal masaüstü arayüzleri üretir.
 ---
 
 # Skill 03 — Minimal Sidebar UI

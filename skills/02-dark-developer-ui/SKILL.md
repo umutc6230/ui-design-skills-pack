@@ -1,6 +1,6 @@
 ---
 name: dark-developer-ui
-description: Koyu yüzeyler, kod editörü hissi, terminal paneli, dosya ağacı ve geliştirici odaklı yoğun bilgi düzeni üretir. Bu skill, kullanıcı kodlama araçları, terminal, repo yöneticisi, AI developer tool veya CLI wrapper yapılırken kullanılır.
+description: Creates high-contrast dark developer tool interfaces for IDEs, repo managers, log viewers, and CLI wrappers. Use when building dark-mode engineering tools, terminal-adjacent apps, or code utilities. / Kod araçları, terminaller, repo yöneticileri ve geliştirici yazılımları için yüksek kontrastlı koyu masaüstü arayüzleri üretir.
 ---
 
 # Skill 02 — Dark Developer UI

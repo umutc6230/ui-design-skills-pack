@@ -1,6 +1,6 @@
 ---
 name: fluent-windows-11-ui
-description: Windows 11 hissi veren mica/acrylic benzeri katmanlar, yuvarlatılmış köşeler, sakin derinlik ve yerel uygulama düzeni üretir. Bu skill, kullanıcı Windows’a doğal görünen VB.NET, WPF, WinUI veya Electron uygulamalarında kullanılır.
+description: Creates native-feeling Windows 11 Fluent Design interfaces with Mica/Acrylic surfaces, rounded controls, and Segoe UI hierarchy. Use for WinUI, WPF, Electron, or Tauri Windows apps. / Mica/Acrylic yüzeyler, yumuşak köşeler ve Windows 11 tasarım diliyle yerel hisli Fluent masaüstü arayüzleri üretir.
 ---
 
 # Skill 07 — Fluent Design / Windows 11 UI

@@ -1,0 +1,23 @@
+name: Validate Skills Pack
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate skills, manifests, and versions
+        run: npm test
+      - name: Dry-run installer for Claude and Codex
+        run: |
+          node scripts/install-apply.js --target claude --dry-run
+          node scripts/install-apply.js --target codex --skills 04,14,15 --dry-run
+          node scripts/install-apply.js --target antigravity --dry-run

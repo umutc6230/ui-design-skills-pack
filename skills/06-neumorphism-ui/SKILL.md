@@ -1,6 +1,6 @@
 ---
 name: neumorphism-ui
-description: Yumuşak kabartmalı yüzeyler, iç/dış gölgeler, düşük kontrastlı açık arka plan ve dokunsal butonlar üretir. Bu skill, kullanıcı kişisel araçlar, medya yöneticisi, küçük yardımcı uygulamalar ve sakin deneyimlerde kullanılır.
+description: Creates soft tactile neumorphic desktop interfaces with subtle dual shadows and calm monochrome surfaces. Use for media players, smart-home controllers, timers, or tactile utilities. / Yumuşak çift gölgeli, dokunsal ve sakin monokrom neumorphism masaüstü arayüzleri üretir.
 ---
 
 # Skill 06 — Neumorphism UI

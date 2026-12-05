@@ -1,22 +1,22 @@
 ---
 name: data-table-admin-ui
-description: Filtrelenebilir veri tablolari, arama, status badge, bulk action, pagination ve detay paneli olan yogun admin arayuzleri uretir.
+description: Creates dense high-efficiency data table admin interfaces with sorting, filtering, bulk actions, pagination, and detail drawers. Use for ERP, CRM, inventory, and back-office apps. / Sıralama, filtreleme, toplu işlem ve detay çekmecesi içeren yoğun veri tablolu yönetim arayüzleri üretir.
 ---
 
 # Skill 14 - Data Table Admin UI
 
-## Amac
+## Amaç
 Bu skill, liste yonetimi ve operasyonel admin ekranlari icin **Data Table Admin UI** standardi saglar. Hedef; cok sayida kaydi tarama, filtreleme, siralama, secme, toplu islem ve detay inceleme akisini hizli ve guvenilir hale getirmektir.
 
 Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 
-## Ne zaman kullanilmali?
+## Ne zaman kullanılmalı?
 - Repo cleaner, dosya analiz, abonelik listesi, kullanici yonetimi, stok/personel/CRM listeleri.
 - Kayit sayisi fazla, kolonlar cesitli ve bulk action gerekiyorsa.
 - Kullanici filtre, arama, siralama, secim ve detay paneli arasinda hizli calisacaksa.
 - Web/Electron, WinForms DataGridView, WPF DataGrid, Avalonia DataGrid veya PyQt table view hedefleniyorsa.
 
-## Gorsel kimlik
+## Görsel kimlik
 - **Atmosfer:** Operasyonel, okunabilir, yogun, hizli taranabilir.
 - **Kompozisyon:** Toolbar, filtre chipleri, tablo, bulk action bar, pagination, detail drawer.
 - **Bosluk:** Tablo satiri 40-52px; toolbar 48-64px.
@@ -36,6 +36,13 @@ Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 - `#F59E0B` - pending/warning
 - `#EF4444` - error/destructive
 
+
+### Renk kullanım kuralları
+- Ana yüzey ve ikincil yüzey arasında en az bir ton farkı koru; kart ve panel sınırları net okunsun.
+- Vurgu rengini yalnızca birincil CTA, aktif sekme/seçim ve odak halkası için kullan.
+- Başarı, uyarı ve hata renklerini metin + ikon birlikte kullanarak yalnızca renge bağımlı bırakma.
+- Tüm gövde metinlerinde en az WCAG AA (4.5:1), büyük başlıklarda en az 3:1 kontrast sağla.
+
 ## Tipografi
 - **Table text:** 12-14px
 - **Header:** 11-12px, uppercase veya semibold
@@ -43,7 +50,13 @@ Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 - **Toolbar:** 12-13px
 - **Numeric columns:** tabular nums veya monospace tercih edilebilir
 
-## Yerlesim sistemi
+
+### Hiyerarşi
+- Sayfa/pencere başlığı tek bakışta bağlamı vermeli; alt başlık veya açıklama ikincil renkte kalmalı.
+- Sayısal veriler ve hizalanmış değerler için `font-variant-numeric: tabular-nums` kullan.
+- Etiketler kısa (1-3 kelime), buton metinleri eylem fiiliyle başlamalı ("Kaydet", "Dışa Aktar", "Uygula").
+
+## Yerleşim sistemi
 1. Top toolbar: title, search, saved views, primary action.
 2. Filter row: dropdown filters, date range, active chips.
 3. Bulk action bar: selected count, export, archive, delete.
@@ -51,7 +64,13 @@ Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 5. Pagination/footer: count, page size, page controls.
 6. Detail drawer: selected row details and edit form.
 
-## Bilesenler
+
+### Responsive masaüstü davranışı
+- 1440px+ geniş ekranlarda tüm yardımcı paneller açık ve rahat nefes alan boşluklarla görünmeli.
+- 1024px-1366px dizüstü ekranlarda yan paneller daraltılabilir veya katlanabilir olmalı; yatay taşma oluşmamalı.
+- Minimum pencere boyutunda (ör. 900x600 veya kompakt araçlarda 280x220) birincil aksiyonlar erişilebilir kalmalı.
+
+## Bileşenler
 - Search input
 - Filter dropdown
 - Date range picker
@@ -66,7 +85,13 @@ Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 - Pagination control
 - Detail drawer
 
-## Tasarim tokenlari
+
+### Bileşen üretim kuralları
+- Her etkileşimli bileşen için `default`, `hover`, `active`, `focus-visible` ve `disabled` durumlarını tanımla.
+- Uzun işlemlerde anlık geri bildirim (loading spinner, progress veya skeleton) göster; arayüz donmuş gibi görünmesin.
+- Boş durum (empty state) ve hata durumu için kullanıcıyı yönlendiren kısa metin + kurtarma aksiyonu ekle.
+
+## CSS / Tasarım tokenları
 
 ```css
 :root {
@@ -86,7 +111,13 @@ Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 }
 ```
 
-## Etkilesim kurallari
+
+### Spacing standardı
+- 4px temel ızgara (4 / 8 / 12 / 16 / 24 / 32px) dışına çıkma.
+- İlişkili elemanlar arasında 6-8px, bileşen grupları arasında 12-16px, ana bölümler arasında 20-24px boşluk bırak.
+- Tıklanabilir kontrollerde minimum 28-32px yükseklik ve rahat iç dolgu (padding) kullan.
+
+## Etkileşim kuralları
 - Header click siralama yapmali; sort direction ikonla gorunmeli.
 - Checkbox secimi bulk action bar'i acmali.
 - Shift-click veya keyboard multi-select dusunulebilir.
@@ -110,7 +141,21 @@ Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 - Bulk action bar olmadan coklu secim sunmak.
 - Hata durumunda tum tabloyu bos gibi gostermek.
 
-## AI uretim promptu
+
+## Derinleştirme kontrol listesi
+- [ ] Renk kontrastı tüm tema ve durumlarda WCAG AA standardını karşılıyor mu?
+- [ ] Klavye ile gezinme (Tab, Enter, Esc, kısayollar) ve görünür focus halkası çalışıyor mu?
+- [ ] Boş, yükleniyor ve hata durumları tasarım diline uygun şekilde ele alındı mı?
+- [ ] Pencere yeniden boyutlandırıldığında metin kesilmesi veya taşma oluşuyor mu?
+- [ ] Tüm tokenlar tek merkezden (CSS variables / tema dosyası) yönetiliyor mu?
+
+## Uygulama iskeleti önerisi
+- `src/theme/tokens.css` (veya platform tema sözlüğü): renk, tipografi, radius, gölge ve spacing sabitleri.
+- `src/layout/AppShell.*`: ana pencere iskeleti, başlık çubuğu, yan panel ve içerik yerleşimi.
+- `src/components/*`: tekrar kullanılabilir buton, kart, girdi, durum rozeti ve modal/drawer bileşenleri.
+- `src/views/*`: bu stilin ana kullanım senaryosuna uygun ekranlar ve etkileşimli durum örnekleri.
+
+## AI üretim promptu
 
 ```text
 Data Table Admin UI stilinde yogun bir admin liste ekrani tasarla. Ust toolbar, arama, filtre dropdownlari, aktif filtre chipleri, checkbox'li tablo satirlari, sortable kolonlar, status badge'leri, inline actions menu, bulk action bar, pagination ve sag detay drawer olsun. Loading skeleton, empty state, error retry, selected state ve destructive confirmation durumlarini ekle.

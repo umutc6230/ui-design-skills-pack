@@ -1,6 +1,6 @@
 ---
 name: glassmorphism-dashboard
-description: Yarı saydam yüzeyler, arka plan bulanıklığı, yumuşak ışık ve yüzen kartlarla modern, sakin ve premium masaüstü dashboard arayüzleri üretir. Bu skill, kullanıcı yarı saydam cam kartlar, blur, pastel gradient ve premium dashboard hissi gerektiğinde kullanılır.
+description: Creates translucent frosted-glass desktop dashboards with subtle backdrop blur, soft light, and floating cards. Use when the user asks for glassmorphism, blurred cards, pastel gradients, or a calm premium dashboard. / Yarı saydam yüzeyler, arka plan bulanıklığı, yumuşak ışık ve yüzen kartlarla modern, sakin ve premium masaüstü dashboard arayüzleri üretir.
 ---
 
 # Skill 01 — Glassmorphism Dashboard

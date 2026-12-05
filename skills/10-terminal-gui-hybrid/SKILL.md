@@ -1,6 +1,6 @@
 ---
 name: terminal-gui-hybrid
-description: Grafiksel kontrollerle canlı terminal/log panelini birleştiren teknik ve güven veren masaüstü arayüzleri üretir. Bu skill, kullanıcı CLI aracı için masaüstü kabuk, sistem monitörü, installer, updater, log izleme veya repo otomasyonunda kullanılır.
+description: Creates hybrid desktop interfaces combining interactive GUI controls with live terminal output, command builders, and structured logs. Use for DevOps, automation, and CLI frontends. / Etkileşimli GUI kontrollerini canlı terminal çıktısı ve log akışıyla birleştiren hibrit masaüstü arayüzleri üretir.
 ---
 
 # Skill 10 — Terminal + GUI Hybrid

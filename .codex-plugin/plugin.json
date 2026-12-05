@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "description": "Desktop UI/UX design skills for Codex: 19 reusable style packs for AI-assisted desktop application design.",
   "author": {
-    "name": "palamut62",
-    "url": "https://github.com/palamut62"
+    "name": "Umut Çelik",
+    "url": "https://github.com/umutc6230"
   },
   "homepage": "https://desktop-ui-design-skills.vercel.app",
-  "repository": "https://github.com/palamut62/desktop-ui-design-skills-pack",
+  "repository": "https://github.com/umutc6230/ui-design-skills-pack",
   "license": "MIT",
   "keywords": [
     "codex",
@@ -24,7 +24,7 @@
     "displayName": "Desktop UI Design Skills",
     "shortDescription": "19 desktop UI/UX skills for Codex and AI coding agents.",
     "longDescription": "A portable skill pack for generating desktop application interfaces across Electron, Tauri, WinForms, WPF, WinUI, Avalonia, PyQt, and web-based desktop shells.",
-    "developerName": "palamut62",
+    "developerName": "Umut Çelik",
     "category": "Coding",
     "capabilities": [
       "Read",
@@ -32,7 +32,12 @@
     ],
     "websiteURL": "https://desktop-ui-design-skills.vercel.app",
     "brandColor": "#4F46E5",
-    "screenshots": [],
+    "screenshots": [
+      "docs/screenshots/playground-overview.png",
+      "docs/screenshots/glassmorphism-dashboard.png",
+      "docs/screenshots/dark-developer-ui.png",
+      "docs/screenshots/ai-chat-tool-panel.png"
+    ],
     "defaultPrompt": [
       "Choose the closest desktop UI design skill before generating screens.",
       "Follow the selected skill's token, layout, component state, accessibility, and acceptance criteria.",

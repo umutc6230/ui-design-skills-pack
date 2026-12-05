@@ -1,6 +1,6 @@
 ---
 name: split-panel-workspace
-description: Sol dosya ağacı, sekmeli ana editör, sağ detay/önizleme paneli ve üretkenlik odaklı çalışma alanı üretir. Bu skill, kullanıcı not alma, dosya düzenleme, markdown editör, kural/skill yöneticisi ve proje workspace ekranlarında kullanılır.
+description: Creates multi-pane resizable split workspaces for editors, diff viewers, mail clients, and inspection tools. Use when users compare, edit, or browse side by side. / Yan yana düzenleme, karşılaştırma ve inceleme araçları için bölünebilir çok panelli masaüstü çalışma alanları üretir.
 ---
 
 # Skill 08 — Split Panel Workspace

@@ -1,6 +1,6 @@
 ---
 name: card-dashboard-ui
-description: Modüler kartlar, KPI alanları, grafikler, tablolar ve filtrelerle düzenli dashboard ekranları üretir. Bu skill, kullanıcı analitik, bütçe, abonelik, satış, proje takip gibi veri kartları yoğun ekranlarda kullanılır.
+description: Creates modular KPI and widget card dashboards with balanced grids and clear visual hierarchy. Use for analytics, monitoring, finance, or overview screens. / Analitik, izleme ve özet ekranları için modüler kart tabanlı masaüstü dashboard arayüzleri üretir.
 ---
 
 # Skill 05 — Card Dashboard UI

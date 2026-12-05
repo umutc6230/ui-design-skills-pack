@@ -1,6 +1,6 @@
 ---
 name: kanban-board-ui
-description: Sürükle-bırak kolonlar, görev kartları, etiketler, avatarlar, tarih ve durum bilgisiyle kanban panosu üretir. Bu skill, kullanıcı görev yönetimi, proje takip, sprint planlama, AI agent workflow ve yapılacaklar uygulamalarında kullanılır.
+description: Creates column-based Kanban boards with draggable task cards, status lanes, filters, and quick-edit drawers. Use for project management, issue trackers, and workflow apps. / Proje yönetimi, görev takibi ve iş akışı uygulamaları için sütun tabanlı Kanban panosu arayüzleri üretir.
 ---
 
 # Skill 09 — Kanban Board UI

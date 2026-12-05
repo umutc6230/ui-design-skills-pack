@@ -1,6 +1,9 @@
----
-name: glassmorphism-dashboard
-description: Yarı saydam yüzeyler, arka plan bulanıklığı, yumuşak ışık ve yüzen kartlarla modern, sakin ve premium masaüstü dashboard arayüzleri üretir. Bu skill, kullanıcı yarı saydam cam kartlar, blur, pastel gradient ve premium dashboard hissi gerektiğinde kullanılır.
+# Desktop UI Design Skills Pack - All Skills
+
+This file bundles all 19 skills from `./skills/` into a single Markdown document for context-only AI workflows.
+
+Generated automatically by `node scripts/sync-all-skills.js`.
+
 ---
 
 # Skill 01 — Glassmorphism Dashboard
@@ -190,11 +193,6 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
-
-
----
-name: dark-developer-ui
-description: Koyu yüzeyler, kod editörü hissi, terminal paneli, dosya ağacı ve geliştirici odaklı yoğun bilgi düzeni üretir. Bu skill, kullanıcı kodlama araçları, terminal, repo yöneticisi, AI developer tool veya CLI wrapper yapılırken kullanılır.
 ---
 
 # Skill 02 — Dark Developer UI
@@ -385,11 +383,6 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
-
-
----
-name: minimal-sidebar-ui
-description: Sade sol menü, geniş boşluk, açık arka plan, ince çizgiler ve düşük görsel gürültü ile temiz masaüstü uygulaması üretir. Bu skill, kullanıcı iş uygulamaları, ayar panelleri, CRUD ekranları, küçük masaüstü yönetim araçları için kullanılır.
 ---
 
 # Skill 03 — Minimal Sidebar UI
@@ -581,11 +574,6 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
-
-
----
-name: command-palette-ui
-description: Ctrl+K benzeri komut paleti, hızlı arama, shortcut chipleri ve klavye öncelikli etkileşim tasarımı üretir. Bu skill, kullanıcı hızlı komut, arama, launcher, AI tool manager veya klavye odaklı uygulamalarda kullanılır.
 ---
 
 # Skill 04 — Command Palette UI
@@ -777,11 +765,6 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
-
-
----
-name: card-dashboard-ui
-description: Modüler kartlar, KPI alanları, grafikler, tablolar ve filtrelerle düzenli dashboard ekranları üretir. Bu skill, kullanıcı analitik, bütçe, abonelik, satış, proje takip gibi veri kartları yoğun ekranlarda kullanılır.
 ---
 
 # Skill 05 — Card Dashboard UI
@@ -973,11 +956,6 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
-
-
----
-name: neumorphism-ui
-description: Yumuşak kabartmalı yüzeyler, iç/dış gölgeler, düşük kontrastlı açık arka plan ve dokunsal butonlar üretir. Bu skill, kullanıcı kişisel araçlar, medya yöneticisi, küçük yardımcı uygulamalar ve sakin deneyimlerde kullanılır.
 ---
 
 # Skill 06 — Neumorphism UI
@@ -1168,11 +1146,6 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
-
-
----
-name: fluent-windows-11-ui
-description: Windows 11 hissi veren mica/acrylic benzeri katmanlar, yuvarlatılmış köşeler, sakin derinlik ve yerel uygulama düzeni üretir. Bu skill, kullanıcı Windows’a doğal görünen VB.NET, WPF, WinUI veya Electron uygulamalarında kullanılır.
 ---
 
 # Skill 07 — Fluent Design / Windows 11 UI
@@ -1365,11 +1338,6 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
-
-
----
-name: split-panel-workspace
-description: Sol dosya ağacı, sekmeli ana editör, sağ detay/önizleme paneli ve üretkenlik odaklı çalışma alanı üretir. Bu skill, kullanıcı not alma, dosya düzenleme, markdown editör, kural/skill yöneticisi ve proje workspace ekranlarında kullanılır.
 ---
 
 # Skill 08 — Split Panel Workspace
@@ -1561,11 +1529,6 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
-
-
----
-name: kanban-board-ui
-description: Sürükle-bırak kolonlar, görev kartları, etiketler, avatarlar, tarih ve durum bilgisiyle kanban panosu üretir. Bu skill, kullanıcı görev yönetimi, proje takip, sprint planlama, AI agent workflow ve yapılacaklar uygulamalarında kullanılır.
 ---
 
 # Skill 09 — Kanban Board UI
@@ -1758,11 +1721,6 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
-
-
----
-name: terminal-gui-hybrid
-description: Grafiksel kontrollerle canlı terminal/log panelini birleştiren teknik ve güven veren masaüstü arayüzleri üretir. Bu skill, kullanıcı CLI aracı için masaüstü kabuk, sistem monitörü, installer, updater, log izleme veya repo otomasyonunda kullanılır.
 ---
 
 # Skill 10 — Terminal + GUI Hybrid
@@ -1954,27 +1912,22 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
-
-
----
-name: floating-tool-window
-description: Her zaman ustte duran, koseye sabitlenebilen, kompakt ama islevsel mini masaustu arac pencereleri tasarlar. OCR capture, clipboard manager, quick launcher, color picker, screenshot tool ve hizli not panelleri icin kullanilir.
 ---
 
 # Skill 11 - Floating Tool Window
 
-## Amac
+## Amaç
 Bu skill, masaustu uygulamalarinda **Floating Tool Window** stilini tutarli sekilde uretmek icin kullanilir. Hedef; ana uygulama alanini kaplamadan kullaniciya hizli araclar, mikro formlar, anlik durumlar ve tek tiklik aksiyonlar sunan kompakt pencereler tasarlamaktir.
 
 Bu stil HTML oyun alanindaki `Floating Tool Window` tasarimina karsilik gelir.
 
-## Ne zaman kullanilmali?
+## Ne zaman kullanılmalı?
 - OCR capture, clipboard manager, screenshot tool, color picker, quick launcher veya ekran ustu mini yardimci araclarda.
 - Kullanici ana is akisini bozmadan hizli ayar, yakalama, kopyalama, pinleme veya calistirma aksiyonu yapacaksa.
 - Uygulama her zaman ustte, ekran kosesinde, system tray yakininda veya secili alan ustunde calisacaksa.
 - Electron, Tauri, WPF, WinUI, Avalonia, PyQt veya WinForms ile kucuk yardimci masaustu araci uretilirken.
 
-## Gorsel kimlik
+## Görsel kimlik
 - **Atmosfer:** Kompakt, hizli, araca odakli, hafif ve her zaman erisilebilir.
 - **Kompozisyon:** Baslik/drag alani, mikro kontrol grubu, durum satiri ve birincil aksiyon alani.
 - **Boyut:** Varsayilan genislik 220-360px; yukseklik 180-420px araliginda kalmali.
@@ -1994,6 +1947,13 @@ Bu stil HTML oyun alanindaki `Floating Tool Window` tasarimina karsilik gelir.
 - `#F59E0B` - uyari
 - `#EF4444` - kritik
 
+
+### Renk kullanım kuralları
+- Ana yüzey ve ikincil yüzey arasında en az bir ton farkı koru; kart ve panel sınırları net okunsun.
+- Vurgu rengini yalnızca birincil CTA, aktif sekme/seçim ve odak halkası için kullan.
+- Başarı, uyarı ve hata renklerini metin + ikon birlikte kullanarak yalnızca renge bağımlı bırakma.
+- Tüm gövde metinlerinde en az WCAG AA (4.5:1), büyük başlıklarda en az 3:1 kontrast sağla.
+
 ## Tipografi
 - **Ana font:** Inter, Segoe UI, system-ui
 - **Baslik:** 12-14px, 700 weight
@@ -2001,14 +1961,26 @@ Bu stil HTML oyun alanindaki `Floating Tool Window` tasarimina karsilik gelir.
 - **Mikro metin:** 9-10px, 600 weight
 - **Kod/path/kisayol:** JetBrains Mono veya SF Mono, 10-11px
 
-## Yerlesim sistemi
+
+### Hiyerarşi
+- Sayfa/pencere başlığı tek bakışta bağlamı vermeli; alt başlık veya açıklama ikincil renkte kalmalı.
+- Sayısal veriler ve hizalanmış değerler için `font-variant-numeric: tabular-nums` kullan.
+- Etiketler kısa (1-3 kelime), buton metinleri eylem fiiliyle başlamalı ("Kaydet", "Dışa Aktar", "Uygula").
+
+## Yerleşim sistemi
 1. Ust drag bar: ikon, kisa baslik, pin/close/minimize aksiyonlari.
 2. Hizli durum satiri: aktif mod, secili kaynak, baglanti veya izin durumu.
 3. Mikro form: input, select, toggle, slider veya segmented mode.
 4. Preview alani: yakalanan metin, pano icerigi, renk swatch veya son sonuc.
 5. Aksiyon satiri: primary button + secondary icon buttons.
 
-## Bilesenler
+
+### Responsive masaüstü davranışı
+- 1440px+ geniş ekranlarda tüm yardımcı paneller açık ve rahat nefes alan boşluklarla görünmeli.
+- 1024px-1366px dizüstü ekranlarda yan paneller daraltılabilir veya katlanabilir olmalı; yatay taşma oluşmamalı.
+- Minimum pencere boyutunda (ör. 900x600 veya kompakt araçlarda 280x220) birincil aksiyonlar erişilebilir kalmalı.
+
+## Bileşenler
 - Floating shell
 - Drag handle / title bar
 - Pin toggle
@@ -2022,7 +1994,13 @@ Bu stil HTML oyun alanindaki `Floating Tool Window` tasarimina karsilik gelir.
 - Progress strip
 - Toast / copied state
 
-## Tasarim tokenlari
+
+### Bileşen üretim kuralları
+- Her etkileşimli bileşen için `default`, `hover`, `active`, `focus-visible` ve `disabled` durumlarını tanımla.
+- Uzun işlemlerde anlık geri bildirim (loading spinner, progress veya skeleton) göster; arayüz donmuş gibi görünmesin.
+- Boş durum (empty state) ve hata durumu için kullanıcıyı yönlendiren kısa metin + kurtarma aksiyonu ekle.
+
+## CSS / Tasarım tokenları
 
 ```css
 :root {
@@ -2053,7 +2031,13 @@ Bu stil HTML oyun alanindaki `Floating Tool Window` tasarimina karsilik gelir.
 }
 ```
 
-## Etkilesim kurallari
+
+### Spacing standardı
+- 4px temel ızgara (4 / 8 / 12 / 16 / 24 / 32px) dışına çıkma.
+- İlişkili elemanlar arasında 6-8px, bileşen grupları arasında 12-16px, ana bölümler arasında 20-24px boşluk bırak.
+- Tıklanabilir kontrollerde minimum 28-32px yükseklik ve rahat iç dolgu (padding) kullan.
+
+## Etkileşim kuralları
 - Pencere drag edilebilir olmali; drag alani input/button ile karismamali.
 - Pin state acikca gorunmeli; pinned olmayan pencere focus kaybinda otomatik kuculebilir.
 - Kapatma ve minimize aksiyonlari cok kucuk hedef olmamali; minimum 28x28px tiklama alani saglanmali.
@@ -2076,7 +2060,21 @@ Bu stil HTML oyun alanindaki `Floating Tool Window` tasarimina karsilik gelir.
 - Pencereyi kapatma/minimize kontrollerinden mahrum birakma.
 - Ana uygulama uzerinde kalici olarak onemli icerigi kapatma.
 
-## AI uretim promptu
+
+## Derinleştirme kontrol listesi
+- [ ] Renk kontrastı tüm tema ve durumlarda WCAG AA standardını karşılıyor mu?
+- [ ] Klavye ile gezinme (Tab, Enter, Esc, kısayollar) ve görünür focus halkası çalışıyor mu?
+- [ ] Boş, yükleniyor ve hata durumları tasarım diline uygun şekilde ele alındı mı?
+- [ ] Pencere yeniden boyutlandırıldığında metin kesilmesi veya taşma oluşuyor mu?
+- [ ] Tüm tokenlar tek merkezden (CSS variables / tema dosyası) yönetiliyor mu?
+
+## Uygulama iskeleti önerisi
+- `src/theme/tokens.css` (veya platform tema sözlüğü): renk, tipografi, radius, gölge ve spacing sabitleri.
+- `src/layout/AppShell.*`: ana pencere iskeleti, başlık çubuğu, yan panel ve içerik yerleşimi.
+- `src/components/*`: tekrar kullanılabilir buton, kart, girdi, durum rozeti ve modal/drawer bileşenleri.
+- `src/views/*`: bu stilin ana kullanım senaryosuna uygun ekranlar ve etkileşimli durum örnekleri.
+
+## AI üretim promptu
 
 ```text
 Floating Tool Window stilinde kompakt bir masaustu arac penceresi tasarla. 280-340px genisliginde, her zaman ustte durabilen, drag bar, pin toggle, mini input/select/toggle kontrolleri, preview alani, status pill ve birincil aksiyon butonu olsun. Kucuk alanda okunabilirlik, klavye kisayolu, tooltip ve focus state zorunlu olsun. Tasarim tokenlarini bg, surface, border, text, primary, radius, shadow ve spacing olarak merkezi tanimla.
@@ -2089,27 +2087,22 @@ Floating Tool Window stilinde kompakt bir masaustu arac penceresi tasarla. 280-3
 - Icon-only aksiyonlarda tooltip/accessibility dusunulmus.
 - 1366x768 ekranda pencere ana icerigi gereksiz kapatmiyor.
 
-
-
----
-name: workspace-ui
-description: Dosya agaci, sekmeler, editor/detail alani, inspector paneli ve alt log/status paneli olan yogun masaustu calisma alani arayuzleri uretir. Codex, Claude Code, OpenCode, kural yoneticisi ve proje editorleri icin kullanilir.
 ---
 
 # Skill 12 - Workspace UI
 
-## Amac
+## Amaç
 Bu skill, kompleks is akislari icin **Workspace UI** tasarlamakta kullanilir. Hedef; dosya/proje navigasyonu, acik sekmeler, duzenleme alani, ayar/inspector paneli, terminal/log ve status bar gibi bolgeleri tutarli bir masaustu calisma ortamina yerlestirmektir.
 
 Bu stil HTML oyun alanindaki `Workspace UI` tasarimina karsilik gelir.
 
-## Ne zaman kullanilmali?
+## Ne zaman kullanılmalı?
 - Codex, Claude Code, OpenCode veya agent kurallari yoneten uygulamalar.
 - Proje, dosya, prompt, skill, plugin veya konfigurasyon editorleri.
 - Kullanici ayni anda gezinme, duzenleme, onizleme, terminal/log ve ayar paneli gorecekse.
 - VS Code benzeri ama daha urune ozel bir workbench deneyimi isteniyorsa.
 
-## Gorsel kimlik
+## Görsel kimlik
 - **Atmosfer:** Uretkenlik odakli, yogun ama kontrollu, profesyonel calisma ortami.
 - **Kompozisyon:** Activity/navigation, file tree, tabbed editor, inspector, bottom panel, status bar.
 - **Bosluk:** Yogun UI icin 4/8px grid; kart dashboard gibi genis bosluklardan kacin.
@@ -2128,6 +2121,13 @@ Bu stil HTML oyun alanindaki `Workspace UI` tasarimina karsilik gelir.
 - `#E5E7EB` - text
 - `#94A3B8` - muted
 
+
+### Renk kullanım kuralları
+- Ana yüzey ve ikincil yüzey arasında en az bir ton farkı koru; kart ve panel sınırları net okunsun.
+- Vurgu rengini yalnızca birincil CTA, aktif sekme/seçim ve odak halkası için kullan.
+- Başarı, uyarı ve hata renklerini metin + ikon birlikte kullanarak yalnızca renge bağımlı bırakma.
+- Tüm gövde metinlerinde en az WCAG AA (4.5:1), büyük başlıklarda en az 3:1 kontrast sağla.
+
 ## Tipografi
 - **UI:** Inter, Segoe UI, system-ui
 - **Kod/path:** JetBrains Mono, Fira Code, SF Mono
@@ -2135,7 +2135,13 @@ Bu stil HTML oyun alanindaki `Workspace UI` tasarimina karsilik gelir.
 - **Panel label:** 10-11px, uppercase, 700
 - **Editor/log:** 12-13px monospace
 
-## Yerlesim sistemi
+
+### Hiyerarşi
+- Sayfa/pencere başlığı tek bakışta bağlamı vermeli; alt başlık veya açıklama ikincil renkte kalmalı.
+- Sayısal veriler ve hizalanmış değerler için `font-variant-numeric: tabular-nums` kullan.
+- Etiketler kısa (1-3 kelime), buton metinleri eylem fiiliyle başlamalı ("Kaydet", "Dışa Aktar", "Uygula").
+
+## Yerleşim sistemi
 1. Activity rail: 48-56px icon navigation.
 2. Explorer/sidebar: 220-280px file/project tree.
 3. Editor tabs: 32-40px yukseklik, dirty state ve close icon.
@@ -2144,7 +2150,13 @@ Bu stil HTML oyun alanindaki `Workspace UI` tasarimina karsilik gelir.
 6. Bottom panel: terminal, output, problems, event log tabs.
 7. Status bar: branch, errors, sync, model, workspace path.
 
-## Bilesenler
+
+### Responsive masaüstü davranışı
+- 1440px+ geniş ekranlarda tüm yardımcı paneller açık ve rahat nefes alan boşluklarla görünmeli.
+- 1024px-1366px dizüstü ekranlarda yan paneller daraltılabilir veya katlanabilir olmalı; yatay taşma oluşmamalı.
+- Minimum pencere boyutunda (ör. 900x600 veya kompakt araçlarda 280x220) birincil aksiyonlar erişilebilir kalmalı.
+
+## Bileşenler
 - Activity rail item
 - File tree item
 - Editor tab
@@ -2158,7 +2170,13 @@ Bu stil HTML oyun alanindaki `Workspace UI` tasarimina karsilik gelir.
 - Dirty state badge
 - Empty editor state
 
-## Tasarim tokenlari
+
+### Bileşen üretim kuralları
+- Her etkileşimli bileşen için `default`, `hover`, `active`, `focus-visible` ve `disabled` durumlarını tanımla.
+- Uzun işlemlerde anlık geri bildirim (loading spinner, progress veya skeleton) göster; arayüz donmuş gibi görünmesin.
+- Boş durum (empty state) ve hata durumu için kullanıcıyı yönlendiren kısa metin + kurtarma aksiyonu ekle.
+
+## CSS / Tasarım tokenları
 
 ```css
 :root {
@@ -2186,7 +2204,13 @@ Bu stil HTML oyun alanindaki `Workspace UI` tasarimina karsilik gelir.
 }
 ```
 
-## Etkilesim kurallari
+
+### Spacing standardı
+- 4px temel ızgara (4 / 8 / 12 / 16 / 24 / 32px) dışına çıkma.
+- İlişkili elemanlar arasında 6-8px, bileşen grupları arasında 12-16px, ana bölümler arasında 20-24px boşluk bırak.
+- Tıklanabilir kontrollerde minimum 28-32px yükseklik ve rahat iç dolgu (padding) kullan.
+
+## Etkileşim kuralları
 - Paneller resize edilebilir olmali; min/default/max genislikler tanimlanmali.
 - Sekmeler klavye ile gezilebilir, kapanabilir ve dirty state kaybolmadan gorunmelidir.
 - Dosya agacinda secili, hover, focus, expanded ve modified durumlari ayri gorunmeli.
@@ -2209,7 +2233,21 @@ Bu stil HTML oyun alanindaki `Workspace UI` tasarimina karsilik gelir.
 - Dosya agacinda cok buyuk satir yuksekligi kullanma.
 - Kaydedilmemis degisiklikleri yalnizca renk ile belirtme.
 
-## AI uretim promptu
+
+## Derinleştirme kontrol listesi
+- [ ] Renk kontrastı tüm tema ve durumlarda WCAG AA standardını karşılıyor mu?
+- [ ] Klavye ile gezinme (Tab, Enter, Esc, kısayollar) ve görünür focus halkası çalışıyor mu?
+- [ ] Boş, yükleniyor ve hata durumları tasarım diline uygun şekilde ele alındı mı?
+- [ ] Pencere yeniden boyutlandırıldığında metin kesilmesi veya taşma oluşuyor mu?
+- [ ] Tüm tokenlar tek merkezden (CSS variables / tema dosyası) yönetiliyor mu?
+
+## Uygulama iskeleti önerisi
+- `src/theme/tokens.css` (veya platform tema sözlüğü): renk, tipografi, radius, gölge ve spacing sabitleri.
+- `src/layout/AppShell.*`: ana pencere iskeleti, başlık çubuğu, yan panel ve içerik yerleşimi.
+- `src/components/*`: tekrar kullanılabilir buton, kart, girdi, durum rozeti ve modal/drawer bileşenleri.
+- `src/views/*`: bu stilin ana kullanım senaryosuna uygun ekranlar ve etkileşimli durum örnekleri.
+
+## AI üretim promptu
 
 ```text
 Workspace UI stilinde yogun bir masaustu calisma alani tasarla. Solda activity rail ve file tree, ortada tabbed editor/detail alani, sagda inspector/settings paneli, altta terminal-output-problems paneli ve en altta status bar olsun. Panel resize, tab dirty state, empty state, error state, keyboard navigation ve command palette trigger desteklensin. Tokenlar dark shell, panel, border, text, muted, primary, row height, radius ve spacing olarak merkezi tanimlansin.
@@ -2222,28 +2260,22 @@ Workspace UI stilinde yogun bir masaustu calisma alani tasarla. Solda activity r
 - Klavye/focus akisi workbench icinde kesintisiz.
 - 1366x768 ve 1920x1080 masaustu ekranlarda yogunluk bozulmuyor.
 
-
-
-
----
-name: settings-first-ui
-description: API anahtari, model secimi, guvenlik, entegrasyon, faturalandirma ve hassas konfigurasyon formlarina odaklanan ayar merkezli masaustu arayuzleri uretir.
 ---
 
 # Skill 13 - Settings-First UI
 
-## Amac
+## Amaç
 Bu skill, kullanicinin ana gorevinin konfigurasyon yapmak oldugu uygulamalar icin **Settings-First UI** tasarlar. Hedef; karmasik ayarlari guvenli, gruplanmis, dogrulanabilir ve geri alinabilir bicimde sunmaktir.
 
 Bu stil HTML oyun alanindaki `Settings-First UI` tasarimina karsilik gelir.
 
-## Ne zaman kullanilmali?
+## Ne zaman kullanılmalı?
 - OpenRouter, DeepSeek, NVIDIA, GitHub, SMTP, veritabani veya SaaS entegrasyon ayarlari.
 - API key, secret, token, model, quota, billing, proxy, endpoint, permission ve workspace ayarlari.
 - Kullanici kaydetmeden once test, dogrulama, maskeleme ve reset ihtiyaci duyacaksa.
 - Masaustu admin paneli veya agent configuration manager yapilirken.
 
-## Gorsel kimlik
+## Görsel kimlik
 - **Atmosfer:** Guven veren, sakin, kontrollu, ayar odakli.
 - **Kompozisyon:** Sol kategori listesi, sag ayar gruplari, sticky save bar.
 - **Bosluk:** Form gruplari arasinda 20-28px, satir icinde 8-12px.
@@ -2262,6 +2294,13 @@ Bu stil HTML oyun alanindaki `Settings-First UI` tasarimina karsilik gelir.
 - `#F59E0B` - warning
 - `#EF4444` - invalid/destructive
 
+
+### Renk kullanım kuralları
+- Ana yüzey ve ikincil yüzey arasında en az bir ton farkı koru; kart ve panel sınırları net okunsun.
+- Vurgu rengini yalnızca birincil CTA, aktif sekme/seçim ve odak halkası için kullan.
+- Başarı, uyarı ve hata renklerini metin + ikon birlikte kullanarak yalnızca renge bağımlı bırakma.
+- Tüm gövde metinlerinde en az WCAG AA (4.5:1), büyük başlıklarda en az 3:1 kontrast sağla.
+
 ## Tipografi
 - **Ana font:** Inter, Segoe UI, system-ui
 - **Sayfa basligi:** 20-24px, 700
@@ -2270,7 +2309,13 @@ Bu stil HTML oyun alanindaki `Settings-First UI` tasarimina karsilik gelir.
 - **Aciklama:** 11-12px, 400-500
 - **Secret/code:** monospace, 12px
 
-## Yerlesim sistemi
+
+### Hiyerarşi
+- Sayfa/pencere başlığı tek bakışta bağlamı vermeli; alt başlık veya açıklama ikincil renkte kalmalı.
+- Sayısal veriler ve hizalanmış değerler için `font-variant-numeric: tabular-nums` kullan.
+- Etiketler kısa (1-3 kelime), buton metinleri eylem fiiliyle başlamalı ("Kaydet", "Dışa Aktar", "Uygula").
+
+## Yerleşim sistemi
 1. Sol settings nav: kategori ve durum indicator.
 2. Page header: baslik, aciklama, global search.
 3. Section card: baslik, aciklama, form rows.
@@ -2278,7 +2323,13 @@ Bu stil HTML oyun alanindaki `Settings-First UI` tasarimina karsilik gelir.
 5. Validation summary: sorunlar ve cozum aksiyonlari.
 6. Sticky footer/save bar: unsaved state, reset, test, save.
 
-## Bilesenler
+
+### Responsive masaüstü davranışı
+- 1440px+ geniş ekranlarda tüm yardımcı paneller açık ve rahat nefes alan boşluklarla görünmeli.
+- 1024px-1366px dizüstü ekranlarda yan paneller daraltılabilir veya katlanabilir olmalı; yatay taşma oluşmamalı.
+- Minimum pencere boyutunda (ör. 900x600 veya kompakt araçlarda 280x220) birincil aksiyonlar erişilebilir kalmalı.
+
+## Bileşenler
 - Settings navigation item
 - Form field row
 - Secret input
@@ -2292,7 +2343,13 @@ Bu stil HTML oyun alanindaki `Settings-First UI` tasarimina karsilik gelir.
 - Test connection button
 - Sticky save bar
 
-## Tasarim tokenlari
+
+### Bileşen üretim kuralları
+- Her etkileşimli bileşen için `default`, `hover`, `active`, `focus-visible` ve `disabled` durumlarını tanımla.
+- Uzun işlemlerde anlık geri bildirim (loading spinner, progress veya skeleton) göster; arayüz donmuş gibi görünmesin.
+- Boş durum (empty state) ve hata durumu için kullanıcıyı yönlendiren kısa metin + kurtarma aksiyonu ekle.
+
+## CSS / Tasarım tokenları
 
 ```css
 :root {
@@ -2311,7 +2368,13 @@ Bu stil HTML oyun alanindaki `Settings-First UI` tasarimina karsilik gelir.
 }
 ```
 
-## Etkilesim kurallari
+
+### Spacing standardı
+- 4px temel ızgara (4 / 8 / 12 / 16 / 24 / 32px) dışına çıkma.
+- İlişkili elemanlar arasında 6-8px, bileşen grupları arasında 12-16px, ana bölümler arasında 20-24px boşluk bırak.
+- Tıklanabilir kontrollerde minimum 28-32px yükseklik ve rahat iç dolgu (padding) kullan.
+
+## Etkileşim kuralları
 - Hassas input varsayilan olarak maskeli olmali; reveal gecici olabilir.
 - Copy action toast vermeli ama secret degerini ekranda kalici gostermemeli.
 - Save butonu sadece degisiklik varsa belirginlesmeli.
@@ -2334,7 +2397,21 @@ Bu stil HTML oyun alanindaki `Settings-First UI` tasarimina karsilik gelir.
 - Kaydetmeden ayrilma uyarisi olmadan sayfa degistirmek.
 - Primary renkleri her ayar satirinda dekor olarak kullanmak.
 
-## AI uretim promptu
+
+## Derinleştirme kontrol listesi
+- [ ] Renk kontrastı tüm tema ve durumlarda WCAG AA standardını karşılıyor mu?
+- [ ] Klavye ile gezinme (Tab, Enter, Esc, kısayollar) ve görünür focus halkası çalışıyor mu?
+- [ ] Boş, yükleniyor ve hata durumları tasarım diline uygun şekilde ele alındı mı?
+- [ ] Pencere yeniden boyutlandırıldığında metin kesilmesi veya taşma oluşuyor mu?
+- [ ] Tüm tokenlar tek merkezden (CSS variables / tema dosyası) yönetiliyor mu?
+
+## Uygulama iskeleti önerisi
+- `src/theme/tokens.css` (veya platform tema sözlüğü): renk, tipografi, radius, gölge ve spacing sabitleri.
+- `src/layout/AppShell.*`: ana pencere iskeleti, başlık çubuğu, yan panel ve içerik yerleşimi.
+- `src/components/*`: tekrar kullanılabilir buton, kart, girdi, durum rozeti ve modal/drawer bileşenleri.
+- `src/views/*`: bu stilin ana kullanım senaryosuna uygun ekranlar ve etkileşimli durum örnekleri.
+
+## AI üretim promptu
 
 ```text
 Settings-First UI stilinde bir API/model ayar paneli tasarla. Sol kategori navigasyonu, sagda ayar bolumleri, maskeli API key inputlari, endpoint/model selector, numeric stepper, toggle row, radio card group, inline validation, test connection ve sticky save bar olsun. Hassas veriler varsayilan maskeli gelsin. Unsaved, valid, invalid, loading ve destructive confirmation durumlarini ekle.
@@ -2347,28 +2424,22 @@ Settings-First UI stilinde bir API/model ayar paneli tasarla. Sol kategori navig
 - Hata, basari, warning ve unsaved state gorunuyor.
 - Klavye navigasyonu ve focus state eksik degil.
 
-
-
-
----
-name: data-table-admin-ui
-description: Filtrelenebilir veri tablolari, arama, status badge, bulk action, pagination ve detay paneli olan yogun admin arayuzleri uretir.
 ---
 
 # Skill 14 - Data Table Admin UI
 
-## Amac
+## Amaç
 Bu skill, liste yonetimi ve operasyonel admin ekranlari icin **Data Table Admin UI** standardi saglar. Hedef; cok sayida kaydi tarama, filtreleme, siralama, secme, toplu islem ve detay inceleme akisini hizli ve guvenilir hale getirmektir.
 
 Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 
-## Ne zaman kullanilmali?
+## Ne zaman kullanılmalı?
 - Repo cleaner, dosya analiz, abonelik listesi, kullanici yonetimi, stok/personel/CRM listeleri.
 - Kayit sayisi fazla, kolonlar cesitli ve bulk action gerekiyorsa.
 - Kullanici filtre, arama, siralama, secim ve detay paneli arasinda hizli calisacaksa.
 - Web/Electron, WinForms DataGridView, WPF DataGrid, Avalonia DataGrid veya PyQt table view hedefleniyorsa.
 
-## Gorsel kimlik
+## Görsel kimlik
 - **Atmosfer:** Operasyonel, okunabilir, yogun, hizli taranabilir.
 - **Kompozisyon:** Toolbar, filtre chipleri, tablo, bulk action bar, pagination, detail drawer.
 - **Bosluk:** Tablo satiri 40-52px; toolbar 48-64px.
@@ -2388,6 +2459,13 @@ Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 - `#F59E0B` - pending/warning
 - `#EF4444` - error/destructive
 
+
+### Renk kullanım kuralları
+- Ana yüzey ve ikincil yüzey arasında en az bir ton farkı koru; kart ve panel sınırları net okunsun.
+- Vurgu rengini yalnızca birincil CTA, aktif sekme/seçim ve odak halkası için kullan.
+- Başarı, uyarı ve hata renklerini metin + ikon birlikte kullanarak yalnızca renge bağımlı bırakma.
+- Tüm gövde metinlerinde en az WCAG AA (4.5:1), büyük başlıklarda en az 3:1 kontrast sağla.
+
 ## Tipografi
 - **Table text:** 12-14px
 - **Header:** 11-12px, uppercase veya semibold
@@ -2395,7 +2473,13 @@ Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 - **Toolbar:** 12-13px
 - **Numeric columns:** tabular nums veya monospace tercih edilebilir
 
-## Yerlesim sistemi
+
+### Hiyerarşi
+- Sayfa/pencere başlığı tek bakışta bağlamı vermeli; alt başlık veya açıklama ikincil renkte kalmalı.
+- Sayısal veriler ve hizalanmış değerler için `font-variant-numeric: tabular-nums` kullan.
+- Etiketler kısa (1-3 kelime), buton metinleri eylem fiiliyle başlamalı ("Kaydet", "Dışa Aktar", "Uygula").
+
+## Yerleşim sistemi
 1. Top toolbar: title, search, saved views, primary action.
 2. Filter row: dropdown filters, date range, active chips.
 3. Bulk action bar: selected count, export, archive, delete.
@@ -2403,7 +2487,13 @@ Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 5. Pagination/footer: count, page size, page controls.
 6. Detail drawer: selected row details and edit form.
 
-## Bilesenler
+
+### Responsive masaüstü davranışı
+- 1440px+ geniş ekranlarda tüm yardımcı paneller açık ve rahat nefes alan boşluklarla görünmeli.
+- 1024px-1366px dizüstü ekranlarda yan paneller daraltılabilir veya katlanabilir olmalı; yatay taşma oluşmamalı.
+- Minimum pencere boyutunda (ör. 900x600 veya kompakt araçlarda 280x220) birincil aksiyonlar erişilebilir kalmalı.
+
+## Bileşenler
 - Search input
 - Filter dropdown
 - Date range picker
@@ -2418,7 +2508,13 @@ Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 - Pagination control
 - Detail drawer
 
-## Tasarim tokenlari
+
+### Bileşen üretim kuralları
+- Her etkileşimli bileşen için `default`, `hover`, `active`, `focus-visible` ve `disabled` durumlarını tanımla.
+- Uzun işlemlerde anlık geri bildirim (loading spinner, progress veya skeleton) göster; arayüz donmuş gibi görünmesin.
+- Boş durum (empty state) ve hata durumu için kullanıcıyı yönlendiren kısa metin + kurtarma aksiyonu ekle.
+
+## CSS / Tasarım tokenları
 
 ```css
 :root {
@@ -2438,7 +2534,13 @@ Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 }
 ```
 
-## Etkilesim kurallari
+
+### Spacing standardı
+- 4px temel ızgara (4 / 8 / 12 / 16 / 24 / 32px) dışına çıkma.
+- İlişkili elemanlar arasında 6-8px, bileşen grupları arasında 12-16px, ana bölümler arasında 20-24px boşluk bırak.
+- Tıklanabilir kontrollerde minimum 28-32px yükseklik ve rahat iç dolgu (padding) kullan.
+
+## Etkileşim kuralları
 - Header click siralama yapmali; sort direction ikonla gorunmeli.
 - Checkbox secimi bulk action bar'i acmali.
 - Shift-click veya keyboard multi-select dusunulebilir.
@@ -2462,7 +2564,21 @@ Bu stil HTML oyun alanindaki `Data Table Admin UI` tasarimina karsilik gelir.
 - Bulk action bar olmadan coklu secim sunmak.
 - Hata durumunda tum tabloyu bos gibi gostermek.
 
-## AI uretim promptu
+
+## Derinleştirme kontrol listesi
+- [ ] Renk kontrastı tüm tema ve durumlarda WCAG AA standardını karşılıyor mu?
+- [ ] Klavye ile gezinme (Tab, Enter, Esc, kısayollar) ve görünür focus halkası çalışıyor mu?
+- [ ] Boş, yükleniyor ve hata durumları tasarım diline uygun şekilde ele alındı mı?
+- [ ] Pencere yeniden boyutlandırıldığında metin kesilmesi veya taşma oluşuyor mu?
+- [ ] Tüm tokenlar tek merkezden (CSS variables / tema dosyası) yönetiliyor mu?
+
+## Uygulama iskeleti önerisi
+- `src/theme/tokens.css` (veya platform tema sözlüğü): renk, tipografi, radius, gölge ve spacing sabitleri.
+- `src/layout/AppShell.*`: ana pencere iskeleti, başlık çubuğu, yan panel ve içerik yerleşimi.
+- `src/components/*`: tekrar kullanılabilir buton, kart, girdi, durum rozeti ve modal/drawer bileşenleri.
+- `src/views/*`: bu stilin ana kullanım senaryosuna uygun ekranlar ve etkileşimli durum örnekleri.
+
+## AI üretim promptu
 
 ```text
 Data Table Admin UI stilinde yogun bir admin liste ekrani tasarla. Ust toolbar, arama, filtre dropdownlari, aktif filtre chipleri, checkbox'li tablo satirlari, sortable kolonlar, status badge'leri, inline actions menu, bulk action bar, pagination ve sag detay drawer olsun. Loading skeleton, empty state, error retry, selected state ve destructive confirmation durumlarini ekle.
@@ -2475,28 +2591,22 @@ Data Table Admin UI stilinde yogun bir admin liste ekrani tasarla. Ust toolbar, 
 - Empty/loading/error durumlari var.
 - Dar pencerede tablo yatay scroll veya kart listeye donusebiliyor.
 
-
-
-
----
-name: ai-chat-tool-panel-ui
-description: Sol sohbet alani ve sag arac/parametre paneli olan AI destekli uretim, slayt, cheatsheet, kod ve belge arayuzleri uretir.
 ---
 
 # Skill 15 - AI Chat + Tool Panel UI
 
-## Amac
+## Amaç
 Bu skill, **AI Chat + Tool Panel UI** biciminde sohbet ve arac kontrolunu ayni ekranda birlestiren arayuzler uretir. Hedef; kullanicinin dogal dil ile AI'a talimat verirken, sag panelde parametreleri, export ayarlarini, kaynaklari ve calisma sonucunu yonetebilmesidir.
 
 Bu stil HTML oyun alanindaki `AI Chat + Tool Panel UI` tasarimina karsilik gelir.
 
-## Ne zaman kullanilmali?
+## Ne zaman kullanılmalı?
 - AI kodlama asistani, smart_slayt, cheatsheet generator, prompt builder, rapor uretici.
 - Sohbet + tool call + preview/export akisi gerekiyorsa.
 - Kullanici hem konusma gecmisini hem de model/format/kaynak ayarlarini ayni anda gormek istiyorsa.
 - Agent workflow, RAG paneli, belge/slayt uretim araci veya developer assistant tasarlanirken.
 
-## Gorsel kimlik
+## Görsel kimlik
 - **Atmosfer:** Akilli, uretken, odakli, iki panelli.
 - **Kompozisyon:** Sol chat stream, alt composer, sag tool settings, source/output paneli.
 - **Bosluk:** Chat mesajlari 12-16px gap; tool panel form rows 10-14px gap.
@@ -2516,6 +2626,13 @@ Bu stil HTML oyun alanindaki `AI Chat + Tool Panel UI` tasarimina karsilik gelir
 - `#F59E0B` - tool running
 - `#EF4444` - error
 
+
+### Renk kullanım kuralları
+- Ana yüzey ve ikincil yüzey arasında en az bir ton farkı koru; kart ve panel sınırları net okunsun.
+- Vurgu rengini yalnızca birincil CTA, aktif sekme/seçim ve odak halkası için kullan.
+- Başarı, uyarı ve hata renklerini metin + ikon birlikte kullanarak yalnızca renge bağımlı bırakma.
+- Tüm gövde metinlerinde en az WCAG AA (4.5:1), büyük başlıklarda en az 3:1 kontrast sağla.
+
 ## Tipografi
 - **Chat message:** 13-15px, 1.45 line-height
 - **Tool label:** 11-12px, 600
@@ -2523,7 +2640,13 @@ Bu stil HTML oyun alanindaki `AI Chat + Tool Panel UI` tasarimina karsilik gelir
 - **Timestamp/meta:** 10-11px
 - **Primary action:** 12-13px, 700
 
-## Yerlesim sistemi
+
+### Hiyerarşi
+- Sayfa/pencere başlığı tek bakışta bağlamı vermeli; alt başlık veya açıklama ikincil renkte kalmalı.
+- Sayısal veriler ve hizalanmış değerler için `font-variant-numeric: tabular-nums` kullan.
+- Etiketler kısa (1-3 kelime), buton metinleri eylem fiiliyle başlamalı ("Kaydet", "Dışa Aktar", "Uygula").
+
+## Yerleşim sistemi
 1. Chat header: conversation title, model, status, new chat.
 2. Chat stream: user, assistant, system, tool result messages.
 3. Composer: input, attach, voice/shortcut, send, stop.
@@ -2531,7 +2654,13 @@ Bu stil HTML oyun alanindaki `AI Chat + Tool Panel UI` tasarimina karsilik gelir
 5. Preview/export: generated artifact, download/copy/open actions.
 6. Activity/status: token usage, running tool, error summary.
 
-## Bilesenler
+
+### Responsive masaüstü davranışı
+- 1440px+ geniş ekranlarda tüm yardımcı paneller açık ve rahat nefes alan boşluklarla görünmeli.
+- 1024px-1366px dizüstü ekranlarda yan paneller daraltılabilir veya katlanabilir olmalı; yatay taşma oluşmamalı.
+- Minimum pencere boyutunda (ör. 900x600 veya kompakt araçlarda 280x220) birincil aksiyonlar erişilebilir kalmalı.
+
+## Bileşenler
 - Chat message bubble
 - Streaming cursor
 - Tool call card
@@ -2547,7 +2676,13 @@ Bu stil HTML oyun alanindaki `AI Chat + Tool Panel UI` tasarimina karsilik gelir
 - Usage meter
 - Error/retry banner
 
-## Tasarim tokenlari
+
+### Bileşen üretim kuralları
+- Her etkileşimli bileşen için `default`, `hover`, `active`, `focus-visible` ve `disabled` durumlarını tanımla.
+- Uzun işlemlerde anlık geri bildirim (loading spinner, progress veya skeleton) göster; arayüz donmuş gibi görünmesin.
+- Boş durum (empty state) ve hata durumu için kullanıcıyı yönlendiren kısa metin + kurtarma aksiyonu ekle.
+
+## CSS / Tasarım tokenları
 
 ```css
 :root {
@@ -2567,7 +2702,13 @@ Bu stil HTML oyun alanindaki `AI Chat + Tool Panel UI` tasarimina karsilik gelir
 }
 ```
 
-## Etkilesim kurallari
+
+### Spacing standardı
+- 4px temel ızgara (4 / 8 / 12 / 16 / 24 / 32px) dışına çıkma.
+- İlişkili elemanlar arasında 6-8px, bileşen grupları arasında 12-16px, ana bölümler arasında 20-24px boşluk bırak.
+- Tıklanabilir kontrollerde minimum 28-32px yükseklik ve rahat iç dolgu (padding) kullan.
+
+## Etkileşim kuralları
 - Enter/Shift+Enter davranisi net olmali.
 - Streaming sirasinda send butonu stop/cancel aksiyonuna donmeli.
 - Tool call calisirken durum karti gorunmeli; tamamlaninca sonuc ozetlenmeli.
@@ -2590,7 +2731,21 @@ Bu stil HTML oyun alanindaki `AI Chat + Tool Panel UI` tasarimina karsilik gelir
 - Uzun yanitlarda composer'i ekran disina itmek.
 - Model/format degisikligini kaydetmeden kaybolacak sekilde tasarlamak.
 
-## AI uretim promptu
+
+## Derinleştirme kontrol listesi
+- [ ] Renk kontrastı tüm tema ve durumlarda WCAG AA standardını karşılıyor mu?
+- [ ] Klavye ile gezinme (Tab, Enter, Esc, kısayollar) ve görünür focus halkası çalışıyor mu?
+- [ ] Boş, yükleniyor ve hata durumları tasarım diline uygun şekilde ele alındı mı?
+- [ ] Pencere yeniden boyutlandırıldığında metin kesilmesi veya taşma oluşuyor mu?
+- [ ] Tüm tokenlar tek merkezden (CSS variables / tema dosyası) yönetiliyor mu?
+
+## Uygulama iskeleti önerisi
+- `src/theme/tokens.css` (veya platform tema sözlüğü): renk, tipografi, radius, gölge ve spacing sabitleri.
+- `src/layout/AppShell.*`: ana pencere iskeleti, başlık çubuğu, yan panel ve içerik yerleşimi.
+- `src/components/*`: tekrar kullanılabilir buton, kart, girdi, durum rozeti ve modal/drawer bileşenleri.
+- `src/views/*`: bu stilin ana kullanım senaryosuna uygun ekranlar ve etkileşimli durum örnekleri.
+
+## AI üretim promptu
 
 ```text
 AI Chat + Tool Panel UI stilinde iki panelli bir masaustu arayuzu tasarla. Solda chat header, mesaj akisi, streaming state ve sticky composer; sagda model selector, temperature slider, kaynak secimi, output format radio group, export ayarlari, preview ve download/copy aksiyonlari olsun. Tool running, success, error, retry, empty state ve stop generating durumlarini ekle.
@@ -2603,28 +2758,22 @@ AI Chat + Tool Panel UI stilinde iki panelli bir masaustu arayuzu tasarla. Solda
 - Export/copy/download aksiyonlari gorunur.
 - Dar pencerede sag panel davranisi tanimli.
 
-
-
-
----
-name: classic-windows-form-ui
-description: Windows 95/98/2000 donemi retro masaustu estetigini, gri 3D cerceveleri, inset/outset kontrolleri ve legacy form davranisini bilincli olarak yeniden uretir.
 ---
 
 # Skill 16 - Classic Windows Form UI
 
-## Amac
+## Amaç
 Bu skill, modern WinForms standardindan farkli olarak **Classic Windows Form UI** yani retro/legacy Windows form estetigini tasarlamak icin kullanilir. Hedef; nostaljik, sistem araci hissi veren, piksel netliginde, 3D border'li ve sade form panelleri uretmektir.
 
 Bu stil HTML oyun alanindaki `Classic Windows Form` tasarimina karsilik gelir.
 
-## Ne zaman kullanilmali?
+## Ne zaman kullanılmalı?
 - Nostaljik sistem araci, retro database paneli, Win98 simulatoru, legacy admin tool veya egitim/demo arayuzu.
 - Bilincli olarak eski Windows 95/98/2000 hissi isteniyorsa.
 - Modern rounded/card tasarim degil, mekanik ve tanidik masaustu kontrol dili hedefleniyorsa.
 - VB.NET/C# WinForms, web retro UI, Electron veya WPF ile legacy gorunum taklit edilecekse.
 
-## Gorsel kimlik
+## Görsel kimlik
 - **Atmosfer:** Retro, sistemsel, mekanik, keskin, nostaljik.
 - **Kompozisyon:** Title bar, group box, form grid, inset input, outset button, status strip.
 - **Renk:** Acik gri zemin, lacivert title bar, siyah metin, beyaz/koyu gri 3D kenarlar.
@@ -2643,6 +2792,13 @@ Bu stil HTML oyun alanindaki `Classic Windows Form` tasarimina karsilik gelir.
 - `#FFFFE1` - tooltip/info
 - `#FF0000` - kritik hata
 
+
+### Renk kullanım kuralları
+- Ana yüzey ve ikincil yüzey arasında en az bir ton farkı koru; kart ve panel sınırları net okunsun.
+- Vurgu rengini yalnızca birincil CTA, aktif sekme/seçim ve odak halkası için kullan.
+- Başarı, uyarı ve hata renklerini metin + ikon birlikte kullanarak yalnızca renge bağımlı bırakma.
+- Tüm gövde metinlerinde en az WCAG AA (4.5:1), büyük başlıklarda en az 3:1 kontrast sağla.
+
 ## Tipografi
 - **Ana font:** MS Sans Serif, Tahoma, Microsoft Sans Serif, Segoe UI
 - **Normal metin:** 8-9pt
@@ -2651,7 +2807,13 @@ Bu stil HTML oyun alanindaki `Classic Windows Form` tasarimina karsilik gelir.
 - **Status text:** 8pt
 - **Monospace alan:** Consolas veya Courier New, 8-9pt
 
-## Yerlesim sistemi
+
+### Hiyerarşi
+- Sayfa/pencere başlığı tek bakışta bağlamı vermeli; alt başlık veya açıklama ikincil renkte kalmalı.
+- Sayısal veriler ve hizalanmış değerler için `font-variant-numeric: tabular-nums` kullan.
+- Etiketler kısa (1-3 kelime), buton metinleri eylem fiiliyle başlamalı ("Kaydet", "Dışa Aktar", "Uygula").
+
+## Yerleşim sistemi
 1. Title bar: aktif lacivert, beyaz text, klasik minimize/maximize/close.
 2. Menu/toolbar: File/Edit/View/Help veya icon strip.
 3. GroupBox: alanlari mantikli gruplara ayirir.
@@ -2660,7 +2822,13 @@ Bu stil HTML oyun alanindaki `Classic Windows Form` tasarimina karsilik gelir.
 6. Button row: OK, Cancel, Apply veya Baglan/Iptal.
 7. Status bar: hazir, baglanti, kayit sayisi.
 
-## Bilesenler
+
+### Responsive masaüstü davranışı
+- 1440px+ geniş ekranlarda tüm yardımcı paneller açık ve rahat nefes alan boşluklarla görünmeli.
+- 1024px-1366px dizüstü ekranlarda yan paneller daraltılabilir veya katlanabilir olmalı; yatay taşma oluşmamalı.
+- Minimum pencere boyutunda (ör. 900x600 veya kompakt araçlarda 280x220) birincil aksiyonlar erişilebilir kalmalı.
+
+## Bileşenler
 - Win98 window
 - Title bar
 - Inset input
@@ -2674,7 +2842,13 @@ Bu stil HTML oyun alanindaki `Classic Windows Form` tasarimina karsilik gelir.
 - Dialog button row
 - System message panel
 
-## Tasarim tokenlari
+
+### Bileşen üretim kuralları
+- Her etkileşimli bileşen için `default`, `hover`, `active`, `focus-visible` ve `disabled` durumlarını tanımla.
+- Uzun işlemlerde anlık geri bildirim (loading spinner, progress veya skeleton) göster; arayüz donmuş gibi görünmesin.
+- Boş durum (empty state) ve hata durumu için kullanıcıyı yönlendiren kısa metin + kurtarma aksiyonu ekle.
+
+## CSS / Tasarım tokenları
 
 ```css
 :root {
@@ -2702,7 +2876,13 @@ Bu stil HTML oyun alanindaki `Classic Windows Form` tasarimina karsilik gelir.
 }
 ```
 
-## Etkilesim kurallari
+
+### Spacing standardı
+- 4px temel ızgara (4 / 8 / 12 / 16 / 24 / 32px) dışına çıkma.
+- İlişkili elemanlar arasında 6-8px, bileşen grupları arasında 12-16px, ana bölümler arasında 20-24px boşluk bırak.
+- Tıklanabilir kontrollerde minimum 28-32px yükseklik ve rahat iç dolgu (padding) kullan.
+
+## Etkileşim kuralları
 - Button active durumunda border yonu ters donmeli.
 - Focus rectangle klasik dotted outline olarak gorunebilir.
 - Dialoglarda Enter OK, Esc Cancel davranisi korunmali.
@@ -2725,7 +2905,21 @@ Bu stil HTML oyun alanindaki `Classic Windows Form` tasarimina karsilik gelir.
 - Kucuk buton hedeflerini 24px altina dusurme.
 - Nostalji ugruna form hiyerarsisini bozma.
 
-## AI uretim promptu
+
+## Derinleştirme kontrol listesi
+- [ ] Renk kontrastı tüm tema ve durumlarda WCAG AA standardını karşılıyor mu?
+- [ ] Klavye ile gezinme (Tab, Enter, Esc, kısayollar) ve görünür focus halkası çalışıyor mu?
+- [ ] Boş, yükleniyor ve hata durumları tasarım diline uygun şekilde ele alındı mı?
+- [ ] Pencere yeniden boyutlandırıldığında metin kesilmesi veya taşma oluşuyor mu?
+- [ ] Tüm tokenlar tek merkezden (CSS variables / tema dosyası) yönetiliyor mu?
+
+## Uygulama iskeleti önerisi
+- `src/theme/tokens.css` (veya platform tema sözlüğü): renk, tipografi, radius, gölge ve spacing sabitleri.
+- `src/layout/AppShell.*`: ana pencere iskeleti, başlık çubuğu, yan panel ve içerik yerleşimi.
+- `src/components/*`: tekrar kullanılabilir buton, kart, girdi, durum rozeti ve modal/drawer bileşenleri.
+- `src/views/*`: bu stilin ana kullanım senaryosuna uygun ekranlar ve etkileşimli durum örnekleri.
+
+## AI üretim promptu
 
 ```text
 Classic Windows Form UI stilinde retro bir masaustu ayar/dialog penceresi tasarla. Gri #D4D0C8 zemin, lacivert title bar, inset inputlar, outset butonlar, GroupBox alanlari, klasik checkbox/radio/combo, progress bar ve status strip olsun. Radius kullanma, modern shadow/blur ekleme. Enter/Esc dialog davranisi, focus rectangle ve kritik islem onayi tasarla.
@@ -2738,27 +2932,22 @@ Classic Windows Form UI stilinde retro bir masaustu ayar/dialog penceresi tasarl
 - Klavye/focus davranisi klasik masaustu beklentisine uygun.
 - Modern blur/gradient/dekoratif kart dili kullanilmamis.
 
-
-
----
-name: cyberpunk-hud-ui
-description: Neon, keskin kenarli, veri yogun, futuristik HUD ve kontrol paneli arayuzleri uretir. Oyun yonetim konsollari, sci-fi paneller ve siber guvenlik gosterge ekranlari icin kullanilir.
 ---
 
 # Skill 17 - Cyberpunk HUD UI
 
-## Amac
+## Amaç
 Bu skill, **Cyberpunk HUD UI** stilinde futuristik, neon vurgulu, keskin ve veri yogun arayuzler uretmek icin kullanilir. Hedef; oyun/sci-fi kontrol odasi hissi verirken okunabilirligi ve islevselligi kaybetmeyen bir panel sistemi kurmaktir.
 
 Bu stil HTML oyun alanindaki `Cyberpunk HUD UI` tasarimina karsilik gelir.
 
-## Ne zaman kullanilmali?
+## Ne zaman kullanılmalı?
 - Sci-fi oyun yonetim paneli, ajan kontrol odasi, siber guvenlik tarayicisi, telemetry dashboard.
 - Veri yogun HUD, alarm paneli, network map veya otonom agent kontrol ekrani.
 - Markali/tematik bir arayuzde dramatik neon atmosfer isteniyorsa.
 - Utility veya kurumsal uygulamada sadece demo/tematik mod olarak kullanilmali.
 
-## Gorsel kimlik
+## Görsel kimlik
 - **Atmosfer:** Futuristik, gergin, neon, keskin, teknik.
 - **Kompozisyon:** HUD frame, telemetry grid, status strips, alarm panels, command controls.
 - **Renk:** Siyah zemin, cyan/teal neon, magenta/kirmizi alarm, sari warning.
@@ -2776,6 +2965,13 @@ Bu stil HTML oyun alanindaki `Cyberpunk HUD UI` tasarimina karsilik gelir.
 - `#FACC15` - warning
 - `#D1FAE5` - okunabilir acik metin
 
+
+### Renk kullanım kuralları
+- Ana yüzey ve ikincil yüzey arasında en az bir ton farkı koru; kart ve panel sınırları net okunsun.
+- Vurgu rengini yalnızca birincil CTA, aktif sekme/seçim ve odak halkası için kullan.
+- Başarı, uyarı ve hata renklerini metin + ikon birlikte kullanarak yalnızca renge bağımlı bırakma.
+- Tüm gövde metinlerinde en az WCAG AA (4.5:1), büyük başlıklarda en az 3:1 kontrast sağla.
+
 ## Tipografi
 - **Ana font:** JetBrains Mono, Fira Code, Rajdhani, Orbitron fallback
 - **HUD label:** 9-11px, uppercase, letter spacing pozitif
@@ -2783,7 +2979,13 @@ Bu stil HTML oyun alanindaki `Cyberpunk HUD UI` tasarimina karsilik gelir.
 - **Data text:** 11-13px monospace
 - **Alarm:** 10-12px, 800
 
-## Yerlesim sistemi
+
+### Hiyerarşi
+- Sayfa/pencere başlığı tek bakışta bağlamı vermeli; alt başlık veya açıklama ikincil renkte kalmalı.
+- Sayısal veriler ve hizalanmış değerler için `font-variant-numeric: tabular-nums` kullan.
+- Etiketler kısa (1-3 kelime), buton metinleri eylem fiiliyle başlamalı ("Kaydet", "Dışa Aktar", "Uygula").
+
+## Yerleşim sistemi
 1. HUD header: sistem adi, threat/alarm status, timestamp.
 2. Telemetry grid: sensor, node, load, heat, signal kartlari.
 3. Command form: target, mode, shield, intensity, command textarea.
@@ -2791,7 +2993,13 @@ Bu stil HTML oyun alanindaki `Cyberpunk HUD UI` tasarimina karsilik gelir.
 5. Alarm footer: abort, confirm, execute.
 6. Decorative scan lines sadece dusuk opaklikta.
 
-## Bilesenler
+
+### Responsive masaüstü davranışı
+- 1440px+ geniş ekranlarda tüm yardımcı paneller açık ve rahat nefes alan boşluklarla görünmeli.
+- 1024px-1366px dizüstü ekranlarda yan paneller daraltılabilir veya katlanabilir olmalı; yatay taşma oluşmamalı.
+- Minimum pencere boyutunda (ör. 900x600 veya kompakt araçlarda 280x220) birincil aksiyonlar erişilebilir kalmalı.
+
+## Bileşenler
 - HUD frame
 - Neon border panel
 - Clipped corner card
@@ -2806,7 +3014,13 @@ Bu stil HTML oyun alanindaki `Cyberpunk HUD UI` tasarimina karsilik gelir.
 - Scanline overlay
 - Event log
 
-## Tasarim tokenlari
+
+### Bileşen üretim kuralları
+- Her etkileşimli bileşen için `default`, `hover`, `active`, `focus-visible` ve `disabled` durumlarını tanımla.
+- Uzun işlemlerde anlık geri bildirim (loading spinner, progress veya skeleton) göster; arayüz donmuş gibi görünmesin.
+- Boş durum (empty state) ve hata durumu için kullanıcıyı yönlendiren kısa metin + kurtarma aksiyonu ekle.
+
+## CSS / Tasarım tokenları
 
 ```css
 :root {
@@ -2832,7 +3046,13 @@ Bu stil HTML oyun alanindaki `Cyberpunk HUD UI` tasarimina karsilik gelir.
 }
 ```
 
-## Etkilesim kurallari
+
+### Spacing standardı
+- 4px temel ızgara (4 / 8 / 12 / 16 / 24 / 32px) dışına çıkma.
+- İlişkili elemanlar arasında 6-8px, bileşen grupları arasında 12-16px, ana bölümler arasında 20-24px boşluk bırak.
+- Tıklanabilir kontrollerde minimum 28-32px yükseklik ve rahat iç dolgu (padding) kullan.
+
+## Etkileşim kuralları
 - Hover glow artabilir ama metin blur olmamali.
 - Alarm/critical action iki asamali onay istemeli.
 - Running state scan/progress ile gosterilebilir.
@@ -2855,7 +3075,21 @@ Bu stil HTML oyun alanindaki `Cyberpunk HUD UI` tasarimina karsilik gelir.
 - Uzun paragraflari all-caps yazmak.
 - Kritik komutlari tek tikla calistirmak.
 
-## AI uretim promptu
+
+## Derinleştirme kontrol listesi
+- [ ] Renk kontrastı tüm tema ve durumlarda WCAG AA standardını karşılıyor mu?
+- [ ] Klavye ile gezinme (Tab, Enter, Esc, kısayollar) ve görünür focus halkası çalışıyor mu?
+- [ ] Boş, yükleniyor ve hata durumları tasarım diline uygun şekilde ele alındı mı?
+- [ ] Pencere yeniden boyutlandırıldığında metin kesilmesi veya taşma oluşuyor mu?
+- [ ] Tüm tokenlar tek merkezden (CSS variables / tema dosyası) yönetiliyor mu?
+
+## Uygulama iskeleti önerisi
+- `src/theme/tokens.css` (veya platform tema sözlüğü): renk, tipografi, radius, gölge ve spacing sabitleri.
+- `src/layout/AppShell.*`: ana pencere iskeleti, başlık çubuğu, yan panel ve içerik yerleşimi.
+- `src/components/*`: tekrar kullanılabilir buton, kart, girdi, durum rozeti ve modal/drawer bileşenleri.
+- `src/views/*`: bu stilin ana kullanım senaryosuna uygun ekranlar ve etkileşimli durum örnekleri.
+
+## AI üretim promptu
 
 ```text
 Cyberpunk HUD UI stilinde siyah zeminli, cyan neon border'li, keskin koseli bir kontrol paneli tasarla. Header'da sistem durumu, ortada telemetry grid, target input, mode selector, intensity slider, command textarea, signal/progress bar, event log ve abort/execute aksiyonlari olsun. Glow efektleri kontrollu, focus state belirgin, alarm ve destructive aksiyonlar onayli olsun.
@@ -2868,27 +3102,22 @@ Cyberpunk HUD UI stilinde siyah zeminli, cyan neon border'li, keskin koseli bir 
 - Animasyon ve glow metin okunabilirligini bozmuyor.
 - Kritik aksiyonlar onayli.
 
-
-
----
-name: neo-brutalism-ui
-description: Kalin siyah border, sert offset shadow, doygun pastel zeminler, duz koseler ve cesur tipografiyle modern neo-brutalist arayuzler uretir.
 ---
 
 # Skill 18 - Neo-Brutalism UI
 
-## Amac
+## Amaç
 Bu skill, **Neo-Brutalism UI** stilinde dikkat cekici, sert, renkli ve ozguvenli arayuzler uretmek icin kullanilir. Hedef; trend SaaS, yaratici araclar, gorev panolari ve kural yoneticilerinde cesur ama kullanilabilir bir tasarim dili kurmaktir.
 
 Bu stil HTML oyun alanindaki `Neo-Brutalism UI` tasarimina karsilik gelir.
 
-## Ne zaman kullanilmali?
+## Ne zaman kullanılmalı?
 - Trend SaaS araclari, yaratici tool, gorev panosu, ideation board, kampanya paneli.
 - Markanin enerjik, cesur, oyunlu ve anti-kurumsal gorunmesi isteniyorsa.
 - Dashboard degil, tekil gorev/form/kart akisi one cikacaksa.
 - Genclik/creator/startup odakli urunlerde.
 
-## Gorsel kimlik
+## Görsel kimlik
 - **Atmosfer:** Cesur, sert, dogrudan, renkli, oyuncu.
 - **Kompozisyon:** Kalin border'li kartlar, sert shadow, buyuk tipografi, net aksiyonlar.
 - **Renk:** Pastel zemin + siyah border + tek veya iki doygun vurgu.
@@ -2906,6 +3135,13 @@ Bu stil HTML oyun alanindaki `Neo-Brutalism UI` tasarimina karsilik gelir.
 - `#93C5FD` - blue
 - `#EF4444` - destructive
 
+
+### Renk kullanım kuralları
+- Ana yüzey ve ikincil yüzey arasında en az bir ton farkı koru; kart ve panel sınırları net okunsun.
+- Vurgu rengini yalnızca birincil CTA, aktif sekme/seçim ve odak halkası için kullan.
+- Başarı, uyarı ve hata renklerini metin + ikon birlikte kullanarak yalnızca renge bağımlı bırakma.
+- Tüm gövde metinlerinde en az WCAG AA (4.5:1), büyük başlıklarda en az 3:1 kontrast sağla.
+
 ## Tipografi
 - **Ana font:** Inter, Plus Jakarta Sans, Archivo, system-ui
 - **Baslik:** 22-32px, 800-900
@@ -2913,7 +3149,13 @@ Bu stil HTML oyun alanindaki `Neo-Brutalism UI` tasarimina karsilik gelir.
 - **Govde:** 13-15px, 600
 - **Button:** 12-14px, 800, uppercase opsiyonel
 
-## Yerlesim sistemi
+
+### Hiyerarşi
+- Sayfa/pencere başlığı tek bakışta bağlamı vermeli; alt başlık veya açıklama ikincil renkte kalmalı.
+- Sayısal veriler ve hizalanmış değerler için `font-variant-numeric: tabular-nums` kullan.
+- Etiketler kısa (1-3 kelime), buton metinleri eylem fiiliyle başlamalı ("Kaydet", "Dışa Aktar", "Uygula").
+
+## Yerleşim sistemi
 1. Bold header: sayfa adi ve buyuk primary CTA.
 2. Brutal card grid: kalin border ve offset shadow.
 3. Form controls: kalin border input/select/textarea.
@@ -2921,7 +3163,13 @@ Bu stil HTML oyun alanindaki `Neo-Brutalism UI` tasarimina karsilik gelir.
 5. Action row: primary renkli, secondary beyaz, danger kirmizi.
 6. Feedback: sert toast veya inline block.
 
-## Bilesenler
+
+### Responsive masaüstü davranışı
+- 1440px+ geniş ekranlarda tüm yardımcı paneller açık ve rahat nefes alan boşluklarla görünmeli.
+- 1024px-1366px dizüstü ekranlarda yan paneller daraltılabilir veya katlanabilir olmalı; yatay taşma oluşmamalı.
+- Minimum pencere boyutunda (ör. 900x600 veya kompakt araçlarda 280x220) birincil aksiyonlar erişilebilir kalmalı.
+
+## Bileşenler
 - Brutal card
 - Offset shadow button
 - Heavy border input
@@ -2934,7 +3182,13 @@ Bu stil HTML oyun alanindaki `Neo-Brutalism UI` tasarimina karsilik gelir.
 - Empty state poster
 - Action menu
 
-## Tasarim tokenlari
+
+### Bileşen üretim kuralları
+- Her etkileşimli bileşen için `default`, `hover`, `active`, `focus-visible` ve `disabled` durumlarını tanımla.
+- Uzun işlemlerde anlık geri bildirim (loading spinner, progress veya skeleton) göster; arayüz donmuş gibi görünmesin.
+- Boş durum (empty state) ve hata durumu için kullanıcıyı yönlendiren kısa metin + kurtarma aksiyonu ekle.
+
+## CSS / Tasarım tokenları
 
 ```css
 :root {
@@ -2954,7 +3208,13 @@ Bu stil HTML oyun alanindaki `Neo-Brutalism UI` tasarimina karsilik gelir.
 }
 ```
 
-## Etkilesim kurallari
+
+### Spacing standardı
+- 4px temel ızgara (4 / 8 / 12 / 16 / 24 / 32px) dışına çıkma.
+- İlişkili elemanlar arasında 6-8px, bileşen grupları arasında 12-16px, ana bölümler arasında 20-24px boşluk bırak.
+- Tıklanabilir kontrollerde minimum 28-32px yükseklik ve rahat iç dolgu (padding) kullan.
+
+## Etkileşim kuralları
 - Button active durumunda `translate(2px, 2px)` ve shadow azalmasi kullanilabilir.
 - Focus state siyah outline + renkli offset ile cok belirgin olmali.
 - Hover renk degistirebilir ama shadow sistemi tutarli kalmali.
@@ -2976,7 +3236,21 @@ Bu stil HTML oyun alanindaki `Neo-Brutalism UI` tasarimina karsilik gelir.
 - Cok kucuk metinlerde uppercase kullanma.
 - Kurumsal veri tablosu gibi yogun ekranlarda tum yuzeyi brutal yapmak.
 
-## AI uretim promptu
+
+## Derinleştirme kontrol listesi
+- [ ] Renk kontrastı tüm tema ve durumlarda WCAG AA standardını karşılıyor mu?
+- [ ] Klavye ile gezinme (Tab, Enter, Esc, kısayollar) ve görünür focus halkası çalışıyor mu?
+- [ ] Boş, yükleniyor ve hata durumları tasarım diline uygun şekilde ele alındı mı?
+- [ ] Pencere yeniden boyutlandırıldığında metin kesilmesi veya taşma oluşuyor mu?
+- [ ] Tüm tokenlar tek merkezden (CSS variables / tema dosyası) yönetiliyor mu?
+
+## Uygulama iskeleti önerisi
+- `src/theme/tokens.css` (veya platform tema sözlüğü): renk, tipografi, radius, gölge ve spacing sabitleri.
+- `src/layout/AppShell.*`: ana pencere iskeleti, başlık çubuğu, yan panel ve içerik yerleşimi.
+- `src/components/*`: tekrar kullanılabilir buton, kart, girdi, durum rozeti ve modal/drawer bileşenleri.
+- `src/views/*`: bu stilin ana kullanım senaryosuna uygun ekranlar ve etkileşimli durum örnekleri.
+
+## AI üretim promptu
 
 ```text
 Neo-Brutalism UI stilinde kalin siyah border'li, sert offset shadow'lu, pastel renkli bir gorev/kural paneli tasarla. Duz koseler, bold tipografi, heavy input/select/textarea, checkbox tile, radio block, progress bar, status badge, alert block ve primary/secondary/danger button varyantlari olsun. Hover, active, focus, disabled, error ve empty state durumlarini ayni brutal token sistemiyle uret.
@@ -2989,27 +3263,22 @@ Neo-Brutalism UI stilinde kalin siyah border'li, sert offset shadow'lu, pastel r
 - Focus/error/disabled durumlari eksik degil.
 - Stil cesur ama okunabilir.
 
-
-
----
-name: claymorphism-ui
-description: Pastel yuzeyler, buyuk radius, ic/dis yumusak golgeler ve hamur/kil hissi veren dostane arayuzler uretir. Kisisel asistan, yaratici arac ve eglenceli egitim panelleri icin kullanilir.
 ---
 
 # Skill 19 - Claymorphism UI
 
-## Amac
+## Amaç
 Bu skill, **Claymorphism UI** stilinde yumusak, sevimli, pastel ve dokunsal arayuzler uretmek icin kullanilir. Hedef; kisisel asistan, yaratici workspace, egitim veya hafif araclarda sicak ve davetkar bir his olusturmaktir.
 
 Bu stil HTML oyun alanindaki `Claymorphism` tasarimina karsilik gelir.
 
-## Ne zaman kullanilmali?
+## Ne zaman kullanılmalı?
 - Kisisel asistan, gunluk, yaratici portfolyo, egitim, cocuksu veya eglenceli mini paneller.
 - Kullaniciya sert kurumsal UI yerine rahat, oyunlu ve dokunsal bir deneyim verilecekse.
 - Form kontrolleri dusuk riskli, sakin ve yaratici is akisi icindeyse.
 - Dashboard yogun veri ekranlarinda ana stil olarak degil, destekleyici alanlarda kullanilabilir.
 
-## Gorsel kimlik
+## Görsel kimlik
 - **Atmosfer:** Yumusak, pastel, dokunsal, dostane, hafif.
 - **Kompozisyon:** Buyuk radius kartlar, ic/dis golge, yuvarlak inputlar, pill buttons.
 - **Renk:** Pastel pembe, mavi, lavanta, mint, krem.
@@ -3028,6 +3297,13 @@ Bu stil HTML oyun alanindaki `Claymorphism` tasarimina karsilik gelir.
 - `#EC4899` - primary
 - `#8B5CF6` - secondary
 
+
+### Renk kullanım kuralları
+- Ana yüzey ve ikincil yüzey arasında en az bir ton farkı koru; kart ve panel sınırları net okunsun.
+- Vurgu rengini yalnızca birincil CTA, aktif sekme/seçim ve odak halkası için kullan.
+- Başarı, uyarı ve hata renklerini metin + ikon birlikte kullanarak yalnızca renge bağımlı bırakma.
+- Tüm gövde metinlerinde en az WCAG AA (4.5:1), büyük başlıklarda en az 3:1 kontrast sağla.
+
 ## Tipografi
 - **Ana font:** Plus Jakarta Sans, Inter, Nunito, Segoe UI
 - **Baslik:** 18-24px, 700-800
@@ -3035,7 +3311,13 @@ Bu stil HTML oyun alanindaki `Claymorphism` tasarimina karsilik gelir.
 - **Label:** 10-12px, 700, uppercase opsiyonel
 - **Button:** 12-14px, 700
 
-## Yerlesim sistemi
+
+### Hiyerarşi
+- Sayfa/pencere başlığı tek bakışta bağlamı vermeli; alt başlık veya açıklama ikincil renkte kalmalı.
+- Sayısal veriler ve hizalanmış değerler için `font-variant-numeric: tabular-nums` kullan.
+- Etiketler kısa (1-3 kelime), buton metinleri eylem fiiliyle başlamalı ("Kaydet", "Dışa Aktar", "Uygula").
+
+## Yerleşim sistemi
 1. Soft shell: pastel arka plan veya yumusak surface.
 2. Main clay card: buyuk radius, ic/dis golge.
 3. Form controls: rounded input, select, slider, checkbox/radio.
@@ -3043,7 +3325,13 @@ Bu stil HTML oyun alanindaki `Claymorphism` tasarimina karsilik gelir.
 5. Action row: rounded primary/secondary buttons.
 6. Friendly empty state: kisa metin ve pozitif aksiyon.
 
-## Bilesenler
+
+### Responsive masaüstü davranışı
+- 1440px+ geniş ekranlarda tüm yardımcı paneller açık ve rahat nefes alan boşluklarla görünmeli.
+- 1024px-1366px dizüstü ekranlarda yan paneller daraltılabilir veya katlanabilir olmalı; yatay taşma oluşmamalı.
+- Minimum pencere boyutunda (ör. 900x600 veya kompakt araçlarda 280x220) birincil aksiyonlar erişilebilir kalmalı.
+
+## Bileşenler
 - Clay card
 - Soft input
 - Rounded select
@@ -3056,7 +3344,13 @@ Bu stil HTML oyun alanindaki `Claymorphism` tasarimina karsilik gelir.
 - Empty state bubble
 - Avatar chip
 
-## Tasarim tokenlari
+
+### Bileşen üretim kuralları
+- Her etkileşimli bileşen için `default`, `hover`, `active`, `focus-visible` ve `disabled` durumlarını tanımla.
+- Uzun işlemlerde anlık geri bildirim (loading spinner, progress veya skeleton) göster; arayüz donmuş gibi görünmesin.
+- Boş durum (empty state) ve hata durumu için kullanıcıyı yönlendiren kısa metin + kurtarma aksiyonu ekle.
+
+## CSS / Tasarım tokenları
 
 ```css
 :root {
@@ -3081,7 +3375,13 @@ Bu stil HTML oyun alanindaki `Claymorphism` tasarimina karsilik gelir.
 }
 ```
 
-## Etkilesim kurallari
+
+### Spacing standardı
+- 4px temel ızgara (4 / 8 / 12 / 16 / 24 / 32px) dışına çıkma.
+- İlişkili elemanlar arasında 6-8px, bileşen grupları arasında 12-16px, ana bölümler arasında 20-24px boşluk bırak.
+- Tıklanabilir kontrollerde minimum 28-32px yükseklik ve rahat iç dolgu (padding) kullan.
+
+## Etkileşim kuralları
 - Hover'da yuzey hafif yukselebilir ama shadow abartilmamali.
 - Active durumda buton ic golgeye donebilir.
 - Focus state pastel zeminde kaybolmamali; net outline kullan.
@@ -3103,7 +3403,21 @@ Bu stil HTML oyun alanindaki `Claymorphism` tasarimina karsilik gelir.
 - Radius degerlerini rastgele degistirmek.
 - Focus state'i sadece shadow ile anlatmak.
 
-## AI uretim promptu
+
+## Derinleştirme kontrol listesi
+- [ ] Renk kontrastı tüm tema ve durumlarda WCAG AA standardını karşılıyor mu?
+- [ ] Klavye ile gezinme (Tab, Enter, Esc, kısayollar) ve görünür focus halkası çalışıyor mu?
+- [ ] Boş, yükleniyor ve hata durumları tasarım diline uygun şekilde ele alındı mı?
+- [ ] Pencere yeniden boyutlandırıldığında metin kesilmesi veya taşma oluşuyor mu?
+- [ ] Tüm tokenlar tek merkezden (CSS variables / tema dosyası) yönetiliyor mu?
+
+## Uygulama iskeleti önerisi
+- `src/theme/tokens.css` (veya platform tema sözlüğü): renk, tipografi, radius, gölge ve spacing sabitleri.
+- `src/layout/AppShell.*`: ana pencere iskeleti, başlık çubuğu, yan panel ve içerik yerleşimi.
+- `src/components/*`: tekrar kullanılabilir buton, kart, girdi, durum rozeti ve modal/drawer bileşenleri.
+- `src/views/*`: bu stilin ana kullanım senaryosuna uygun ekranlar ve etkileşimli durum örnekleri.
+
+## AI üretim promptu
 
 ```text
 Claymorphism UI stilinde pastel renkli, buyuk radiuslu ve ic/dis yumusak golgeli bir kisisel asistan veya yaratici arac paneli tasarla. Clay card, soft input, rounded select, pill toggle, slider, avatar chip, progress bar, friendly empty state ve rounded primary/secondary button olsun. Kontrast, focus ring, error state, disabled state ve loading state okunabilir kalsin.
@@ -3115,4 +3429,3 @@ Claymorphism UI stilinde pastel renkli, buyuk radiuslu ve ic/dis yumusak golgeli
 - Metin kontrasti yeterli.
 - Form kontrolleri ve butonlar ayni radius/golge diline sahip.
 - Focus, error, disabled ve loading durumlari tanimli.
-

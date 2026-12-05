@@ -11,27 +11,35 @@ const SKILLS_DIR = path.join(PROJECT_ROOT, "skills");
 const TARGETS = {
   claude: {
     label: "Claude Code user install",
-    root: () => path.join(os.homedir(), ".claude", "skills", PACKAGE_ID)
+    root: () => path.join(os.homedir(), ".claude", "skills")
   },
   "claude-project": {
     label: "Claude Code project install",
-    root: () => path.join(process.cwd(), ".claude", "skills", PACKAGE_ID)
+    root: () => path.join(process.cwd(), ".claude", "skills")
   },
   codex: {
     label: "Codex user install",
-    root: () => path.join(os.homedir(), ".codex", "skills", PACKAGE_ID)
+    root: () => path.join(os.homedir(), ".codex", "skills")
   },
   "codex-project": {
     label: "Codex project install",
-    root: () => path.join(process.cwd(), ".codex", "skills", PACKAGE_ID)
+    root: () => path.join(process.cwd(), ".codex", "skills")
   },
   cursor: {
     label: "Cursor project install",
-    root: () => path.join(process.cwd(), ".cursor", "skills", PACKAGE_ID)
+    root: () => path.join(process.cwd(), ".cursor", "skills")
   },
   opencode: {
     label: "OpenCode user install",
-    root: () => path.join(os.homedir(), ".opencode", "skills", PACKAGE_ID)
+    root: () => path.join(os.homedir(), ".config", "opencode", "skills")
+  },
+  antigravity: {
+    label: "Antigravity user install",
+    root: () => path.join(os.homedir(), ".gemini", "antigravity", "skills")
+  },
+  agents: {
+    label: "Universal agents user install",
+    root: () => path.join(os.homedir(), ".agents", "skills")
   }
 };
 
@@ -40,30 +48,36 @@ function usage() {
 Desktop UI Design Skills installer
 
 Usage:
-  desktop-ui-design-skills --target <target> [--skills <ids>] [--dry-run] [--json]
-  desktop-ui-design-skills --list
+  ui-design-skills --target <target> [--skills <ids>] [--nested] [--dry-run] [--json]
+  ui-design-skills --target <target> --uninstall [--skills <ids>] [--nested] [--dry-run] [--json]
+  ui-design-skills --list
 
 Targets:
-  claude          Install into ~/.claude/skills/desktop-ui-design-skills
-  claude-project  Install into ./.claude/skills/desktop-ui-design-skills
-  codex           Install into ~/.codex/skills/desktop-ui-design-skills
-  codex-project   Install into ./.codex/skills/desktop-ui-design-skills
-  cursor          Install into ./.cursor/skills/desktop-ui-design-skills
-  opencode        Install into ~/.opencode/skills/desktop-ui-design-skills
+  claude          Install into ~/.claude/skills/<skill-id>
+  claude-project  Install into ./.claude/skills/<skill-id>
+  codex           Install into ~/.codex/skills/<skill-id>
+  codex-project   Install into ./.codex/skills/<skill-id>
+  cursor          Install into ./.cursor/skills/<skill-id>
+  opencode        Install into ~/.config/opencode/skills/<skill-id>
+  antigravity     Install into ~/.gemini/antigravity/skills/<skill-id>
+  agents          Install into ~/.agents/skills/<skill-id>
 
 Options:
   --skills <ids>  Comma-separated skill folder IDs or numbers.
                   Examples: 01-glassmorphism-dashboard,14-data-table-admin-ui
                   Examples: 1,14,16
-  --dry-run       Print the install plan without copying files.
+  --nested        Install under a package subfolder (<target>/${PACKAGE_ID}/<skill-id>).
+  --uninstall     Remove installed skills from the selected target.
+  --dry-run       Print the plan without modifying files.
   --json          Emit machine-readable JSON.
   --list          List available skills.
   --help          Show this help.
 
 Examples:
-  desktop-ui-design-skills --target claude
-  desktop-ui-design-skills --target codex --skills 4,15,16
-  desktop-ui-design-skills --target claude-project --dry-run
+  ui-design-skills --target claude
+  ui-design-skills --target codex --skills 4,15,16
+  ui-design-skills --target antigravity --dry-run
+  ui-design-skills --target claude --uninstall
 `.trim();
 }
 
@@ -72,6 +86,8 @@ function parseArgs(argv) {
   const options = {
     target: "claude",
     skills: null,
+    nested: false,
+    uninstall: false,
     dryRun: false,
     json: false,
     list: false,
@@ -96,6 +112,10 @@ function parseArgs(argv) {
       if (profile && profile !== "all") {
         throw new Error(`Unsupported profile "${profile}". Only "all" is available.`);
       }
+    } else if (arg === "--nested") {
+      options.nested = true;
+    } else if (arg === "--uninstall" || arg === "--remove") {
+      options.uninstall = true;
     } else if (arg === "--dry-run") {
       options.dryRun = true;
     } else if (arg === "--json") {
@@ -150,8 +170,10 @@ function createPlan(options) {
 
   const available = listSkills();
   const selected = selectSkills(options.skills, available);
-  const installRoot = TARGETS[options.target].root();
+  const baseRoot = TARGETS[options.target].root();
+  const installRoot = options.nested ? path.join(baseRoot, PACKAGE_ID) : baseRoot;
   const operations = selected.map((skill) => ({
+    action: options.uninstall ? "remove" : "copy",
     skill,
     source: path.join(SKILLS_DIR, skill),
     destination: path.join(installRoot, skill)
@@ -159,16 +181,40 @@ function createPlan(options) {
 
   return {
     packageId: PACKAGE_ID,
+    action: options.uninstall ? "uninstall" : "install",
     target: options.target,
     targetLabel: TARGETS[options.target].label,
+    nested: options.nested,
     installRoot,
     selectedSkills: selected,
     operations,
-    installStatePath: path.join(installRoot, "install-state.json")
+    installStatePath: path.join(installRoot, `.${PACKAGE_ID}-state.json`)
   };
 }
 
 function applyPlan(plan) {
+  if (plan.action === "uninstall") {
+    for (const operation of plan.operations) {
+      fs.rmSync(operation.destination, { recursive: true, force: true });
+    }
+    if (fs.existsSync(plan.installStatePath)) {
+      try {
+        const state = JSON.parse(fs.readFileSync(plan.installStatePath, "utf8"));
+        const remaining = (state.skills || []).filter((s) => !plan.selectedSkills.includes(s));
+        if (remaining.length === 0) {
+          fs.rmSync(plan.installStatePath, { force: true });
+        } else {
+          state.skills = remaining;
+          state.updatedAt = new Date().toISOString();
+          fs.writeFileSync(plan.installStatePath, JSON.stringify(state, null, 2));
+        }
+      } catch {
+        fs.rmSync(plan.installStatePath, { force: true });
+      }
+    }
+    return plan;
+  }
+
   for (const operation of plan.operations) {
     copyDirectory(operation.source, operation.destination);
   }
@@ -177,6 +223,7 @@ function applyPlan(plan) {
   fs.writeFileSync(plan.installStatePath, JSON.stringify({
     packageId: plan.packageId,
     target: plan.target,
+    nested: plan.nested,
     installedAt: new Date().toISOString(),
     skills: plan.selectedSkills
   }, null, 2));
@@ -185,17 +232,27 @@ function applyPlan(plan) {
 }
 
 function printPlan(plan, dryRun) {
-  console.log(`${dryRun ? "Dry-run install plan" : "Applying install plan"}:\n`);
+  const modeLabel = plan.action === "uninstall"
+    ? (dryRun ? "Dry-run uninstall plan" : "Applying uninstall plan")
+    : (dryRun ? "Dry-run install plan" : "Applying install plan");
+
+  console.log(`${modeLabel}:\n`);
   console.log(`Package: ${plan.packageId}`);
   console.log(`Target: ${plan.target} (${plan.targetLabel})`);
   console.log(`Install root: ${plan.installRoot}`);
   console.log(`Skills: ${plan.selectedSkills.length}`);
   console.log("\nFile operations:");
   for (const operation of plan.operations) {
-    console.log(`- ${operation.skill} -> ${operation.destination}`);
+    if (operation.action === "remove") {
+      console.log(`- remove ${operation.destination}`);
+    } else {
+      console.log(`- ${operation.skill} -> ${operation.destination}`);
+    }
   }
   if (!dryRun) {
-    console.log(`\nDone. Install-state written to ${plan.installStatePath}`);
+    console.log(plan.action === "uninstall"
+      ? `\nDone. Removed ${plan.selectedSkills.length} skill(s).`
+      : `\nDone. Install-state written to ${plan.installStatePath}`);
   }
 }
 
