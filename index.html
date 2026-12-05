@@ -162,6 +162,10 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 }
 .btn:hover{border-color:rgba(255,255,255,.24);background:rgba(30,36,58,.9)}
 .btn.pri{background:linear-gradient(135deg,#6366f1,#8b5cf6);border-color:transparent;color:#fff}
+.gh{padding:0 0 0 12px;gap:8px;overflow:hidden;height:36px}
+.gh>span:first-of-type{padding-right:12px}
+.gh .stars{display:flex;align-items:center;gap:4px;height:100%;padding:0 11px;border-left:1px solid var(--page-line);background:rgba(0,0,0,.35);color:#fbbf24}
+.gh .stars b{color:var(--page-text)}
 
 /* Hero */
 .hero{padding:52px 0 28px;text-align:center}
@@ -395,7 +399,11 @@ footer a{color:#e2e8f0;text-decoration:none;border-bottom:1px dotted rgba(255,25
   <nav class="nav">
     <a class="btn hide-sm" href="#catalog">19 Skills</a>
     <a class="btn hide-sm" href="./playground.html">Full Playground</a>
-    <a class="btn pri" href="https://github.com/umutc6230/ui-design-skills-pack" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn gh" href="https://github.com/umutc6230/ui-design-skills-pack" target="_blank" rel="noopener" aria-label="Star on GitHub">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      <span>Star</span>
+      <span class="stars" id="stars" hidden>★ <b id="starN"></b></span>
+    </a>
   </nav>
 </div></header>
 
@@ -558,6 +566,12 @@ footer a{color:#e2e8f0;text-decoration:none;border-bottom:1px dotted rgba(255,25
 <script>
 const $=id=>document.getElementById(id);
 function toast(m){const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove("on"),1800);}
+
+// 0. Live GitHub Star Count
+fetch("https://api.github.com/repos/umutc6230/ui-design-skills-pack")
+  .then(r=>r.ok?r.json():null)
+  .then(d=>{if(d&&d.stargazers_count!=null){$("starN").textContent=d.stargazers_count>=1000?(d.stargazers_count/1000).toFixed(1)+"k":d.stargazers_count;$("stars").hidden=false;document.querySelector(".gh>span").style.paddingRight="0";}})
+  .catch(()=>{});
 
 // 1. Live Style Morph
 $("morphBar").onclick=e=>{
