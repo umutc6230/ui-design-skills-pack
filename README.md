@@ -1,7 +1,7 @@
 <h1 align="center">UI Design Skills Pack</h1>
 
 <p align="center">
-  19 installable desktop UI/UX design skills for Claude Code, Codex, Cursor, OpenCode, Antigravity, and AI coding agents.
+  33 installable desktop UI/UX design skills for Claude Code, Codex, Cursor, OpenCode, Antigravity, and AI coding agents.
 </p>
 
 <p align="center">
@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <img alt="Skills" src="https://img.shields.io/badge/skills-19-4f46e5?style=flat-square">
-  <img alt="Version" src="https://img.shields.io/badge/version-0.1.0-0ea5e9?style=flat-square">
+  <img alt="Skills" src="https://img.shields.io/badge/skills-33-4f46e5?style=flat-square">
+  <img alt="Version" src="https://img.shields.io/badge/version-0.2.0-0ea5e9?style=flat-square">
   <img alt="Node" src="https://img.shields.io/badge/node-%3E%3D18-339933?style=flat-square&logo=node.js&logoColor=white">
   <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-plugin-f59e0b?style=flat-square">
   <img alt="Codex" src="https://img.shields.io/badge/Codex-plugin-10b981?style=flat-square">
@@ -26,7 +26,7 @@
 
 ## Overview
 
-**UI Design Skills Pack** is a portable, installable Markdown skill library for AI coding agents. Each of the 19 skills defines one complete desktop UI style: visual identity, color palette and usage rules, typography hierarchy, responsive desktop layout, component states, CSS/design tokens, spacing standards, accessibility checklist, starter project skeleton, implementation prompt, and acceptance criteria.
+**UI Design Skills Pack** is a portable, installable Markdown skill library for AI coding agents. Each of the 33 skills defines one complete desktop UI style: visual identity, color palette and usage rules, typography hierarchy, responsive desktop layout, component states, CSS/design tokens, spacing standards, accessibility checklist, starter project skeleton, implementation prompt, and acceptance criteria.
 
 Works across **Electron, Tauri, WinUI, WPF, WinForms, Avalonia, PyQt, and web-based desktop shells**.
 
@@ -38,7 +38,7 @@ Live interactive playground: [https://desktop-ui-design-skills.vercel.app](https
   <tr>
     <td width="50%" align="center">
       <img src="docs/screenshots/playground-overview.png" alt="Interactive Playground Overview" width="100%">
-      <br><sub><b>Interactive Playground</b> - Browse all 19 desktop styles</sub>
+      <br><sub><b>Interactive Playground</b> - Browse all 33 desktop styles</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/screenshots/glassmorphism-dashboard.png" alt="Skill 01 - Glassmorphism Dashboard" width="100%">
@@ -59,7 +59,8 @@ Live interactive playground: [https://desktop-ui-design-skills.vercel.app](https
 
 ## Key Features
 
-- **19 Complete Desktop UI Styles:** From Glassmorphism, Fluent Windows 11, and Dark Developer UI to Kanban Boards, Data Table Admin, AI Chat + Tool Panel, Classic WinForms, Neo-Brutalism, and Claymorphism.
+- **33 Complete Desktop UI Styles:** Covering both visual/aesthetic systems (Liquid Glass macOS, Swiss Editorial, Material 3 Expressive, Linear Precision, Tactile Hardware, E-Ink Paper, Blueprint CAD, Retro Pixel OS) and professional desktop layouts (Bento Grid, Node-Based Graph Editor, Timeline & DAW, Infinite Canvas + Inspector, Master-Detail 3-Pane, Dense Telemetry Terminal).
+- **Composable Layer Metadata:** `manifests/skills.json` tags every skill as `aesthetic`, `layout`, or `hybrid` so coding agents can combine a visual style with a structural layout cleanly.
 - **Bilingual Trigger Descriptions:** Every `SKILL.md` frontmatter includes English and Turkish trigger keywords so agents match reliably regardless of prompt language.
 - **Flat-First Agent Discovery:** Installs directly into `~/.claude/skills/<skill-id>`, `~/.codex/skills/<skill-id>`, `~/.gemini/antigravity/skills/<skill-id>`, `~/.config/opencode/skills/<skill-id>`, or `~/.agents/skills/<skill-id>` so agents detect skills automatically.
 - **Interactive HTML Demos & Playground:** Every skill has a matching standalone demo under `demo/` plus a unified `playground.html`.
@@ -71,7 +72,7 @@ Live interactive playground: [https://desktop-ui-design-skills.vercel.app](https
 ```mermaid
 flowchart LR
     Repo["ui-design-skills-pack"] --> Manifest["manifests/skills.json"]
-    Repo --> Skills["skills/01..19/SKILL.md"]
+    Repo --> Skills["skills/01..33/SKILL.md"]
     Repo --> Demos["demo/ + playground.html"]
     Skills --> Sync["scripts/sync-all-skills.js"]
     Sync --> Bundle["ALL_SKILLS.md"]
@@ -89,7 +90,7 @@ flowchart LR
 ### One-Command Install via npx
 
 ```bash
-# Install all 19 skills for Claude Code
+# Install all 33 skills for Claude Code
 npx github:umutc6230/ui-design-skills-pack --target claude
 
 # Install for Codex
@@ -179,6 +180,20 @@ Pass `--nested` if you prefer grouping all skills under a `<target>/desktop-ui-d
 | 17 | [Cyberpunk HUD UI](./skills/17-cyberpunk-hud-ui/SKILL.md) | [Preview](./demo/17-cyberpunk-hud-ui-register.html) | Gaming overlays, hardware telemetry HUDs |
 | 18 | [Neo-Brutalism UI](./skills/18-neo-brutalism-ui/SKILL.md) | [Preview](./demo/18-neo-brutalism-ui-register.html) | Bold indie tools, expressive creative SaaS |
 | 19 | [Claymorphism UI](./skills/19-claymorphism-ui/SKILL.md) | [Preview](./demo/19-claymorphism-ui-register.html) | Playful consumer utilities, friendly onboarding |
+| 20 | [Liquid Glass macOS UI](./skills/20-liquid-glass-macos-ui/SKILL.md) | [Preview](./demo/20-liquid-glass-macos-ui-register.html) | Native macOS shells, optical floating toolbars, sync apps |
+| 21 | [Bento Grid Dashboard](./skills/21-bento-grid-ui/SKILL.md) | [Preview](./demo/21-bento-grid-ui-register.html) | Modular asymmetric KPI hubs, executive SaaS overviews |
+| 22 | [Swiss Editorial UI](./skills/22-swiss-editorial-ui/SKILL.md) | [Preview](./demo/22-swiss-editorial-ui-register.html) | Publishing, documentation, research, clean enterprise tools |
+| 23 | [Material 3 Expressive UI](./skills/23-material-expressive-ui/SKILL.md) | [Preview](./demo/23-material-expressive-ui-register.html) | Tonal cross-platform apps, navigation rail productivity suites |
+| 24 | [Linear Precision Dark UI](./skills/24-linear-precision-ui/SKILL.md) | [Preview](./demo/24-linear-precision-ui-register.html) | Keyboard-first issue trackers, roadmaps, fast B2B SaaS |
+| 25 | [Node-Based Graph Editor](./skills/25-node-editor-ui/SKILL.md) | [Preview](./demo/25-node-editor-ui-register.html) | AI agent pipelines, shader graphs, automation & ETL builders |
+| 26 | [Timeline & DAW Editor](./skills/26-timeline-daw-ui/SKILL.md) | [Preview](./demo/26-timeline-daw-ui-register.html) | Video editors, audio DAWs, animation & trace timelines |
+| 27 | [Infinite Canvas + Inspector](./skills/27-canvas-inspector-ui/SKILL.md) | [Preview](./demo/27-canvas-inspector-ui-register.html) | Vector/diagram editors, whiteboards, scene & UI builders |
+| 28 | [Master-Detail 3-Pane UI](./skills/28-master-detail-ui/SKILL.md) | [Preview](./demo/28-master-detail-ui-register.html) | Email clients, note apps, RSS readers, ticket queues |
+| 29 | [Dense Telemetry Terminal](./skills/29-dense-telemetry-terminal-ui/SKILL.md) | [Preview](./demo/29-dense-telemetry-terminal-ui-register.html) | Trading desks, NOC monitoring, GPU/server cluster telemetry |
+| 30 | [Tactile Hardware UI](./skills/30-tactile-hardware-ui/SKILL.md) | [Preview](./demo/30-tactile-hardware-ui-register.html) | Audio synths, hardware controllers, signature indie utilities |
+| 31 | [E-Ink Paper Focus UI](./skills/31-eink-paper-ui/SKILL.md) | [Preview](./demo/31-eink-paper-ui-register.html) | Distraction-free writers, PDF/book readers, deep study apps |
+| 32 | [Technical Blueprint CAD UI](./skills/32-blueprint-cad-ui/SKILL.md) | [Preview](./demo/32-blueprint-cad-ui-register.html) | CAD/CAM, PCB design, robotics, 3D slicers, simulators |
+| 33 | [Retro Pixel OS UI](./skills/33-retro-pixel-os-ui/SKILL.md) | [Preview](./demo/33-retro-pixel-os-ui-register.html) | Pixel-art tools, chiptune apps, retro game launchers |
 
 ## Project Structure
 
@@ -187,14 +202,14 @@ ui-design-skills-pack/
 ├── .claude-plugin/          # Claude Code plugin manifest
 ├── .codex-plugin/           # Codex plugin manifest
 ├── .github/workflows/       # GitHub Actions CI validation
-├── demo/                    # 19 standalone interactive HTML demos
+├── demo/                    # 33 standalone interactive HTML demos
 ├── docs/screenshots/        # Real rendered screenshots for README & plugins
 ├── manifests/skills.json    # Machine-readable skill catalog
 ├── scripts/
 │   ├── install-apply.js     # Cross-agent CLI installer & uninstaller
 │   ├── sync-all-skills.js   # Rebuilds ALL_SKILLS.md from skills/
 │   └── validate.js          # Structure, parity, version & URL validator
-├── skills/                  # 19 individual SKILL.md directories
+├── skills/                  # 33 individual SKILL.md directories
 ├── ALL_SKILLS.md            # Bundled single-file edition
 ├── index.html               # Landing page
 ├── playground.html          # Unified interactive playground

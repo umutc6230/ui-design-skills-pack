@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Timeline & DAW Editor - Live Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  :root{--bg:#121316;--panel:#1a1c21;--lane:#16181d;--line:#2e323d;--text:#e5e7eb;--muted:#9ca3af;--play:#f59e0b;}
+  body{min-height:100vh;background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;display:flex;flex-direction:column}
+  .transport{height:54px;background:var(--panel);border-bottom:1px solid var(--line);padding:0 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .tc{font-family:'JetBrains Mono',monospace;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;background:#090a0c;padding:6px 14px;border-radius:6px;border:1px solid var(--line);color:#fbbf24}
+  .tbtn{background:#23262e;color:var(--text);border:1px solid var(--line);padding:6px 12px;border-radius:6px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+  .tbtn.on{background:var(--play);color:#111;border-color:var(--play)}
+  .timeline{flex:1;display:grid;grid-template-columns:210px 1fr;border-top:1px solid var(--line)}
+  .heads{background:var(--panel);border-right:1px solid var(--line)}
+  .tr-head{height:64px;padding:10px 12px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}
+  .ms{display:flex;gap:5px}
+  .ms button{width:24px;height:22px;border-radius:4px;border:1px solid var(--line);background:#23262e;color:var(--muted);font-size:10px;font-weight:700;cursor:pointer}
+  .ms button.m.on{background:#ef4444;color:#fff;border-color:#ef4444}
+  .ms button.s.on{background:#eab308;color:#111;border-color:#eab308}
+  .tracks{position:relative;overflow-x:auto;background:var(--lane)}
+  .lane{height:64px;border-bottom:1px solid var(--line);position:relative;display:flex;align-items:center}
+  .clip{position:absolute;height:44px;border-radius:5px;padding:6px 10px;font-size:11px;font-weight:700;color:#fff;cursor:pointer;border:1px solid rgba(255,255,255,.2)}
+  .clip.sel{outline:2px solid #fff}
+  .clip.muted{opacity:.28}
+  .playhead{position:absolute;top:0;bottom:0;width:2px;background:var(--play);left:120px;pointer-events:none;z-index:5}
+  .scrub{padding:12px 18px;background:var(--panel);border-top:1px solid var(--line);display:flex;align-items:center;gap:14px;font-size:12px}
+</style>
+</head>
+<body>
+<header class="transport">
+  <div style="display:flex;gap:8px">
+    <button class="tbtn on" id="playBtn" type="button">Play</button>
+    <button class="tbtn" id="stopBtn" type="button">Stop</button>
+    <button class="tbtn" id="loopBtn" type="button">Loop</button>
+  </div>
+  <div class="tc" id="tc">00:00:12:08</div>
+  <div style="font-size:12px;color:var(--muted);font-family:'JetBrains Mono',monospace">120 BPM | 60 FPS</div>
+</header>
+<section class="timeline">
+  <div class="heads">
+    <div class="tr-head"><strong style="font-size:12px">V1 - Main Cut</strong><div class="ms"><button class="m" data-tr="0" type="button">M</button><button class="s" data-tr="0" type="button">S</button></div></div>
+    <div class="tr-head"><strong style="font-size:12px">A1 - Synth Bed</strong><div class="ms"><button class="m" data-tr="1" type="button">M</button><button class="s" data-tr="1" type="button">S</button></div></div>
+    <div class="tr-head"><strong style="font-size:12px">FX - Keyframes</strong><div class="ms"><button class="m" data-tr="2" type="button">M</button><button class="s" data-tr="2" type="button">S</button></div></div>
+  </div>
+  <div class="tracks" id="tracks">
+    <div class="playhead" id="ph"></div>
+    <div class="lane" data-tr="0"><div class="clip sel" style="left:24px;width:210px;background:#2563eb">intro_shot_4k.mov</div><div class="clip" style="left:250px;width:260px;background:#1d4ed8">ui_walkthrough.mov</div></div>
+    <div class="lane" data-tr="1"><div class="clip" style="left:24px;width:486px;background:#059669">ambient_pulse_120bpm.wav</div></div>
+    <div class="lane" data-tr="2"><div class="clip" style="left:140px;width:190px;background:#7c3aed">color_grade_lut.fx</div></div>
+  </div>
+</section>
+<footer class="scrub">
+  <span>Playhead Scrub:</span>
+  <input id="scrub" type="range" min="0" max="540" value="120" style="flex:1;accent-color:#f59e0b">
+  <span id="selClip" style="color:var(--muted)">Selected: intro_shot_4k.mov</span>
+</footer>
+<script>
+const ph=document.getElementById('ph'),tc=document.getElementById('tc'),sc=document.getElementById('scrub');
+function setPh(v){ph.style.left=v+'px';const sec=Math.floor(v/10),fr=v%10;tc.textContent='00:00:'+String(sec).padStart(2,'0')+':'+String(fr*2).padStart(2,'0');}
+sc.oninput=()=>setPh(+sc.value);
+document.querySelectorAll('.clip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.clip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');document.getElementById('selClip').textContent='Selected: '+c.textContent;});
+document.querySelectorAll('.ms .m').forEach(b=>b.onclick=()=>{b.classList.toggle('on');document.querySelectorAll('.lane[data-tr="'+b.dataset.tr+'"] .clip').forEach(c=>c.classList.toggle('muted',b.classList.contains('on')));});
+document.querySelectorAll('.ms .s').forEach(b=>b.onclick=()=>b.classList.toggle('on'));
+let timer=null;
+document.getElementById('playBtn').onclick=()=>{if(timer){clearInterval(timer);timer=null;return;}timer=setInterval(()=>{let v=(+sc.value+4)%540;sc.value=v;setPh(v);},80);};
+document.getElementById('stopBtn').onclick=()=>{clearInterval(timer);timer=null;sc.value=0;setPh(0);};
+</script>
+</body>
+</html>

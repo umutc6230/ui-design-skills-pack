@@ -174,7 +174,7 @@
             </div>
             <div>
                 <h1 class="font-extrabold text-base tracking-tight flex items-center gap-2">
-                    UI Design Lab v2.5 <span class="bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs px-2.5 py-0.5 rounded-full font-medium">19 Premium Styles</span>
+                    UI Design Lab v3.0 <span class="bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs px-2.5 py-0.5 rounded-full font-medium">33 Premium Styles</span>
                 </h1>
                 <p class="text-[11px] text-slate-500 dark:text-slate-400">At Least 10 Active Form Components Per Style & Live Event Log</p>
             </div>
@@ -2421,6 +2421,353 @@ Generate code utilizing Tailwind CSS.</textarea>
                     <div class="flex gap-2 justify-end pt-3 border-t border-pink-100 dark:border-pink-900 mt-3">
                         <button id="cl_btn_clear" class="px-3 py-1.5 bg-white/80 hover:bg-white rounded-full text-slate-600 shadow-[4px_4px_10px_rgba(0,0,0,0.05)] active:shadow-inner">Clear</button>
                         <button id="cl_btn_save" class="px-4 py-1.5 bg-pink-500 hover:bg-pink-600 text-white font-bold rounded-full shadow-[4px_4px_10px_rgba(244,63,94,0.3)] active:shadow-inner">Save</button>
+                    </div>
+                </div>`
+            },
+            {
+                id: 20,
+                name: "Liquid Glass macOS UI",
+                desc: "Optical frosted vibrancy, floating capsule segmented toolbar, and crisp 1px specular rims inspired by native macOS.",
+                app: "macOS desktop shells, creative utilities, native sync tools",
+                icon: "fa-brands fa-apple",
+                classes: "bg-white/60 backdrop-blur-2xl border border-white/75 rounded-2xl shadow-xl",
+                tips: [
+                    "Keep glass strictly on floating toolbars and sidebars; keep dense content legible.",
+                    "Add a 1px inset top specular border for realistic optical depth."
+                ],
+                useCases: ["macOS Native Apps", "Cloud Sync Panels", "Creative Suites"],
+                html: `
+                <div class="w-full max-w-xl p-5 rounded-2xl bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl border border-white/70 dark:border-white/15 shadow-2xl text-left space-y-4">
+                    <div class="flex items-center justify-between border-b border-slate-200/70 dark:border-slate-700/60 pb-3">
+                        <div class="flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-red-400"></span><span class="w-3 h-3 rounded-full bg-amber-400"></span><span class="w-3 h-3 rounded-full bg-emerald-400"></span><strong class="ml-2 text-xs">Liquid Glass Shell</strong></div>
+                        <div class="flex bg-slate-200/70 dark:bg-slate-800 p-0.5 rounded-full text-[10px] font-bold"><span class="px-2.5 py-0.5 rounded-full bg-white dark:bg-slate-700 shadow-sm">Personal</span><span class="px-2.5 py-0.5 text-slate-500">Team</span></div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 text-xs">
+                        <div><label class="block text-[10px] font-bold text-slate-500 mb-1">Workspace Name</label><input id="lg_name" type="text" value="Cupertino Studio" class="w-full px-3 py-1.5 rounded-xl bg-white/80 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 outline-none"></div>
+                        <div><label class="block text-[10px] font-bold text-slate-500 mb-1">Sync Region</label><select id="lg_region" class="w-full px-3 py-1.5 rounded-xl bg-white/80 dark:bg-slate-800 border border-slate-200 dark:border-slate-700"><option>Frankfurt EU</option><option>Cupertino US</option></select></div>
+                    </div>
+                    <div><label class="block text-[10px] font-bold text-slate-500 mb-1">Vibrancy Blur: <span id="lg_blurVal">24</span>px</label><input id="lg_blur" type="range" min="8" max="36" value="24" class="w-full accent-sky-500"></div>
+                    <div class="flex justify-between items-center pt-2 border-t border-slate-200/60 dark:border-slate-800">
+                        <label class="flex items-center gap-2 text-xs"><input id="lg_reduce" type="checkbox" class="accent-sky-500"> Reduce transparency fallback</label>
+                        <button id="lg_save" class="px-4 py-1.5 rounded-full bg-sky-500 hover:bg-sky-600 text-white text-xs font-bold shadow-md">Apply</button>
+                    </div>
+                </div>`
+            },
+            {
+                id: 21,
+                name: "Bento Grid Dashboard",
+                desc: "Modular 12-column asymmetric card mosaic pairing a hero KPI tile with compact trend, quota, and action cells.",
+                app: "Executive overviews, SaaS home hubs, personal command centers",
+                icon: "fa-solid fa-table-cells-large",
+                classes: "grid grid-cols-12 gap-4 bg-slate-950 text-white p-4 rounded-2xl",
+                tips: [
+                    "Keep gap and corner radius identical across every bento cell.",
+                    "Limit each tile to one clear metric or action; use tabular-nums."
+                ],
+                useCases: ["SaaS Home Screens", "Analytics Hubs", "System Summaries"],
+                html: `
+                <div class="w-full max-w-xl p-4 rounded-2xl bg-slate-950 text-slate-100 border border-slate-800 text-left space-y-3">
+                    <div class="grid grid-cols-12 gap-3">
+                        <div class="col-span-7 p-4 rounded-2xl bg-slate-900 border border-slate-800"><span class="text-[10px] text-slate-400 uppercase font-bold">Monthly Recurring</span><div class="text-2xl font-extrabold font-mono mt-1">$84,920</div><span class="inline-block mt-2 text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 font-bold">+18.4% MoM</span></div>
+                        <div class="col-span-5 p-4 rounded-2xl bg-indigo-600/20 border border-indigo-500/30 flex flex-col justify-between"><span class="text-[10px] text-indigo-300 uppercase font-bold">Active Agents</span><div class="text-2xl font-extrabold font-mono">24</div><span class="text-[10px] text-indigo-200">99.94% healthy</span></div>
+                        <div class="col-span-6 p-3 rounded-2xl bg-slate-900 border border-slate-800"><label class="text-[10px] text-slate-400 block mb-1">Timeframe</label><select id="bn_range" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2 py-1 text-xs"><option>Last 7 Days</option><option>Last 30 Days</option></select></div>
+                        <div class="col-span-6 p-3 rounded-2xl bg-slate-900 border border-slate-800"><label class="text-[10px] text-slate-400 block mb-1">Alert Threshold: <span id="bn_thVal">80</span>%</label><input id="bn_th" type="range" min="20" max="100" value="80" class="w-full accent-indigo-500"></div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 22,
+                name: "Swiss Editorial UI",
+                desc: "International Typographic Style with 1px hairline grid rules, serif/sans pairing, warm paper tones, and Swiss vermilion accent.",
+                app: "Publishing suites, documentation hubs, research & legal workspaces",
+                icon: "fa-solid fa-newspaper",
+                classes: "bg-[#faf9f6] text-[#141413] border border-[#d6d3cd] rounded-none",
+                tips: [
+                    "Separate sections with crisp 1px lines and whitespace instead of drop shadows.",
+                    "Reserve Swiss red strictly for the primary CTA and active index marker."
+                ],
+                useCases: ["Editorial CMS", "Knowledge Bases", "Research Tools"],
+                html: `
+                <div class="w-full max-w-xl bg-[#faf9f6] text-[#141413] border border-[#d6d3cd] text-left">
+                    <div class="px-5 py-2.5 border-b border-[#d6d3cd] flex justify-between text-[10px] font-bold tracking-widest uppercase"><span>MONOGRAPH // 22</span><span class="text-red-600">SWISS GRID</span></div>
+                    <div class="p-5 space-y-4">
+                        <h3 class="text-2xl font-serif font-bold leading-tight">Typographic Clarity Without Ornament</h3>
+                        <div class="grid grid-cols-2 gap-4 text-xs">
+                            <div><label class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-1">Author</label><input id="sw_author" type="text" value="Josef Muller" class="w-full bg-transparent border-b border-stone-900 py-1 outline-none"></div>
+                            <div><label class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-1">Archive Index</label><input id="sw_idx" type="text" value="VOL-04 / 2026" class="w-full bg-transparent border-b border-stone-900 py-1 outline-none font-mono"></div>
+                        </div>
+                        <div class="flex justify-end gap-2 pt-3 border-t border-[#d6d3cd]">
+                            <button id="sw_clear" class="px-3 py-1.5 border border-[#d6d3cd] text-[11px] font-bold uppercase">Clear</button>
+                            <button id="sw_pub" class="px-4 py-1.5 bg-[#141413] hover:bg-red-600 text-white text-[11px] font-bold uppercase">Publish</button>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 23,
+                name: "Material 3 Expressive UI",
+                desc: "Google Material 3 Expressive tonal surface hierarchy, navigation rail, squircle FAB, and adaptive pill shapes.",
+                app: "Cross-platform productivity apps, consumer desktop tools, Flutter/Web shells",
+                icon: "fa-solid fa-shapes",
+                classes: "bg-[#f3edf7] text-[#1d1b20] rounded-3xl",
+                tips: [
+                    "Use tonal surface steps instead of heavy shadows for elevation.",
+                    "Follow Filled > Tonal > Outlined > Text button hierarchy."
+                ],
+                useCases: ["Productivity Suites", "Cross-Platform Apps", "Consumer Utilities"],
+                html: `
+                <div class="w-full max-w-xl bg-[#fef7ff] text-[#1d1b20] rounded-3xl border border-purple-200/70 p-5 text-left space-y-4">
+                    <div class="flex justify-between items-center">
+                        <div><span class="text-[10px] font-bold text-[#6750a4] uppercase">Material 3 Tonal</span><h3 class="text-base font-extrabold">Expressive Workspace</h3></div>
+                        <button id="m3_fab" class="w-11 h-11 rounded-2xl bg-[#eaddff] text-[#21005d] font-bold text-lg shadow-sm">+</button>
+                    </div>
+                    <div class="bg-[#f3edf7] p-4 rounded-2xl space-y-3 text-xs">
+                        <input id="m3_task" type="text" value="Audit tonal color roles" class="w-full px-3.5 py-2 rounded-xl border border-[#79747e] bg-[#fef7ff] outline-none">
+                        <div class="flex flex-wrap gap-2"><span class="px-3 py-1 rounded-full bg-[#e8def8] text-[#21005d] font-bold text-[11px]">Design System</span><span class="px-3 py-1 rounded-full border border-[#79747e] text-[11px]">Desktop</span></div>
+                        <div class="flex justify-end gap-2 pt-1"><button id="m3_tonal" class="px-4 py-1.5 rounded-full bg-[#e8def8] text-[#21005d] font-bold">Draft</button><button id="m3_save" class="px-4 py-1.5 rounded-full bg-[#6750a4] text-white font-bold">Save</button></div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 24,
+                name: "Linear Precision Dark UI",
+                desc: "Ultra-refined dark SaaS workspace with 1px hairline borders, monospace IDs, keyboard-first lists, and zero visual noise.",
+                app: "Issue trackers, product roadmaps, high-speed B2B SaaS desktop apps",
+                icon: "fa-solid fa-bolt",
+                classes: "bg-[#08090a] text-[#f7f8f8] border border-white/10 rounded-xl",
+                tips: [
+                    "Keep list rows compact (40px) with monospace IDs and subtle kbd hints.",
+                    "Avoid heavy glow; rely on 1px hairline borders and instant 120ms feedback."
+                ],
+                useCases: ["Issue Trackers", "Sprint Planners", "Fast SaaS Clients"],
+                html: `
+                <div class="w-full max-w-xl bg-[#101114] text-[#f7f8f8] border border-white/10 rounded-xl overflow-hidden text-left text-xs">
+                    <div class="px-4 py-2.5 border-b border-white/10 flex justify-between items-center bg-[#08090a]"><strong>ENG / Active Cycle</strong><span class="font-mono text-[10px] px-1.5 py-0.5 rounded bg-white/10 text-slate-300">C New</span></div>
+                    <div class="divide-y divide-white/10">
+                        <div class="px-4 py-2.5 flex items-center gap-3 hover:bg-white/5"><span class="w-2 h-2 rounded-full bg-cyan-400"></span><span class="font-mono text-slate-400">ENG-204</span><span class="flex-1 truncate">Refine 1px hairline border tokens</span><span class="text-[10px] text-slate-400">In Progress</span></div>
+                        <div class="px-4 py-2.5 flex items-center gap-3 hover:bg-white/5"><span class="w-2 h-2 rounded-full bg-emerald-400"></span><span class="font-mono text-slate-400">ENG-205</span><span class="flex-1 truncate">Wire J/K keyboard list navigation</span><span class="text-[10px] text-slate-400">Done</span></div>
+                    </div>
+                    <div class="p-3 bg-[#08090a] border-t border-white/10 flex gap-2">
+                        <input id="lin_quick" type="text" placeholder="Quick-create issue..." class="flex-1 bg-[#17181c] border border-white/10 rounded-lg px-2.5 py-1.5 outline-none">
+                        <button id="lin_add" class="px-3 py-1.5 rounded-lg bg-[#5e6ad2] text-white font-bold">Create</button>
+                    </div>
+                </div>`
+            },
+            {
+                id: 25,
+                name: "Node-Based Graph Editor",
+                desc: "Spatial dot-grid canvas with typed input/output ports, bezier wire connections, execution badges, and node inspector.",
+                app: "AI agent pipelines, automation builders, shader graphs, ETL workflows",
+                icon: "fa-solid fa-diagram-project",
+                classes: "bg-[#0d1017] text-slate-100 border border-[#2e374d] rounded-xl",
+                tips: [
+                    "Keep input ports on the left and output ports on the right (left-to-right flow).",
+                    "Color-code ports by data type and keep detailed parameters in the right Inspector."
+                ],
+                useCases: ["AI Agent Flows", "Shader Editors", "Automation Builders"],
+                html: `
+                <div class="w-full max-w-xl p-4 rounded-xl bg-[#0d1017] text-slate-100 border border-[#2e374d] text-left space-y-3" style="background-image:radial-gradient(rgba(148,163,184,.2) 1px,transparent 1px);background-size:16px 16px;">
+                    <div class="flex justify-between items-center text-xs bg-[#161b26] px-3 py-2 rounded-lg border border-[#2e374d]"><strong>Graph Pipeline</strong><span class="font-mono text-[10px] text-emerald-400">● READY (142ms)</span></div>
+                    <div class="grid grid-cols-2 gap-4 text-[11px] font-mono">
+                        <div class="bg-[#161b26] border border-[#2e374d] rounded-lg overflow-hidden"><div class="px-3 py-1.5 bg-[#1f2636] font-bold">1. Webhook</div><div class="p-3 text-slate-400 flex justify-between"><span>POST /events</span><span class="text-emerald-400">●</span></div></div>
+                        <div class="bg-[#161b26] border-2 border-violet-500 rounded-lg overflow-hidden"><div class="px-3 py-1.5 bg-[#1f2636] font-bold">2. LLM Router</div><div class="p-3 text-slate-400 flex justify-between"><span class="text-emerald-400">●</span><span>json-strict</span><span class="text-sky-400">●</span></div></div>
+                    </div>
+                    <div class="flex gap-2 items-center text-xs bg-[#161b26] p-2.5 rounded-lg border border-[#2e374d]">
+                        <select id="ne_mode" class="flex-1 bg-[#0d1017] border border-[#2e374d] rounded px-2 py-1"><option>Streaming JSON</option><option>Batch Strict</option></select>
+                        <button id="ne_run" class="px-3 py-1 rounded bg-violet-600 text-white font-bold">Run Graph</button>
+                    </div>
+                </div>`
+            },
+            {
+                id: 26,
+                name: "Timeline & DAW Editor",
+                desc: "Studio-neutral multi-track timeline with transport controls, monospace timecode, mute/solo track headers, and playhead.",
+                app: "Video editors, audio DAWs, animation suites, trace profilers",
+                icon: "fa-solid fa-sliders",
+                classes: "bg-[#121316] text-slate-200 border border-[#2e323d] rounded-lg",
+                tips: [
+                    "Always use tabular-nums monospace for timecodes so digits never jitter.",
+                    "Keep the shell neutral dark so color-coded tracks and previews stay accurate."
+                ],
+                useCases: ["Video Editing", "Audio DAWs", "Performance Trace Timelines"],
+                html: `
+                <div class="w-full max-w-xl bg-[#121316] text-slate-200 border border-[#2e323d] rounded-lg overflow-hidden text-left text-xs">
+                    <div class="px-4 py-2.5 bg-[#1a1c21] border-b border-[#2e323d] flex justify-between items-center">
+                        <div class="flex gap-1.5"><button id="daw_play" class="px-2.5 py-1 rounded bg-amber-500 text-black font-bold">Play</button><button id="daw_stop" class="px-2.5 py-1 rounded bg-[#23262e] border border-[#2e323d]">Stop</button></div>
+                        <span class="font-mono font-bold text-amber-400 bg-black px-2.5 py-1 rounded border border-[#2e323d]">00:00:12:08</span>
+                    </div>
+                    <div class="divide-y divide-[#2e323d]">
+                        <div class="grid grid-cols-12 items-center"><div class="col-span-4 p-2.5 bg-[#1a1c21] border-r border-[#2e323d] font-bold">V1 Main Cut</div><div class="col-span-8 p-2"><div class="h-6 w-3/4 rounded bg-blue-600 px-2 flex items-center text-[10px] font-bold">intro_4k.mov</div></div></div>
+                        <div class="grid grid-cols-12 items-center"><div class="col-span-4 p-2.5 bg-[#1a1c21] border-r border-[#2e323d] font-bold">A1 Synth Bed</div><div class="col-span-8 p-2"><div class="h-6 w-full rounded bg-emerald-600 px-2 flex items-center text-[10px] font-bold">ambient_120bpm.wav</div></div></div>
+                    </div>
+                    <div class="px-4 py-2 bg-[#1a1c21] border-t border-[#2e323d] flex items-center gap-3"><span class="text-[10px] text-slate-400">Playhead: <span id="daw_phVal">40</span>%</span><input id="daw_ph" type="range" min="0" max="100" value="40" class="flex-1 accent-amber-500"></div>
+                </div>`
+            },
+            {
+                id: 27,
+                name: "Infinite Canvas + Inspector",
+                desc: "Figma-style 3-zone design workspace with left layers tree, centered artboard canvas, and right X/Y/W/H properties inspector.",
+                app: "Vector editors, diagram tools, whiteboards, UI/CAD builders",
+                icon: "fa-solid fa-vector-square",
+                classes: "bg-[#1e1e1e] text-white border border-[#3f3f46] rounded-lg",
+                tips: [
+                    "Dedicate at least 60% of the viewport to the central canvas.",
+                    "Keep Inspector numeric inputs compact in 2-column X|Y and W|H pairs."
+                ],
+                useCases: ["Vector Tools", "Diagramming Apps", "Scene Editors"],
+                html: `
+                <div class="w-full max-w-xl bg-[#2c2c2c] text-white border border-[#424242] rounded-lg overflow-hidden text-left text-xs">
+                    <div class="px-3 py-2 border-b border-[#424242] flex justify-between items-center"><strong>HeroCard.fig</strong><span class="text-[10px] text-sky-400 font-bold">Select (V) | 100%</span></div>
+                    <div class="grid grid-cols-12">
+                        <div class="col-span-3 p-2.5 border-r border-[#424242] space-y-1 text-[11px]"><div class="px-2 py-1 rounded bg-sky-500/25 text-white font-semibold">Frame / Hero</div><div class="px-2 py-1 text-slate-400">Text / Title</div></div>
+                        <div class="col-span-5 p-4 bg-[#1e1e1e] grid place-items-center"><div class="w-full h-24 rounded-lg bg-white text-slate-900 p-3 outline outline-2 outline-sky-500"><strong class="text-xs block">Artboard</strong><span class="text-[10px] text-slate-500">340 x 220</span></div></div>
+                        <div class="col-span-4 p-2.5 border-l border-[#424242] space-y-2 text-[11px]">
+                            <div class="grid grid-cols-2 gap-1.5"><div><label class="text-[9px] text-slate-400">W</label><input id="ci_w" type="number" value="340" class="w-full bg-[#383838] rounded px-1.5 py-0.5 font-mono"></div><div><label class="text-[9px] text-slate-400">H</label><input id="ci_h" type="number" value="220" class="w-full bg-[#383838] rounded px-1.5 py-0.5 font-mono"></div></div>
+                            <div><label class="text-[9px] text-slate-400">Radius: <span id="ci_rVal">12</span>px</label><input id="ci_r" type="range" min="0" max="32" value="12" class="w-full accent-sky-500"></div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 28,
+                name: "Master-Detail 3-Pane UI",
+                desc: "Three independent panes pairing folder navigation, scannable item feed, and sticky-toolbar reading/editing detail view.",
+                app: "Email clients, note managers, RSS readers, support ticket queues",
+                icon: "fa-solid fa-columns",
+                classes: "bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl",
+                tips: [
+                    "Give each of the 3 panes independent vertical scrolling.",
+                    "Differentiate unread items with both bold weight and a clear accent dot."
+                ],
+                useCases: ["Email Clients", "Note Apps", "Document Archives"],
+                html: `
+                <div class="w-full max-w-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden text-left text-xs grid grid-cols-12">
+                    <div class="col-span-3 bg-slate-50 dark:bg-slate-950 border-r border-slate-200 dark:border-slate-800 p-2.5 space-y-1">
+                        <div class="px-2 py-1 rounded bg-blue-50 dark:bg-blue-950/60 text-blue-600 font-bold flex justify-between"><span>Inbox</span><span>2</span></div>
+                        <div class="px-2 py-1 text-slate-500 flex justify-between"><span>Starred</span><span>1</span></div>
+                    </div>
+                    <div class="col-span-4 border-r border-slate-200 dark:border-slate-800 divide-y divide-slate-100 dark:divide-slate-800">
+                        <div class="p-2.5 bg-blue-50/70 dark:bg-blue-950/30"><strong class="block">● Maya Lin</strong><span class="text-[10px] text-slate-500">v0.2.0 Tokens Ready</span></div>
+                        <div class="p-2.5"><strong class="block font-medium">DevOps Bot</strong><span class="text-[10px] text-slate-500">CI Passed (33 skills)</span></div>
+                    </div>
+                    <div class="col-span-5 p-3 space-y-2">
+                        <strong class="text-sm block">v0.2.0 Tokens Ready</strong>
+                        <p class="text-[11px] text-slate-500 leading-relaxed">All 14 new desktop templates passed automated validation.</p>
+                        <input id="md_reply" type="text" placeholder="Quick reply..." class="w-full px-2 py-1 rounded border border-slate-200 dark:border-slate-700 bg-transparent">
+                    </div>
+                </div>`
+            },
+            {
+                id: 29,
+                name: "Dense Telemetry Terminal",
+                desc: "Bloomberg/Grafana-style high-density dark terminal with right-aligned tabular-nums, live tick deltas, and alert streams.",
+                app: "Trading desks, NOC monitoring, server/GPU clusters, quantitative tools",
+                icon: "fa-solid fa-chart-line",
+                classes: "bg-[#05070b] text-slate-200 border border-slate-800 font-mono",
+                tips: [
+                    "Right-align all numerical columns with tabular-nums and pair color with +/- signs.",
+                    "Provide a Pause Stream toggle and explicit Stale/Disconnected warning."
+                ],
+                useCases: ["Trading Terminals", "NOC Dashboards", "GPU Cluster Monitors"],
+                html: `
+                <div class="w-full max-w-xl bg-[#05070b] text-slate-200 border border-slate-800 font-mono text-[11px] text-left">
+                    <div class="px-3 py-1.5 bg-[#121a26] border-b border-slate-800 flex justify-between"><span class="text-emerald-400">● LIVE | EU-CLUSTER</span><span class="text-amber-400">RTT 11.4ms</span></div>
+                    <div class="p-3 space-y-1.5">
+                        <div class="grid grid-cols-4 text-slate-500 border-b border-slate-800 pb-1"><span>NODE</span><span class="text-right">CPU</span><span class="text-right">LAT</span><span class="text-right">DELTA</span></div>
+                        <div class="grid grid-cols-4"><span>GPU-EU-01</span><span class="text-right">74.2%</span><span class="text-right">9.2ms</span><span class="text-right text-emerald-400">+1.40%</span></div>
+                        <div class="grid grid-cols-4"><span>GPU-EU-02</span><span class="text-right">88.9%</span><span class="text-right">14.8ms</span><span class="text-right text-red-400">-2.10%</span></div>
+                    </div>
+                    <div class="px-3 py-2 bg-[#0b1018] border-t border-slate-800 flex justify-between items-center"><label class="flex items-center gap-1.5"><input id="tt_pause" type="checkbox"> Pause Stream</label><span class="text-amber-400">[WARN] p99 &gt; 18ms</span></div>
+                </div>`
+            },
+            {
+                id: 30,
+                name: "Tactile Hardware UI",
+                desc: "Teenage Engineering and Braun-inspired matte machined chassis, recessed OLED readout, physical keycaps, and safety orange actuator.",
+                app: "Audio synths, hardware controllers, signature indie utilities",
+                icon: "fa-solid fa-toggle-on",
+                classes: "bg-[#e6e5e0] text-[#1a1b1e] border-2 border-[#c2c0b6] rounded-2xl",
+                tips: [
+                    "Reserve safety orange strictly for 1-2 primary mechanical triggers.",
+                    "Give buttons fast 60ms press travel (translateY) and crisp silkscreen labels."
+                ],
+                useCases: ["Audio Tools", "MIDI/Hardware Panels", "Indie Utilities"],
+                html: `
+                <div class="w-full max-w-xl bg-[#e6e5e0] text-[#1a1b1e] border-2 border-[#c2c0b6] rounded-2xl p-4 text-left space-y-3 shadow-lg">
+                    <div class="flex justify-between text-[10px] font-bold tracking-widest uppercase text-zinc-600"><span>OP-UI // CONSOLE REV 02</span><span class="text-emerald-600">● PWR OK</span></div>
+                    <div class="bg-[#141518] text-white rounded-xl p-3 font-mono flex justify-between items-center"><div><div class="text-[9px] text-slate-400">FILTER CUTOFF</div><strong class="text-base">ANALOG MODE</strong></div><strong class="text-xl text-[#ff5500]"><span id="hw_cutVal">64</span>%</strong></div>
+                    <div><label class="text-[10px] font-bold uppercase text-zinc-600 block mb-1">CUTOFF FADER</label><input id="hw_cut" type="range" min="0" max="100" value="64" class="w-full accent-[#ff5500]"></div>
+                    <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+                        <button id="hw_a1" class="py-2 rounded-lg bg-[#f4f3ef] border border-[#c5c3ba] shadow-[0_3px_0_#b0aea4] active:translate-y-0.5">A1 SYNTH</button>
+                        <button id="hw_a2" class="py-2 rounded-lg bg-[#f4f3ef] border border-[#c5c3ba] shadow-[0_3px_0_#b0aea4] active:translate-y-0.5">A2 TAPE</button>
+                        <button id="hw_go" class="py-2 rounded-lg bg-[#ff5500] text-white shadow-[0_3px_0_#b33b00] active:translate-y-0.5">APPLY</button>
+                    </div>
+                </div>`
+            },
+            {
+                id: 31,
+                name: "E-Ink Paper Focus UI",
+                desc: "Distraction-free slow-tech interface with warm paper white, AAA ink contrast, zero gradients, and instant transitions.",
+                app: "Writing apps, PDF/book readers, journaling, deep-focus study tools",
+                icon: "fa-solid fa-book-open",
+                classes: "bg-[#fdfbf7] text-[#1a1a1a] border border-[#d8d3c8]",
+                tips: [
+                    "Remove all gradients, blurs, and bouncy animations.",
+                    "Use inverted black/white contrast for active buttons and keep line width ~70ch."
+                ],
+                useCases: ["Book/PDF Readers", "Distraction-Free Writers", "Study Tools"],
+                html: `
+                <div class="w-full max-w-xl bg-[#fdfbf7] text-[#1a1a1a] border border-[#1a1a1a] p-5 text-left space-y-3">
+                    <div class="flex justify-between items-center border-b border-[#d8d3c8] pb-2 font-mono text-[10px]"><span>CHAPTER 04 // PAPER FOCUS</span><span>CONTRAST: AAA</span></div>
+                    <h3 class="text-xl font-serif font-bold">Quiet Interfaces for Deep Work</h3>
+                    <textarea id="ei_text" rows="3" class="w-full bg-transparent border-y border-[#d8d3c8] py-2 font-serif text-sm outline-none">Warm paper white and crisp carbon ink remove visual noise across long reading and writing sessions.</textarea>
+                    <div class="flex justify-between items-center font-mono text-[11px]"><span>0ms transition</span><button id="ei_save" class="px-3 py-1 bg-[#1a1a1a] text-[#fdfbf7] font-bold">SAVE DRAFT</button></div>
+                </div>`
+            },
+            {
+                id: 32,
+                name: "Technical Blueprint CAD UI",
+                desc: "Engineering blueprint grid, 0px sharp geometry, hairline cyan vectors, unit-labeled parameters, and live coordinate footer.",
+                app: "CAD/CAM tools, PCB design, robotics, 3D slicers, engineering simulators",
+                icon: "fa-solid fa-compass-drafting",
+                classes: "bg-[#081b33] text-[#e0f2fe] border border-sky-400/40 font-mono",
+                tips: [
+                    "Keep corners strictly 0px and always display explicit engineering units (mm, deg).",
+                    "Keep the background grid subtle so schematic lines remain effortlessly readable."
+                ],
+                useCases: ["CAD/PCB Software", "Robotics Consoles", "3D Slicers"],
+                html: `
+                <div class="w-full max-w-xl bg-[#081b33] text-[#e0f2fe] border border-sky-400/40 font-mono text-xs text-left" style="background-image:linear-gradient(rgba(125,211,252,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(125,211,252,.12) 1px,transparent 1px);background-size:20px 20px;">
+                    <div class="px-3 py-2 bg-[#0d2442] border-b border-sky-400/40 flex justify-between"><strong>DWG-042 // REV B</strong><span class="text-emerald-300">CONSTRAINED</span></div>
+                    <div class="p-4 grid grid-cols-2 gap-3">
+                        <div><label class="block text-[10px] text-sky-300 mb-1">WIDTH (mm)</label><input id="bp_w" type="number" value="120" class="w-full bg-[#081b33] border border-sky-400/40 px-2 py-1 outline-none"></div>
+                        <div><label class="block text-[10px] text-sky-300 mb-1">HEIGHT (mm)</label><input id="bp_h" type="number" value="70" class="w-full bg-[#081b33] border border-sky-400/40 px-2 py-1 outline-none"></div>
+                    </div>
+                    <div class="px-3 py-1.5 bg-[#0d2442] border-t border-sky-400/40 flex justify-between text-[10px] text-sky-300"><span>X: 120.00 Y: 70.00</span><span>SCALE 1:1 | SNAP ON</span></div>
+                </div>`
+            },
+            {
+                id: 33,
+                name: "Retro Pixel OS UI",
+                desc: "Classic Macintosh System 7 and 1-bit pixel OS aesthetic with striped title bar, dither backdrop, 2px black borders, and double-ring OK button.",
+                app: "Pixel-art tools, chiptune apps, indie game launchers, nostalgic utilities",
+                icon: "fa-solid fa-computer",
+                classes: "bg-[#fbfbf8] text-[#111111] border-2 border-[#111111] shadow-[4px_4px_0_#111111] font-mono",
+                tips: [
+                    "Use the striped classic title bar and double-ring default button as signature cues.",
+                    "Keep dither patterns strictly on backdrops and progress bars, never behind body text."
+                ],
+                useCases: ["Pixel Art Editors", "Chiptune Tools", "Retro Game Launchers"],
+                html: `
+                <div class="w-full max-w-md bg-[#fbfbf8] text-[#111111] border-2 border-[#111111] shadow-[4px_4px_0_#111111] font-mono text-xs text-left">
+                    <div class="px-3 py-1.5 border-b-2 border-[#111111] flex items-center" style="background:repeating-linear-gradient(0deg,#111 0 1px,transparent 1px 3px)"><span class="w-3.5 h-3.5 bg-[#fbfbf8] border-2 border-[#111111]"></span><span class="mx-auto bg-[#fbfbf8] px-2 font-bold">System 7 Setup</span></div>
+                    <div class="p-4 space-y-3">
+                        <div><label class="block font-bold mb-1">Machine Name:</label><input id="px_name" type="text" value="Studio SE/30" class="w-full border-2 border-[#111111] px-2 py-1 bg-white outline-none"></div>
+                        <label class="flex items-center gap-2"><input id="px_dith" type="checkbox" checked> 1-bit Dither Desktop</label>
+                        <div class="flex justify-end gap-2 pt-2 border-t-2 border-[#111111]">
+                            <button id="px_cancel" class="px-3 py-1 border-2 border-[#111111] active:bg-[#111111] active:text-white">Cancel</button>
+                            <span class="p-0.5 border-2 border-[#111111] rounded-md"><button id="px_ok" class="px-3 py-0.5 border-2 border-[#111111] rounded font-bold active:bg-[#111111] active:text-white">OK</button></span>
+                        </div>
                     </div>
                 </div>`
             }

@@ -19,8 +19,8 @@ const skills = fs.readdirSync(skillsDir, { withFileTypes: true })
   .map((entry) => entry.name)
   .sort();
 
-if (skills.length !== 19) {
-  fail(`expected 19 skills, found ${skills.length}`);
+if (skills.length !== 33) {
+  fail(`expected 33 skills, found ${skills.length}`);
 }
 
 const requiredSections = [

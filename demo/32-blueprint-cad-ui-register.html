@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Technical Blueprint CAD UI - Live Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  :root{--bg:#081b33;--panel:#0d2442;--line:rgba(125,211,252,.4);--chalk:#e0f2fe;--cy:#38bdf8;--warn:#fbbf24;}
+  body{min-height:100vh;background:var(--bg);color:var(--chalk);font-family:'IBM Plex Mono',monospace;font-size:12px;display:grid;grid-template-rows:42px 1fr 30px;grid-template-columns:1fr 270px}
+  .top{grid-column:1/-1;background:var(--panel);border-bottom:1px solid var(--line);padding:0 14px;display:flex;justify-content:space-between;align-items:center}
+  .vp{position:relative;cursor:crosshair;display:grid;place-items:center;
+    background-image:linear-gradient(rgba(125,211,252,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(125,211,252,.12) 1px,transparent 1px),linear-gradient(rgba(125,211,252,.24) 1px,transparent 1px),linear-gradient(90deg,rgba(125,211,252,.24) 1px,transparent 1px);
+    background-size:16px 16px,16px 16px,80px 80px,80px 80px;}
+  .part{border:1.5px solid var(--chalk);position:relative;transition:width .1s,height .1s;background:rgba(56,189,248,.06)}
+  .dim-w{position:absolute;top:-22px;left:50%;transform:translateX(-50%);color:var(--warn);font-size:11px;white-space:nowrap}
+  .dim-h{position:absolute;right:-66px;top:50%;transform:translateY(-50%);color:var(--cy);font-size:11px;white-space:nowrap}
+  .side{background:var(--panel);border-left:1px solid var(--line);padding:14px;display:grid;gap:12px;align-content:start}
+  input,select{width:100%;padding:7px 8px;border:1px solid var(--line);background:var(--bg);color:var(--chalk);font:inherit;font-size:12px}
+  .foot{grid-column:1/-1;background:var(--panel);border-top:1px solid var(--line);padding:0 14px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#7dd3fc}
+  @media(max-width:760px){body{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top">
+  <strong>DWG-042 // CHASSIS BRACKET REV B</strong>
+  <span>CONSTRAINT: <strong style="color:#34d399">FULLY CONSTRAINED</strong></span>
+</header>
+<main class="vp" id="vp">
+  <div class="part" id="part" style="width:240px;height:140px">
+    <span class="dim-w" id="dw">W: 120.00 mm ± 0.05</span>
+    <span class="dim-h" id="dh">H: 70.00 mm</span>
+  </div>
+</main>
+<aside class="side">
+  <div style="color:var(--cy);font-weight:700">PARAMETERS</div>
+  <div><label>WIDTH (mm)</label><input id="pw" type="number" value="120" min="40" max="220"></div>
+  <div><label>HEIGHT (mm)</label><input id="ph" type="number" value="70" min="30" max="160"></div>
+  <div><label>TOLERANCE</label><select id="tol"><option>± 0.05 mm (ISO-m)</option><option>± 0.01 mm (Precision)</option><option>± 0.20 mm (Draft)</option></select></div>
+</aside>
+<footer class="foot">
+  <span id="xy">X: 0.00 Y: 0.00</span>
+  <span>SCALE 1:1 | GRID 5mm | SNAP ON</span>
+</footer>
+<script>
+const p=document.getElementById('part'),dw=document.getElementById('dw'),dh=document.getElementById('dh');
+function upd(){const w=+document.getElementById('pw').value||120,h=+document.getElementById('ph').value||70;p.style.width=(w*2)+'px';p.style.height=(h*2)+'px';dw.textContent='W: '+w.toFixed(2)+' mm '+document.getElementById('tol').value.split(' ')[0]+' '+document.getElementById('tol').value.split(' ')[1];dh.textContent='H: '+h.toFixed(2)+' mm';}
+['pw','ph','tol'].forEach(id=>document.getElementById(id).oninput=upd);
+document.getElementById('vp').onmousemove=e=>{const r=e.currentTarget.getBoundingClientRect();document.getElementById('xy').textContent='X: '+(e.clientX-r.left).toFixed(2)+' Y: '+(e.clientY-r.top).toFixed(2);};
+</script>
+</body>
+</html>

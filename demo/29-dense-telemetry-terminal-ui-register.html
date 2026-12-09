@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dense Telemetry Terminal - Live Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  :root{--bg:#05070b;--panel:#0b1018;--head:#121a26;--line:#1e293b;--text:#e2e8f0;--muted:#64748b;--amber:#f59e0b;--up:#10b981;--dn:#ef4444;}
+  body{min-height:100vh;background:var(--bg);color:var(--text);font-family:'JetBrains Mono',monospace;font-size:12px;font-variant-numeric:tabular-nums;padding:10px;display:grid;gap:8px;align-content:start}
+  .ticker{background:var(--head);border:1px solid var(--line);padding:6px 10px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+  .btn{background:var(--panel);color:var(--amber);border:1px solid var(--line);padding:4px 10px;font:inherit;font-size:11px;cursor:pointer}
+  .grid{display:grid;grid-template-columns:2fr 1fr;gap:8px}
+  .panel{background:var(--panel);border:1px solid var(--line)}
+  .ph{background:var(--head);padding:6px 10px;border-bottom:1px solid var(--line);color:var(--amber);font-weight:700;font-size:11px;display:flex;justify-content:space-between}
+  table{width:100%;border-collapse:collapse}
+  th,td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:right}
+  th:first-child,td:first-child{text-align:left}
+  th{color:var(--muted);font-size:10px;text-transform:uppercase}
+  .up{color:var(--up)}.dn{color:var(--dn)}
+  .log{padding:8px 10px;display:grid;gap:5px;font-size:11px}
+  @media(max-width:780px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="ticker">
+  <div><span style="color:var(--up)">● LIVE</span> | CLUSTER-EU-01 | RTT <strong id="rtt">11.4ms</strong></div>
+  <div style="display:flex;gap:6px"><button class="btn" id="pauseBtn" type="button">PAUSE STREAM</button><button class="btn" id="tickBtn" type="button">STEP TICK</button></div>
+</header>
+<section class="grid">
+  <div class="panel">
+    <div class="ph"><span>NODE TELEMETRY MATRIX</span><span>TABULAR-NUMS</span></div>
+    <table>
+      <thead><tr><th>NODE</th><th>CPU %</th><th>MEM GB</th><th>LATENCY</th><th>DELTA</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <div class="panel">
+    <div class="ph"><span>ALERT FEED</span><span>REALTIME</span></div>
+    <div class="log" id="logs">
+      <div><span class="up">[INFO]</span> 15:10:02 GPU-04 batch flush ok</div>
+      <div><span style="color:var(--amber)">[WARN]</span> 15:10:09 EU-WEST p99 &gt; 18ms</div>
+      <div><span class="dn">[CRIT]</span> 15:10:14 QUEUE-02 spike +42%</div>
+    </div>
+  </div>
+</section>
+<script>
+const nodes=[{n:'GPU-EU-01',c:74.2,m:61.4,l:9.2,d:1.4},{n:'GPU-EU-02',c:88.9,m:72.1,l:14.8,d:-2.1},{n:'API-EDGE-1',c:41.5,m:18.2,l:6.1,d:0.6},{n:'DB-REPL-03',c:63.0,m:94.5,l:11.9,d:-0.9}];
+let paused=false;
+function draw(){
+  document.getElementById('rows').innerHTML=nodes.map(x=>'<tr><td>'+x.n+'</td><td>'+x.c.toFixed(1)+'%</td><td>'+x.m.toFixed(1)+'</td><td>'+x.l.toFixed(1)+'ms</td><td class="'+(x.d>=0?'up':'dn')+'">'+(x.d>=0?'+':'')+x.d.toFixed(2)+'%</td></tr>').join('');
+}
+function tick(){
+  nodes.forEach(x=>{const r=(Math.random()-.5)*2.4;x.c=Math.max(5,Math.min(99,x.c+r));x.l=Math.max(2,x.l+r*.3);x.d=r;});
+  document.getElementById('rtt').textContent=(9+Math.random()*6).toFixed(1)+'ms';
+  draw();
+}
+document.getElementById('tickBtn').onclick=tick;
+document.getElementById('pauseBtn').onclick=e=>{paused=!paused;e.target.textContent=paused?'RESUME STREAM':'PAUSE STREAM';};
+draw();setInterval(()=>{if(!paused)tick();},1400);
+</script>
+</body>
+</html>

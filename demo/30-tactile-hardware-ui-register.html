@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tactile Hardware UI - Live Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  :root{--chassis:#e6e5e0;--recess:#d4d2c9;--key:#f4f3ef;--ksh:#b0aea4;--oled:#141518;--ink:#1a1b1e;--ora:#ff5500;--led:#22c55e;}
+  body{min-height:100vh;background:#cfd0ca;color:var(--ink);font-family:'Space Grotesk',system-ui,sans-serif;display:grid;place-items:center;padding:24px}
+  .unit{width:100%;max-width:680px;background:var(--chassis);border:2px solid #c2c0b6;border-radius:16px;padding:22px;box-shadow:0 24px 48px rgba(0,0,0,.18),inset 0 2px 0 rgba(255,255,255,.7);display:grid;gap:18px}
+  .top{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#52525b}
+  .led{width:9px;height:9px;border-radius:50%;background:var(--led);display:inline-block;box-shadow:0 0 8px var(--led)}
+  .oled{background:var(--oled);color:#f8fafc;border-radius:10px;padding:16px 18px;font-family:'JetBrains Mono',monospace;border:3px solid #2a2c31;display:flex;justify-content:space-between;align-items:center}
+  .deck{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;background:var(--recess);padding:14px;border-radius:12px}
+  .lbl{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#52525b;display:block;margin-bottom:6px}
+  .keys{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .key{
+    background:var(--key);border:1px solid #c5c3ba;border-radius:8px;padding:14px 10px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;
+    box-shadow:0 4px 0 var(--ksh);transition:transform 60ms,box-shadow 60ms;
+  }
+  .key:active,.key.on{transform:translateY(3px);box-shadow:0 1px 0 var(--ksh)}
+  .key.ora{background:var(--ora);color:#fff;border-color:#d94800;box-shadow:0 4px 0 #b33b00}
+  .key.ora:active{box-shadow:0 1px 0 #b33b00}
+</style>
+</head>
+<body>
+<div class="unit">
+  <div class="top"><span>OP-UI // TACTILE CONSOLE REV 02</span><span><span class="led"></span> PWR OK</span></div>
+  <div class="oled">
+    <div><div style="font-size:10px;color:#94a3b8">ACTIVE PARAMETER</div><strong id="oName" style="font-size:20px">FILTER CUTOFF</strong></div>
+    <div style="text-align:right"><div style="font-size:10px;color:#ff5500">OUTPUT</div><strong id="oVal" style="font-size:24px">64%</strong></div>
+  </div>
+  <div class="deck">
+    <div><span class="lbl">CUTOFF</span><input type="range" min="0" max="100" value="64" data-k="FILTER CUTOFF" style="width:100%;accent-color:#ff5500"></div>
+    <div><span class="lbl">DRIVE</span><input type="range" min="0" max="100" value="38" data-k="ANALOG DRIVE" style="width:100%;accent-color:#1a1b1e"></div>
+    <div><span class="lbl">MIX</span><input type="range" min="0" max="100" value="80" data-k="WET / DRY MIX" style="width:100%;accent-color:#1a1b1e"></div>
+  </div>
+  <div class="keys">
+    <button class="key on" data-m="SYNTH" type="button">A1 SYNTH</button>
+    <button class="key" data-m="DRUM" type="button">A2 DRUM</button>
+    <button class="key" data-m="TAPE" type="button">A3 TAPE</button>
+    <button class="key ora" id="trig" type="button">APPLY</button>
+  </div>
+</div>
+<script>
+const oN=document.getElementById('oName'),oV=document.getElementById('oVal');
+document.querySelectorAll('input[type=range]').forEach(r=>r.oninput=()=>{oN.textContent=r.dataset.k;oV.textContent=r.value+'%';});
+document.querySelectorAll('.key[data-m]').forEach(k=>k.onclick=()=>{document.querySelectorAll('.key[data-m]').forEach(x=>x.classList.remove('on'));k.classList.add('on');oN.textContent='MODE: '+k.dataset.m;oV.textContent='ACTIVE';});
+document.getElementById('trig').onclick=()=>{oN.textContent='PATCH SAVED';oV.textContent='OK';};
+</script>
+</body>
+</html>

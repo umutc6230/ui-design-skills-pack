@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infinite Canvas + Inspector - Live Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  :root{--bg:#1e1e1e;--panel:#2c2c2c;--in:#383838;--line:#424242;--text:#fff;--muted:#a1a1aa;--sel:#0d99ff;}
+  body{height:100vh;background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;display:grid;grid-template-rows:44px 1fr;grid-template-columns:220px 1fr 260px}
+  .top{grid-column:1/-1;background:var(--panel);border-bottom:1px solid var(--line);padding:0 14px;display:flex;align-items:center;justify-content:space-between}
+  .tools{display:flex;gap:4px}
+  .tool{background:transparent;border:none;color:var(--muted);padding:6px 10px;border-radius:6px;font:inherit;font-size:12px;font-weight:600;cursor:pointer}
+  .tool.on{background:var(--sel);color:#fff}
+  .layers{background:var(--panel);border-right:1px solid var(--line);padding:12px;font-size:12px;display:grid;gap:4px;align-content:start}
+  .layer{padding:7px 9px;border-radius:6px;cursor:pointer;display:flex;justify-content:space-between;color:var(--muted)}
+  .layer.on{background:rgba(13,153,255,.22);color:#fff}
+  .stage{position:relative;display:grid;place-items:center;overflow:hidden;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:24px 24px}
+  .artboard{width:340px;height:220px;background:#ffffff;border-radius:12px;color:#111;padding:20px;position:relative;outline:2px solid var(--sel);box-shadow:0 24px 50px rgba(0,0,0,.45);transition:.15s}
+  .insp{background:var(--panel);border-left:1px solid var(--line);padding:14px;display:grid;gap:12px;align-content:start;font-size:12px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  label{display:block;font-size:10px;color:var(--muted);margin-bottom:4px;text-transform:uppercase;font-weight:700}
+  input{width:100%;padding:6px 8px;border-radius:6px;border:1px solid var(--line);background:var(--in);color:#fff;font:inherit;font-size:12px;font-variant-numeric:tabular-nums}
+  @media(max-width:840px){body{grid-template-columns:1fr;height:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <strong style="font-size:12px">CanvasStudio / HeroCard.fig</strong>
+  <div class="tools"><button class="tool on" type="button">Select (V)</button><button class="tool" type="button">Frame (F)</button><button class="tool" type="button">Rect (R)</button><button class="tool" type="button">Text (T)</button></div>
+  <span style="font-size:12px;color:var(--muted)">100%</span>
+</header>
+<aside class="layers">
+  <div style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;margin-bottom:4px">Layers</div>
+  <div class="layer on" data-n="Hero Frame"><span>Frame / Hero Card</span><span>●</span></div>
+  <div class="layer" data-n="Title Text"><span>Text / Headline</span><span>T</span></div>
+  <div class="layer" data-n="CTA Button"><span>Component / Button</span><span>◇</span></div>
+</aside>
+<main class="stage">
+  <div class="artboard" id="art">
+    <strong style="font-size:18px;display:block;margin-bottom:6px">Design System Card</strong>
+    <p style="font-size:12px;color:#52525b">Edit width, radius, or fill color in the Inspector to update live.</p>
+  </div>
+</main>
+<aside class="insp">
+  <strong id="selName">Frame / Hero Card</strong>
+  <div class="two">
+    <div><label>Width</label><input id="w" type="number" value="340"></div>
+    <div><label>Height</label><input id="h" type="number" value="220"></div>
+  </div>
+  <div class="two">
+    <div><label>Radius</label><input id="rad" type="number" value="12"></div>
+    <div><label>Opacity %</label><input id="op" type="number" min="20" max="100" value="100"></div>
+  </div>
+  <div><label>Fill Color</label><input id="col" type="color" value="#ffffff" style="height:34px;padding:2px"></div>
+</aside>
+<script>
+const art=document.getElementById('art');
+document.getElementById('w').oninput=e=>art.style.width=Math.max(180,Math.min(520,+e.target.value))+'px';
+document.getElementById('h').oninput=e=>art.style.height=Math.max(120,Math.min(380,+e.target.value))+'px';
+document.getElementById('rad').oninput=e=>art.style.borderRadius=Math.max(0,Math.min(48,+e.target.value))+'px';
+document.getElementById('op').oninput=e=>art.style.opacity=(+e.target.value)/100;
+document.getElementById('col').oninput=e=>art.style.background=e.target.value;
+document.querySelectorAll('.tool').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tool').forEach(x=>x.classList.remove('on'));t.classList.add('on');});
+document.querySelectorAll('.layer').forEach(l=>l.onclick=()=>{document.querySelectorAll('.layer').forEach(x=>x.classList.remove('on'));l.classList.add('on');document.getElementById('selName').textContent=l.dataset.n;});
+</script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swiss Editorial UI - Live Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  :root{--bg:#faf9f6;--surf:#ffffff;--ink:#141413;--muted:#57534e;--rule:#d6d3cd;--acc:#dc2626;}
+  body{min-height:100vh;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;padding:28px}
+  .sheet{max-width:960px;margin:0 auto;background:var(--surf);border:1px solid var(--rule)}
+  .mast{display:flex;justify-content:space-between;align-items:center;padding:14px 24px;border-bottom:1px solid var(--rule);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
+  .grid{display:grid;grid-template-columns:220px 1fr}
+  .rail{border-right:1px solid var(--rule);padding:20px}
+  .rail-item{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:13px;cursor:pointer}
+  .rail-item span{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:600}
+  .rail-item.on strong{color:var(--acc)}
+  .main{padding:28px 32px;display:grid;gap:20px}
+  .kicker{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+  h1{font-family:'Newsreader',Georgia,serif;font-size:34px;line-height:1.12;font-weight:700;margin-top:6px}
+  .field{display:grid;gap:6px}
+  .field label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+  .field input,.field textarea{border:none;border-bottom:1px solid var(--ink);padding:8px 2px;font:inherit;font-size:14px;background:transparent;outline:none}
+  .field input:focus,.field textarea:focus{border-bottom:2px solid var(--acc)}
+  .btn{background:var(--ink);color:#fff;border:1px solid var(--ink);padding:10px 20px;font:inherit;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+  .btn:hover{background:var(--acc);border-color:var(--acc)}
+  .btn-o{background:transparent;color:var(--ink);border:1px solid var(--rule);padding:10px 18px;font:inherit;font-size:12px;font-weight:700;text-transform:uppercase;cursor:pointer}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}.rail{border-right:none;border-bottom:1px solid var(--rule)}}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header class="mast">
+    <span>MONOGRAPH // ISSUE 22</span>
+    <span style="color:var(--muted)">SWISS EDITORIAL DESKTOP</span>
+  </header>
+  <div class="grid">
+    <aside class="rail">
+      <div class="rail-item on"><span>01</span><strong>Manuscript</strong></div>
+      <div class="rail-item"><span>02</span><strong>Citations</strong></div>
+      <div class="rail-item"><span>03</span><strong>Typography</strong></div>
+      <div class="rail-item"><span>04</span><strong>Print Export</strong></div>
+    </aside>
+    <main class="main">
+      <div>
+        <div class="kicker">Editorial Submission</div>
+        <h1>Grid Discipline &amp; Typographic Clarity</h1>
+      </div>
+      <form id="frm" style="display:grid;gap:18px" novalidate>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+          <div class="field"><label for="author">Author</label><input id="author" type="text" placeholder="Josef Muller"></div>
+          <div class="field"><label for="sec">Section Index</label><input id="sec" type="text" value="VOL-04 / ARCHIVE"></div>
+        </div>
+        <div class="field"><label for="abs">Abstract</label><textarea id="abs" rows="3" placeholder="Concise editorial summary without ornament..."></textarea></div>
+        <div id="out" style="display:none;border-left:3px solid var(--acc);padding:8px 12px;background:#f2f0eb;font-size:13px"></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--rule);padding-top:16px">
+          <button type="reset" class="btn-o">Clear Draft</button>
+          <button type="submit" class="btn">Publish Issue</button>
+        </div>
+      </form>
+    </main>
+  </div>
+</div>
+<script>
+document.querySelectorAll('.rail-item').forEach(el=>el.onclick=()=>{document.querySelectorAll('.rail-item').forEach(x=>x.classList.remove('on'));el.classList.add('on');});
+document.getElementById('frm').onsubmit=e=>{
+  e.preventDefault();const a=document.getElementById('author').value.trim(),o=document.getElementById('out');o.style.display='block';
+  if(!a){o.style.borderLeftColor='#dc2626';o.textContent='Author field is required before publishing.';return;}
+  o.style.borderLeftColor='#15803d';o.textContent='Saved manuscript by '+a+' under '+document.getElementById('sec').value+'.';
+};
+</script>
+</body>
+</html>

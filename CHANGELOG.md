@@ -4,6 +4,17 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.2.0] - 2026-12-09
+
+### Added
+- 14 new desktop UI/UX design skills (`20` through `33`), expanding the pack from 19 to 33 skills:
+  - Aesthetic & design system styles: `20-liquid-glass-macos-ui`, `22-swiss-editorial-ui`, `23-material-expressive-ui`, `24-linear-precision-ui`, `30-tactile-hardware-ui`, `31-eink-paper-ui`, `32-blueprint-cad-ui`, `33-retro-pixel-os-ui`.
+  - Professional desktop layout & workflow templates: `21-bento-grid-ui`, `25-node-editor-ui`, `26-timeline-daw-ui`, `27-canvas-inspector-ui`, `28-master-detail-ui`, `29-dense-telemetry-terminal-ui`.
+- 14 matching standalone interactive HTML demos under `demo/`.
+- `layer` metadata (`aesthetic`, `layout`, `hybrid`) in `manifests/skills.json` for composable style + layout prompting.
+- 4 new live morph themes (`Liquid Glass`, `Swiss Editorial`, `Tactile Hardware`, `Blueprint CAD`) and full 33-skill catalog in `index.html`.
+- All 14 new interactive style modules integrated into `playground.html` (UI Design Lab v3.0).
+
 ## [Unreleased]
 
 ### Added

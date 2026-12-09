@@ -1,7 +1,7 @@
 {
   "name": "desktop-ui-design-skills",
-  "version": "0.1.0",
-  "description": "Desktop UI/UX design skills for Codex: 19 reusable style packs for AI-assisted desktop application design.",
+  "version": "0.2.0",
+  "description": "Desktop UI/UX design skills for Codex: 33 reusable style packs for AI-assisted desktop application design.",
   "author": {
     "name": "Umut Çelik",
     "url": "https://github.com/umutc6230"
@@ -22,7 +22,7 @@
   "mcpServers": {},
   "interface": {
     "displayName": "Desktop UI Design Skills",
-    "shortDescription": "19 desktop UI/UX skills for Codex and AI coding agents.",
+    "shortDescription": "33 desktop UI/UX skills for Codex and AI coding agents.",
     "longDescription": "A portable skill pack for generating desktop application interfaces across Electron, Tauri, WinForms, WPF, WinUI, Avalonia, PyQt, and web-based desktop shells.",
     "developerName": "Umut Çelik",
     "category": "Coding",

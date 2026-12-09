@@ -1,6 +1,6 @@
 {
   "name": "ui-design-skills-pack",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Installable desktop UI/UX design skills for Codex, Claude Code, Cursor, OpenCode, and adjacent AI coding agents.",
   "publishConfig": {
     "access": "public"

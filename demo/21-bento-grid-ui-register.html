@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bento Grid Dashboard - Live Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  :root{--bg:#090d16;--tile:#111827;--border:rgba(255,255,255,.09);--text:#f8fafc;--muted:#94a3b8;--acc:#6366f1;--ok:#10b981;}
+  body{min-height:100vh;background:var(--bg);color:var(--text);font-family:'Plus Jakarta Sans',system-ui,sans-serif;padding:24px}
+  .wrap{max-width:1120px;margin:0 auto;display:grid;gap:16px}
+  .top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+  .seg{display:inline-flex;background:var(--tile);border:1px solid var(--border);border-radius:12px;padding:4px;gap:4px}
+  .seg button{border:none;background:transparent;color:var(--muted);padding:6px 12px;border-radius:8px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+  .seg button.on{background:var(--acc);color:#fff}
+  .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+  .tile{background:var(--tile);border:1px solid var(--border);border-radius:18px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+  .c7{grid-column:span 7}.c5{grid-column:span 5}.c4{grid-column:span 4}.c6{grid-column:span 6}
+  .kpi{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+  .pill{display:inline-block;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:700;background:rgba(16,185,129,.15);color:var(--ok)}
+  .bars{display:flex;align-items:flex-end;gap:8px;height:110px;padding-top:10px}
+  .bar{flex:1;background:linear-gradient(180deg,#818cf8,#4f46e5);border-radius:8px 8px 4px 4px;transition:height .25s}
+  input,select{width:100%;padding:9px 11px;border-radius:10px;border:1px solid var(--border);background:#0b1120;color:var(--text);font:inherit;font-size:13px}
+  .btn{background:var(--acc);color:#fff;border:none;padding:10px 16px;border-radius:10px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+  @media(max-width:860px){.c7,.c5,.c4,.c6{grid-column:span 12}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div><h1 style="font-size:20px;font-weight:800">Pulse Bento Hub</h1><p style="font-size:12px;color:var(--muted)">12-column asymmetric modular overview</p></div>
+    <div class="seg" id="range"><button class="on" data-r="7d" type="button">7D</button><button data-r="30d" type="button">30D</button><button data-r="90d" type="button">90D</button></div>
+  </header>
+  <section class="grid">
+    <article class="tile c7">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start">
+        <div><small style="color:var(--muted);font-weight:600">Net Monthly Recurring</small><div class="kpi" id="rev">$84,920</div></div>
+        <span class="pill" id="delta">+18.4%</span>
+      </div>
+      <div class="bars" id="bars"></div>
+    </article>
+    <article class="tile c5">
+      <div><small style="color:var(--muted);font-weight:600">Quick Invite</small><h2 style="font-size:16px;margin-top:2px">Add Team Member</h2></div>
+      <form id="inv" style="display:grid;gap:10px" novalidate>
+        <input id="em" type="email" placeholder="teammate@company.com">
+        <select id="role"><option>Product Designer</option><option>Desktop Engineer</option><option>Admin</option></select>
+        <button class="btn" type="submit">Send Invite</button>
+        <div id="st" style="font-size:12px;color:var(--muted)"></div>
+      </form>
+    </article>
+    <article class="tile c4"><small style="color:var(--muted)">Active Agents</small><div class="kpi" style="font-size:26px">24</div><span class="pill">99.94% uptime</span></article>
+    <article class="tile c4"><small style="color:var(--muted)">Avg Response</small><div class="kpi" style="font-size:26px">142ms</div><span class="pill">-19ms faster</span></article>
+    <article class="tile c4"><small style="color:var(--muted)">Storage Quota</small><div class="kpi" style="font-size:26px">68%</div><div style="height:8px;background:#1e293b;border-radius:99px;overflow:hidden"><div style="width:68%;height:100%;background:#6366f1"></div></div></article>
+  </section>
+</div>
+<script>
+const data={"7d":{rev:"$84,920",d:"+18.4%",b:[45,62,55,78,84,92,88]},"30d":{rev:"$312,400",d:"+24.1%",b:[32,48,58,64,74,85,96]},"90d":{rev:"$894,150",d:"+31.7%",b:[24,38,52,60,72,88,100]}};
+function draw(k){document.getElementById('rev').textContent=data[k].rev;document.getElementById('delta').textContent=data[k].d;document.getElementById('bars').innerHTML=data[k].b.map(v=>'<div class="bar" style="height:'+v+'%"></div>').join('');}
+draw('7d');
+document.querySelectorAll('#range button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#range button').forEach(x=>x.classList.remove('on'));b.classList.add('on');draw(b.dataset.r);});
+document.getElementById('inv').onsubmit=e=>{
+  e.preventDefault();const v=document.getElementById('em').value.trim(),s=document.getElementById('st');
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){s.style.color='#f87171';s.textContent='Enter a valid email address.';return;}
+  s.style.color='#34d399';s.textContent='Invitation queued for '+v+' ('+document.getElementById('role').value+').';
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linear Precision Dark UI - Live Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  :root{--bg:#08090a;--surf:#101114;--elev:#17181c;--line:rgba(255,255,255,.08);--text:#f7f8f8;--muted:#8a8f98;--acc:#5e6ad2;}
+  body{min-height:100vh;background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;display:grid;grid-template-columns:220px 1fr 270px}
+  .sb{background:var(--surf);border-right:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:8px}
+  .sb-item{padding:7px 10px;border-radius:7px;font-size:13px;color:var(--muted);cursor:pointer;display:flex;justify-content:space-between}
+  .sb-item.on,.sb-item:hover{background:var(--elev);color:var(--text)}
+  .main{display:flex;flex-direction:column}
+  .bar{height:46px;border-bottom:1px solid var(--line);padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .kbd{font-family:'JetBrains Mono',monospace;font-size:10px;padding:2px 6px;border:1px solid var(--line);border-radius:5px;color:var(--muted);background:var(--elev)}
+  .row{height:42px;padding:0 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;font-size:13px;cursor:pointer}
+  .row:hover,.row.sel{background:var(--elev)}
+  .id{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);width:66px;flex-shrink:0}
+  .dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+  .tag{margin-left:auto;font-size:11px;padding:2px 8px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+  .insp{background:var(--surf);border-left:1px solid var(--line);padding:16px;display:grid;gap:14px;align-content:start}
+  input,select{width:100%;padding:8px 10px;border-radius:7px;border:1px solid var(--line);background:var(--elev);color:var(--text);font:inherit;font-size:12px;outline:none}
+  input:focus,select:focus{border-color:var(--acc)}
+  .btn{background:var(--acc);color:#fff;border:1px solid rgba(255,255,255,.15);padding:7px 12px;border-radius:7px;font:inherit;font-size:12px;font-weight:600;cursor:pointer}
+  @media(max-width:860px){body{grid-template-columns:1fr}.sb,.insp{border:none;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<aside class="sb">
+  <div style="font-size:13px;font-weight:700;padding:4px 8px;margin-bottom:6px">Core Workspace</div>
+  <div class="sb-item on"><span>Inbox</span><span class="kbd">4</span></div>
+  <div class="sb-item"><span>My Issues</span><span class="kbd">9</span></div>
+  <div class="sb-item"><span>Active Cycle</span><span class="kbd">C14</span></div>
+  <div class="sb-item"><span>Roadmap</span><span class="kbd">Q4</span></div>
+</aside>
+<section class="main">
+  <header class="bar">
+    <strong style="font-size:13px">ENG / Active Issues</strong>
+    <div style="display:flex;gap:8px;align-items:center">
+      <input id="q" type="text" placeholder="Filter issues..." style="width:170px">
+      <button class="btn" id="addBtn" type="button">New Issue <span class="kbd" style="color:#fff;border-color:rgba(255,255,255,.25)">C</span></button>
+    </div>
+  </header>
+  <div id="list"></div>
+</section>
+<aside class="insp">
+  <div style="font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase">Inspector</div>
+  <div id="selId" class="id" style="font-size:13px;color:var(--text)">ENG-204</div>
+  <div><label style="font-size:11px;color:var(--muted);display:block;margin-bottom:5px">Title</label><input id="edTitle" type="text"></div>
+  <div><label style="font-size:11px;color:var(--muted);display:block;margin-bottom:5px">Status</label><select id="edStatus"><option value="In Progress">In Progress</option><option value="Todo">Todo</option><option value="Done">Done</option></select></div>
+  <button class="btn" id="saveBtn" type="button">Apply Update</button>
+  <div id="log" style="font-size:11px;color:#4cb782"></div>
+</aside>
+<script>
+const issues=[
+  {id:'ENG-204',t:'Add 1px hairline border tokens to desktop shell',s:'In Progress',c:'#26b5ce',tag:'Design'},
+  {id:'ENG-205',t:'Wire J/K keyboard row navigation',s:'Todo',c:'#f2994a',tag:'Shortcuts'},
+  {id:'ENG-206',t:'Audit WCAG AA contrast on dark modals',s:'Done',c:'#4cb782',tag:'A11y'},
+  {id:'ENG-207',t:'Optimize virtualized table scroll frame time',s:'In Progress',c:'#26b5ce',tag:'Perf'}
+];
+let cur=0;
+function render(){
+  const q=document.getElementById('q').value.toLowerCase();
+  const list=document.getElementById('list');
+  list.innerHTML=issues.map((it,i)=>it.t.toLowerCase().includes(q)||it.id.toLowerCase().includes(q)?'<div class="row '+(i===cur?'sel':'')+'" data-i="'+i+'"><span class="dot" style="background:'+it.c+'"></span><span class="id">'+it.id+'</span><span>'+it.t+'</span><span class="tag">'+it.tag+'</span></div>':'').join('');
+  list.querySelectorAll('.row').forEach(r=>r.onclick=()=>{cur=+r.dataset.i;sync();render();});
+}
+function sync(){const it=issues[cur];document.getElementById('selId').textContent=it.id;document.getElementById('edTitle').value=it.t;document.getElementById('edStatus').value=it.s;}
+document.getElementById('saveBtn').onclick=()=>{issues[cur].t=document.getElementById('edTitle').value.trim()||issues[cur].t;issues[cur].s=document.getElementById('edStatus').value;issues[cur].c=issues[cur].s==='Done'?'#4cb782':issues[cur].s==='Todo'?'#f2994a':'#26b5ce';document.getElementById('log').textContent='Updated '+issues[cur].id;render();};
+document.getElementById('addBtn').onclick=()=>{issues.unshift({id:'ENG-'+(208+issues.length),t:'New keyboard-first desktop task',s:'Todo',c:'#f2994a',tag:'New'});cur=0;sync();render();};
+document.getElementById('q').oninput=render;
+sync();render();
+</script>
+</body>
+</html>

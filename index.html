@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>UI Design Skills Pack - Live Web, Desktop & Mobile Showcase</title>
-<meta name="description" content="19 installable UI/UX design skills for AI coding agents. Morph real Web, Desktop, and Mobile app previews live across design systems.">
+<meta name="description" content="33 installable UI/UX design skills for AI coding agents. Morph real Web, Desktop, and Mobile app previews live across design systems.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%236366f1'/%3E%3Cstop offset='100%25' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M9 11h14M9 16h10M9 21h7' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -122,6 +122,66 @@
   --s-btn-radius:16px;
   --s-shadow:10px 14px 28px rgba(236,72,153,.22), inset -4px -4px 10px rgba(99,102,241,.12), inset 4px 4px 10px rgba(255,255,255,.9);
   --s-border-w:2px;
+}
+/* Style 20: Liquid Glass macOS */
+[data-style="liquid"]{
+  --s-bg:linear-gradient(135deg,rgba(147,197,253,.42),rgba(249,168,212,.28));
+  --s-surface:rgba(255,255,255,.68);
+  --s-card:rgba(255,255,255,.82);
+  --s-border:rgba(255,255,255,.85);
+  --s-text:#0f172a;
+  --s-mute:#475569;
+  --s-acc:#0a84ff;
+  --s-acc2:#30d158;
+  --s-radius:20px;
+  --s-btn-radius:999px;
+  --s-shadow:0 24px 54px -18px rgba(10,132,255,.28), inset 0 1px 0 rgba(255,255,255,.9);
+  --s-border-w:1px;
+}
+/* Style 22: Swiss Editorial */
+[data-style="swiss"]{
+  --s-bg:#faf9f6;
+  --s-surface:#ffffff;
+  --s-card:#f2f0eb;
+  --s-border:#141413;
+  --s-text:#141413;
+  --s-mute:#57534e;
+  --s-acc:#dc2626;
+  --s-acc2:#141413;
+  --s-radius:2px;
+  --s-btn-radius:2px;
+  --s-shadow:none;
+  --s-border-w:1px;
+}
+/* Style 30: Tactile Hardware */
+[data-style="tactile"]{
+  --s-bg:#e6e5e0;
+  --s-surface:#f4f3ef;
+  --s-card:#ffffff;
+  --s-border:#b8b6ae;
+  --s-text:#1a1b1e;
+  --s-mute:#52525b;
+  --s-acc:#ff5500;
+  --s-acc2:#22c55e;
+  --s-radius:12px;
+  --s-btn-radius:8px;
+  --s-shadow:0 4px 0 #b0aea4;
+  --s-border-w:1.5px;
+}
+/* Style 32: Blueprint CAD */
+[data-style="blueprint"]{
+  --s-bg:#081b33;
+  --s-surface:#0d2442;
+  --s-card:#0a1f3a;
+  --s-border:rgba(125,211,252,.45);
+  --s-text:#e0f2fe;
+  --s-mute:#7dd3fc;
+  --s-acc:#38bdf8;
+  --s-acc2:#fbbf24;
+  --s-radius:0px;
+  --s-btn-radius:0px;
+  --s-shadow:none;
+  --s-border-w:1px;
 }
 
 html{scroll-behavior:smooth;overflow-x:hidden}
@@ -397,7 +457,7 @@ footer a{color:#e2e8f0;text-decoration:none;border-bottom:1px dotted rgba(255,25
     UI Design Skills Pack
   </a>
   <nav class="nav">
-    <a class="btn hide-sm" href="#catalog">19 Skills</a>
+    <a class="btn hide-sm" href="#catalog">33 Skills</a>
     <a class="btn hide-sm" href="./playground.html">Full Playground</a>
     <a class="btn gh" href="https://github.com/umutc6230/ui-design-skills-pack" target="_blank" rel="noopener" aria-label="Star on GitHub">
       <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -410,7 +470,7 @@ footer a{color:#e2e8f0;text-decoration:none;border-bottom:1px dotted rgba(255,25
 <main class="wrap">
   <section class="hero">
     <div class="pill"><i></i>One skill pack - real Web, Desktop & Mobile UI systems</div>
-    <h1>Watch real apps morph across<br><span>19 AI design skills</span></h1>
+    <h1>Watch real apps morph across<br><span>33 AI design skills</span></h1>
     <p>Instead of static mockups, test how your coding agent transforms a live SaaS Web Dashboard, Mobile Fintech App, Desktop AI IDE, and Kanban Board with a single style switch.</p>
 
     <div class="morph-bar" id="morphBar" role="group" aria-label="Switch live design system">
@@ -420,6 +480,10 @@ footer a{color:#e2e8f0;text-decoration:none;border-bottom:1px dotted rgba(255,25
       <button class="morph-btn" data-st="cyber" aria-pressed="false"><span class="sw" style="background:#22d3ee"></span>17 Cyberpunk HUD</button>
       <button class="morph-btn" data-st="brutal" aria-pressed="false"><span class="sw" style="background:#facc15"></span>18 Neo-Brutalism</button>
       <button class="morph-btn" data-st="clay" aria-pressed="false"><span class="sw" style="background:#ec4899"></span>19 Claymorphism</button>
+      <button class="morph-btn" data-st="liquid" aria-pressed="false"><span class="sw" style="background:#0a84ff"></span>20 Liquid Glass</button>
+      <button class="morph-btn" data-st="swiss" aria-pressed="false"><span class="sw" style="background:#dc2626"></span>22 Swiss Editorial</button>
+      <button class="morph-btn" data-st="tactile" aria-pressed="false"><span class="sw" style="background:#ff5500"></span>30 Tactile Hardware</button>
+      <button class="morph-btn" data-st="blueprint" aria-pressed="false"><span class="sw" style="background:#38bdf8"></span>32 Blueprint CAD</button>
     </div>
   </section>
 
@@ -517,7 +581,7 @@ footer a{color:#e2e8f0;text-decoration:none;border-bottom:1px dotted rgba(255,25
           </div>
           <div class="k-col">
             <h4>Shipped</h4>
-            <div class="k-card" onclick="toast('19 Skills verified!')">19 Skill Packs<small>v0.1.0 - Done</small></div>
+            <div class="k-card" onclick="toast('33 Skills verified!')">33 Skill Packs<small>v0.2.0 - Done</small></div>
             <div class="k-card" onclick="toast('CI workflow passing!')">GitHub CI<small>Automated - Done</small></div>
           </div>
         </div>
@@ -543,14 +607,14 @@ footer a{color:#e2e8f0;text-decoration:none;border-bottom:1px dotted rgba(255,25
     </div>
   </section>
 
-  <!-- ALL 19 SKILLS CATALOG -->
+  <!-- ALL 33 SKILLS CATALOG -->
   <section id="catalog">
     <div class="sec-head">
       <div>
-        <h2>All 19 Desktop UI Skills</h2>
+        <h2>All 33 Desktop UI Skills</h2>
         <p>Open any standalone HTML demo or inspect the full Markdown skill specification.</p>
       </div>
-      <a class="btn" href="./playground.html">Open Full 19-Style Playground</a>
+      <a class="btn" href="./playground.html">Open Full 33-Style Playground</a>
     </div>
     <div class="catalog" id="catalogGrid"></div>
   </section>
@@ -642,7 +706,21 @@ const SKILLS=[
   ["16","Classic Windows Form UI","classic-windows-form-ui","#1E40AF","WinForms"],
   ["17","Cyberpunk HUD UI","cyberpunk-hud-ui","#0891B2","Themed HUD"],
   ["18","Neo-Brutalism UI","neo-brutalism-ui","#DB2777","Bold SaaS"],
-  ["19","Claymorphism UI","claymorphism-ui","#EC4899","Playful UI"]
+  ["19","Claymorphism UI","claymorphism-ui","#EC4899","Playful UI"],
+  ["20","Liquid Glass macOS UI","liquid-glass-macos-ui","#0A84FF","macOS"],
+  ["21","Bento Grid Dashboard","bento-grid-ui","#6366F1","Dashboard"],
+  ["22","Swiss Editorial UI","swiss-editorial-ui","#DC2626","Editorial"],
+  ["23","Material 3 Expressive UI","material-expressive-ui","#6750A4","Design System"],
+  ["24","Linear Precision Dark UI","linear-precision-ui","#5E6AD2","SaaS Workspace"],
+  ["25","Node-Based Graph Editor","node-editor-ui","#8B5CF6","Node Editor"],
+  ["26","Timeline & DAW Editor","timeline-daw-ui","#F59E0B","Media Editor"],
+  ["27","Infinite Canvas + Inspector","canvas-inspector-ui","#0D99FF","Design Tool"],
+  ["28","Master-Detail 3-Pane UI","master-detail-ui","#2563EB","Productivity"],
+  ["29","Dense Telemetry Terminal","dense-telemetry-terminal-ui","#10B981","Telemetry"],
+  ["30","Tactile Hardware UI","tactile-hardware-ui","#FF5500","Industrial"],
+  ["31","E-Ink Paper Focus UI","eink-paper-ui","#18181B","Focus Reading"],
+  ["32","Technical Blueprint CAD UI","blueprint-cad-ui","#0284C7","Engineering"],
+  ["33","Retro Pixel OS UI","retro-pixel-os-ui","#111827","Retro OS"]
 ];
 const REPO="https://github.com/umutc6230/ui-design-skills-pack/blob/main/skills/";
 $("catalogGrid").innerHTML=SKILLS.map(([n,t,s,c,cat])=>`

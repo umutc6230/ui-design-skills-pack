@@ -35,6 +35,20 @@ Bu repoda masaustu uygulama UI/UX tasarimlari icin tekrar kullanilabilir ve kuru
 - Cyberpunk HUD UI: neon, sci-fi, veri yogun kontrol ve oyun panelleri.
 - Neo-Brutalism UI: kalin border, sert shadow, pastel ve bold SaaS/task panelleri.
 - Claymorphism UI: pastel, buyuk radius, yumusak ic/dis golgeli yaratici paneller.
+- Liquid Glass macOS UI: optik kirilmali cam, yuzen kapsul toolbar, macOS yerel kabuk.
+- Bento Grid Dashboard: 12 sutunlu asimetrik moduler KPI ve ozet panelleri.
+- Swiss Editorial UI: 1px cizgili izgaralar, serif/sans tipografi, yayin ve dokumantasyon.
+- Material 3 Expressive UI: tonal yuzey katmanlari, navigation rail ve adaptif sekiller.
+- Linear Precision Dark UI: 1px ince sinirlar, klavye oncelikli hizli SaaS listeleri.
+- Node-Based Graph Editor: dugum-kablo tabanli AI akis, otomasyon ve shader editorleri.
+- Timeline & DAW Editor: cok kanalli video, ses, animasyon ve trace zaman cizelgesi.
+- Infinite Canvas + Inspector: Figma/CAD tarzi tuval, katman agaci ve ozellik paneli.
+- Master-Detail 3-Pane UI: klasor agaci + taranabilir liste + detay/okuma alani.
+- Dense Telemetry Terminal: Bloomberg/Grafana tarzi yuksek yogunluklu monospace izleme terminali.
+- Tactile Hardware UI: Teenage Engineering/Braun tarzi mat donanim kasasi ve fiziksel tuslar.
+- E-Ink Paper Focus UI: kagit beyazi, murekkep siyahi, sifir animasyonlu odak arayuzu.
+- Technical Blueprint CAD UI: ozalit lacivert teknik izgara, birimli olcu ve muhendislik semasi.
+- Retro Pixel OS UI: klasik Macintosh System 7 / 1-bit dither piksel pencere arayuzu.
 
 ## Kurulum ve dagitim
 

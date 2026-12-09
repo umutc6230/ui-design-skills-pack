@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Node-Based Graph Editor - Live Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  :root{--bg:#0d1017;--node:#161b26;--head:#1f2636;--line:#2e374d;--text:#f1f5f9;--muted:#94a3b8;--ai:#8b5cf6;--ok:#10b981;--cy:#38bdf8;}
+  body{height:100vh;overflow:hidden;background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;display:grid;grid-template-columns:1fr 280px}
+  .canvas{position:relative;overflow:auto;background-image:radial-gradient(rgba(148,163,184,.2) 1px,transparent 1px);background-size:20px 20px}
+  .floatbar{position:sticky;top:14px;left:14px;z-index:10;display:inline-flex;gap:8px;align-items:center;margin:14px;padding:8px 12px;border-radius:12px;background:rgba(22,27,38,.92);border:1px solid var(--line)}
+  .btn{background:var(--ai);color:#fff;border:none;padding:6px 14px;border-radius:8px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+  .btn-o{background:transparent;color:var(--text);border:1px solid var(--line);padding:6px 10px;border-radius:8px;font:inherit;font-size:12px;cursor:pointer}
+  .stage{position:relative;width:820px;height:460px;margin:10px 20px}
+  svg.wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .node{position:absolute;width:210px;background:var(--node);border:1.5px solid var(--line);border-radius:11px;cursor:pointer;box-shadow:0 12px 26px rgba(0,0,0,.4)}
+  .node.sel{border-color:var(--ai);box-shadow:0 0 0 2px rgba(139,92,246,.35)}
+  .nh{padding:8px 12px;background:var(--head);border-bottom:1px solid var(--line);border-radius:10px 10px 0 0;font-size:12px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+  .nb{padding:10px 12px;font-size:11px;color:var(--muted);display:grid;gap:6px;font-family:'JetBrains Mono',monospace}
+  .port{display:flex;align-items:center;gap:6px}
+  .dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+  .insp{background:var(--node);border-left:1px solid var(--line);padding:16px;display:grid;gap:12px;align-content:start}
+  input,select{width:100%;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:12px}
+  @media(max-width:800px){body{grid-template-columns:1fr;overflow:auto;height:auto}}
+</style>
+</head>
+<body>
+<section class="canvas">
+  <div class="floatbar">
+    <strong style="font-size:12px">AI Agent Pipeline</strong>
+    <button class="btn" id="runBtn" type="button">Run Graph</button>
+    <button class="btn-o" id="resetBtn" type="button">Reset State</button>
+    <span id="runState" style="font-size:11px;font-family:'JetBrains Mono',monospace;color:var(--muted)">IDLE</span>
+  </div>
+  <div class="stage">
+    <svg class="wires">
+      <path id="w1" d="M 230 105 C 275 105, 275 155, 310 155" stroke="#64748b" stroke-width="2.5" fill="none"/>
+      <path id="w2" d="M 520 155 C 565 155, 565 110, 595 110" stroke="#64748b" stroke-width="2.5" fill="none"/>
+    </svg>
+    <div class="node" data-id="trigger" style="left:20px;top:50px">
+      <div class="nh"><span>1. Webhook Trigger</span><span class="dot" style="background:var(--ok)"></span></div>
+      <div class="nb"><div>POST /v1/events</div><div class="port" style="justify-content:flex-end">payload <span class="dot" style="background:var(--ok)"></span></div></div>
+    </div>
+    <div class="node sel" data-id="llm" style="left:310px;top:100px">
+      <div class="nh"><span>2. LLM Router</span><span class="dot" style="background:var(--ai)"></span></div>
+      <div class="nb"><div class="port"><span class="dot" style="background:var(--ok)"></span> prompt</div><div>model: openrouter</div><div class="port" style="justify-content:flex-end">json <span class="dot" style="background:var(--cy)"></span></div></div>
+    </div>
+    <div class="node" data-id="out" style="left:595px;top:55px">
+      <div class="nh"><span>3. Save Artifact</span><span class="dot" style="background:var(--cy)"></span></div>
+      <div class="nb"><div class="port"><span class="dot" style="background:var(--cy)"></span> data</div><div>target: local-db</div></div>
+    </div>
+  </div>
+</section>
+<aside class="insp">
+  <div style="font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase">Node Inspector</div>
+  <strong id="nName" style="font-size:15px">2. LLM Router</strong>
+  <div><label style="font-size:11px;color:var(--muted);display:block;margin-bottom:4px">Node Label</label><input id="nLabel" value="LLM Router"></div>
+  <div><label style="font-size:11px;color:var(--muted);display:block;margin-bottom:4px">Execution Mode</label><select id="nMode"><option>Streaming JSON</option><option>Batch Strict</option><option>Dry Run</option></select></div>
+  <div style="font-family:'JetBrains Mono',monospace;font-size:11px;padding:10px;border-radius:8px;background:var(--bg);border:1px solid var(--line)" id="nOut">Last latency: 142ms<br>Status: Ready</div>
+</aside>
+<script>
+const meta={trigger:{name:'1. Webhook Trigger',label:'Webhook Trigger',info:'Route: POST /v1/events\nAuth: Bearer Token'},llm:{name:'2. LLM Router',label:'LLM Router',info:'Last latency: 142ms\nSchema: strict-json'},out:{name:'3. Save Artifact',label:'Save Artifact',info:'Destination: local-db\nFormat: JSONL'}};
+document.querySelectorAll('.node').forEach(n=>n.onclick=()=>{
+  document.querySelectorAll('.node').forEach(x=>x.classList.remove('sel'));n.classList.add('sel');
+  const m=meta[n.dataset.id];document.getElementById('nName').textContent=m.name;document.getElementById('nLabel').value=m.label;document.getElementById('nOut').textContent=m.info;
+});
+document.getElementById('runBtn').onclick=()=>{
+  document.getElementById('w1').setAttribute('stroke','#10b981');document.getElementById('w2').setAttribute('stroke','#38bdf8');
+  const st=document.getElementById('runState');st.style.color='#10b981';st.textContent='SUCCESS (218ms)';
+};
+document.getElementById('resetBtn').onclick=()=>{
+  document.getElementById('w1').setAttribute('stroke','#64748b');document.getElementById('w2').setAttribute('stroke','#64748b');
+  const st=document.getElementById('runState');st.style.color='#94a3b8';st.textContent='IDLE';
+};
+</script>
+</body>
+</html>

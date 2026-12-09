@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Master-Detail 3-Pane UI - Live Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  :root{--rail:#f8fafc;--surf:#fff;--sel:#eff6ff;--line:#e2e8f0;--ink:#0f172a;--muted:#64748b;--acc:#2563eb;}
+  body{height:100vh;background:var(--surf);color:var(--ink);font-family:'Inter',system-ui,sans-serif;display:grid;grid-template-columns:200px 320px 1fr}
+  .rail{background:var(--rail);border-right:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:6px}
+  .f-item{padding:8px 10px;border-radius:8px;font-size:13px;font-weight:600;display:flex;justify-content:space-between;cursor:pointer;color:var(--muted)}
+  .f-item.on{background:var(--sel);color:var(--acc)}
+  .list-col{border-right:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
+  .list-top{padding:12px;border-bottom:1px solid var(--line);display:grid;gap:8px}
+  .list-top input{padding:8px 10px;border-radius:8px;border:1px solid var(--line);font:inherit;font-size:13px}
+  .items{overflow-y:auto;flex:1}
+  .item{padding:12px 14px;border-bottom:1px solid var(--line);cursor:pointer;display:grid;gap:4px}
+  .item:hover{background:#f8fafc}
+  .item.sel{background:var(--sel)}
+  .item .t{font-size:13px;font-weight:600;display:flex;justify-content:space-between}
+  .item.unread .t{font-weight:700}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--acc);display:inline-block;margin-right:6px}
+  .detail{display:flex;flex-direction:column;overflow:hidden}
+  .d-bar{padding:12px 20px;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center}
+  .btn{border:1px solid var(--line);background:#fff;padding:6px 12px;border-radius:7px;font:inherit;font-size:12px;font-weight:600;cursor:pointer}
+  .btn.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+  .d-body{padding:24px;overflow-y:auto;flex:1;display:grid;gap:14px;align-content:start}
+  @media(max-width:860px){body{grid-template-columns:1fr;height:auto}}
+</style>
+</head>
+<body>
+<aside class="rail">
+  <button class="btn pri" style="width:100%;margin-bottom:8px" type="button" id="compose">New Message</button>
+  <div class="f-item on"><span>Inbox</span><span id="uCount">2</span></div>
+  <div class="f-item"><span>Starred</span><span>1</span></div>
+  <div class="f-item"><span>Drafts</span><span>3</span></div>
+  <div class="f-item"><span>Archive</span><span>48</span></div>
+</aside>
+<section class="list-col">
+  <div class="list-top"><input id="q" type="text" placeholder="Search inbox..."></div>
+  <div class="items" id="items"></div>
+</section>
+<main class="detail">
+  <div class="d-bar">
+    <button class="btn pri" id="replyBtn" type="button">Reply</button>
+    <button class="btn" id="archBtn" type="button">Archive</button>
+    <span id="dStat" style="margin-left:auto;font-size:12px;color:var(--muted)"></span>
+  </div>
+  <div class="d-body" id="dBody"></div>
+</main>
+<script>
+const msgs=[
+  {id:1,from:'Maya Lin',time:'10:42',subj:'v0.2.0 Design Tokens Ready',body:'All 14 new desktop UI skills passed WCAG AA contrast checks. Ready for final playground preview.',unread:true},
+  {id:2,from:'DevOps Bot',time:'09:15',subj:'CI Validate Passed (33 skills)',body:'Manifest sync, demo parity, and ALL_SKILLS.md checks completed in 1.4 seconds.',unread:true},
+  {id:3,from:'Alex Rivera',time:'Yesterday',subj:'Master-Detail Keyboard Flow',body:'J/K navigation and sticky detail action bar feel crisp on 1440p and 1280p screens.',unread:false}
+];
+let sel=0;
+function draw(){
+  const q=document.getElementById('q').value.toLowerCase();
+  document.getElementById('uCount').textContent=msgs.filter(m=>m.unread).length;
+  document.getElementById('items').innerHTML=msgs.map((m,i)=>(m.subj+m.from).toLowerCase().includes(q)?'<div class="item '+(i===sel?'sel':'')+' '+(m.unread?'unread':'')+'" data-i="'+i+'"><div class="t"><span>'+(m.unread?'<span class="dot"></span>':'')+m.from+'</span><small style="color:var(--muted)">'+m.time+'</small></div><div style="font-size:12px">'+m.subj+'</div><div style="font-size:11px;color:var(--muted)">'+m.body.slice(0,58)+'...</div></div>':'').join('');
+  document.querySelectorAll('.item').forEach(el=>el.onclick=()=>{sel=+el.dataset.i;msgs[sel].unread=false;draw();});
+  const m=msgs[sel];
+  document.getElementById('dBody').innerHTML=m?('<h2 style="font-size:20px">'+m.subj+'</h2><div style="font-size:12px;color:var(--muted)">From <strong>'+m.from+'</strong> - '+m.time+'</div><p style="font-size:14px;line-height:1.65">'+m.body+'</p>'):'<p style="color:var(--muted)">Select an item to read.</p>';
+}
+document.getElementById('q').oninput=draw;
+document.getElementById('archBtn').onclick=()=>{document.getElementById('dStat').textContent='Archived message.';};
+document.getElementById('replyBtn').onclick=()=>{document.getElementById('dStat').textContent='Quick reply composer opened.';};
+draw();
+</script>
+</body>
+</html>
