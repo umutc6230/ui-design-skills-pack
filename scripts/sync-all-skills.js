@@ -28,5 +28,9 @@ const parts = skills.map((skill) => {
   return body;
 });
 
-fs.writeFileSync(outPath, header + parts.join("\n\n---\n\n") + "\n", "utf8");
-console.log(`sync-all-skills: wrote ${skills.length} skills to ALL_SKILLS.md`);
+const bundle = header + parts.join("\n\n---\n\n") + "\n";
+if (require.main === module) {
+  fs.writeFileSync(outPath, bundle, "utf8");
+  console.log("Generated ALL_SKILLS.md");
+}
+module.exports = bundle;

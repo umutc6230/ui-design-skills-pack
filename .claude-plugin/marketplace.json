@@ -1,0 +1,13 @@
+{
+  "name": "desktop-ui-design-skills",
+  "owner": {
+    "name": "Umut Çelik"
+  },
+  "plugins": [
+    {
+      "name": "desktop-ui-design-skills",
+      "source": "./",
+      "description": "Desktop UI design skills and interactive previews."
+    }
+  ]
+}

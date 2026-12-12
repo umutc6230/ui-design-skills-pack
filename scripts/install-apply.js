@@ -51,6 +51,8 @@ Usage:
   ui-design-skills --target <target> [--skills <ids>] [--nested] [--dry-run] [--json]
   ui-design-skills --target <target> --uninstall [--skills <ids>] [--nested] [--dry-run] [--json]
   ui-design-skills --list
+  ui-design-skills design --help
+  Product Owner: Umut Çelik | https://x.com/umutc6230 | https://github.com/umutc6230
 
 Targets:
   claude          Install into ~/.claude/skills/<skill-id>
@@ -154,17 +156,12 @@ function normalizeSkillId(input, available) {
 function selectSkills(skillArg, available) {
   if (!skillArg) return available;
   const requested = skillArg.split(",").map((item) => normalizeSkillId(item, available)).filter(Boolean);
+  if (!requested.length) throw new Error("Empty skill selection");
   return [...new Set(requested)];
 }
 
-function copyDirectory(source, destination) {
-  fs.rmSync(destination, { recursive: true, force: true });
-  fs.mkdirSync(path.dirname(destination), { recursive: true });
-  fs.cpSync(source, destination, { recursive: true });
-}
-
 function createPlan(options) {
-  if (!TARGETS[options.target]) {
+  if (!Object.hasOwn(TARGETS, options.target)) {
     throw new Error(`Unsupported target "${options.target}". Valid targets: ${Object.keys(TARGETS).join(", ")}`);
   }
 
@@ -192,42 +189,89 @@ function createPlan(options) {
   };
 }
 
-function applyPlan(plan) {
-  if (plan.action === "uninstall") {
-    for (const operation of plan.operations) {
-      fs.rmSync(operation.destination, { recursive: true, force: true });
+const crypto = require("node:crypto");
+const legacy = require("../manifests/v0.2-hashes.json");
+function digest(file) {
+  return crypto.createHash("sha256").update(fs.readFileSync(file, "utf8").replace(/\r\n/g, "\n")).digest("hex");
+}
+
+function checkPath(file, directory) {
+  const stat = fs.lstatSync(file, { throwIfNoEntry: false });
+  if (!stat) return false;
+  if (directory ? !stat.isDirectory() : !stat.isFile() || stat.nlink !== 1) {
+    throw new Error("Unsafe path: " + file);
+  }
+  return true;
+}
+
+function prepare(plan) {
+  for (let dir = plan.installRoot; dir !== path.dirname(dir); dir = path.dirname(dir)) {
+    checkPath(dir, true);
+  }
+  const state = checkPath(plan.installStatePath, false)
+    ? JSON.parse(fs.readFileSync(plan.installStatePath, "utf8"))
+    : { packageId: PACKAGE_ID, target: plan.target, nested: plan.nested,
+        installedAt: new Date().toISOString(), skills: [] };
+  if (state.packageId !== PACKAGE_ID || state.target !== plan.target ||
+      state.nested !== plan.nested || !Array.isArray(state.skills) ||
+      state.skills.some(id => !listSkills().includes(id))) {
+    throw new Error("Invalid install record. No changes made.");
+  }
+  if (state.hashes !== undefined && (!state.hashes || typeof state.hashes !== "object" || Array.isArray(state.hashes))) {
+    throw new Error("Invalid hash record");
+  }
+  state.hashes ??= {};
+  const owned = new Set(state.skills);
+  plan.operations = plan.operations.filter(op => {
+    const exists = checkPath(op.destination, true);
+    if (!owned.has(op.skill)) {
+      if (op.action === "remove") return false;
+      if (exists) throw new Error("Unmanaged folder: " + op.destination);
     }
-    if (fs.existsSync(plan.installStatePath)) {
-      try {
-        const state = JSON.parse(fs.readFileSync(plan.installStatePath, "utf8"));
-        const remaining = (state.skills || []).filter((s) => !plan.selectedSkills.includes(s));
-        if (remaining.length === 0) {
-          fs.rmSync(plan.installStatePath, { force: true });
-        } else {
-          state.skills = remaining;
-          state.updatedAt = new Date().toISOString();
-          fs.writeFileSync(plan.installStatePath, JSON.stringify(state, null, 2));
-        }
-      } catch {
-        fs.rmSync(plan.installStatePath, { force: true });
+    if (exists) {
+      const file = path.join(op.destination, "SKILL.md");
+      if (!checkPath(file, false) || fs.readdirSync(op.destination).length !== 1 ||
+          digest(file) !== (state.hashes[op.skill] ?? legacy[op.skill])) {
+        throw new Error("Local changes protected: " + op.destination);
       }
     }
-    return plan;
+    op.exists = exists;
+    if (op.action === "copy") op.hash = digest(path.join(op.source, "SKILL.md"));
+    return true;
+  });
+  plan.selectedSkills = plan.operations.map(op => op.skill);
+  return state;
+}
+
+function applyPlan(plan, state) {
+  const owned = new Set(state.skills);
+  for (const op of plan.operations) {
+    const file = path.join(op.destination, "SKILL.md");
+    if (op.action === "remove") {
+      if (op.exists) {
+        fs.unlinkSync(file);
+        fs.rmdirSync(op.destination);
+      }
+      owned.delete(op.skill);
+      delete state.hashes[op.skill];
+    } else {
+      fs.mkdirSync(op.destination, { recursive: true });
+      const tmp = file + "." + crypto.randomUUID();
+      fs.copyFileSync(path.join(op.source, "SKILL.md"), tmp, fs.constants.COPYFILE_EXCL);
+      fs.renameSync(tmp, file);
+      owned.add(op.skill);
+      state.hashes[op.skill] = op.hash;
+    }
+    state.skills = [...owned].sort();
+    state.updatedAt = new Date().toISOString();
+    if (owned.size) {
+      const tmp = plan.installStatePath + "." + crypto.randomUUID();
+      fs.writeFileSync(tmp, JSON.stringify(state, null, 2), { flag: "wx" });
+      fs.renameSync(tmp, plan.installStatePath);
+    } else {
+      fs.unlinkSync(plan.installStatePath);
+    }
   }
-
-  for (const operation of plan.operations) {
-    copyDirectory(operation.source, operation.destination);
-  }
-
-  fs.mkdirSync(plan.installRoot, { recursive: true });
-  fs.writeFileSync(plan.installStatePath, JSON.stringify({
-    packageId: plan.packageId,
-    target: plan.target,
-    nested: plan.nested,
-    installedAt: new Date().toISOString(),
-    skills: plan.selectedSkills
-  }, null, 2));
-
   return plan;
 }
 
@@ -258,6 +302,7 @@ function printPlan(plan, dryRun) {
 
 function main() {
   try {
+    if (process.argv[2] === "design") return require("./design")(process.argv.slice(3));
     const options = parseArgs(process.argv);
     if (options.help) {
       console.log(usage());
@@ -275,6 +320,7 @@ function main() {
     }
 
     const plan = createPlan(options);
+    const state = prepare(plan);
     if (options.dryRun) {
       if (options.json) {
         console.log(JSON.stringify({ dryRun: true, plan }, null, 2));
@@ -284,7 +330,7 @@ function main() {
       return;
     }
 
-    const result = applyPlan(plan);
+    const result = applyPlan(plan, state);
     if (options.json) {
       console.log(JSON.stringify({ dryRun: false, result }, null, 2));
     } else {

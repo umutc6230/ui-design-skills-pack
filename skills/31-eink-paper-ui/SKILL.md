@@ -145,3 +145,10 @@ E-Ink Paper Focus UI stilinde dikkat dağıtmayan bir okuma ve yazma masaüstü 
 - Aktif/seçili durumlar ters mürekkep kontrastıyla net anlaşılıyor.
 - Arayüz uzun okuma ve yazmada göz yormuyor.
 - Klavye odağı ve boş/hata durumları aynı monokrom dille çözülmüş.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.

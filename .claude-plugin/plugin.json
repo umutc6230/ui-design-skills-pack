@@ -1,7 +1,7 @@
 {
   "name": "desktop-ui-design-skills",
-  "version": "0.2.0",
-  "description": "Desktop UI/UX design skills for Claude Code: 33 reusable styles for desktop apps, dashboards, workspaces, node editors, DAWs, tables, chat panels, WinForms, and themed tool surfaces.",
+  "version": "0.3.0",
+  "description": "Desktop UI/UX design skills for Claude Code: 43 reusable styles for desktop apps, dashboards, workspaces, node editors, DAWs, tables, chat panels, WinForms, and themed tool surfaces.",
   "author": {
     "name": "Umut Çelik",
     "url": "https://github.com/umutc6230"

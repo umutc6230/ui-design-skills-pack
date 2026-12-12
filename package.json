@@ -1,6 +1,6 @@
 {
   "name": "ui-design-skills-pack",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Installable desktop UI/UX design skills for Codex, Claude Code, Cursor, OpenCode, and adjacent AI coding agents.",
   "publishConfig": {
     "access": "public"
@@ -63,11 +63,11 @@
     "ui-design-skills": "scripts/install-apply.js"
   },
   "scripts": {
-    "postinstall": "echo \"ui-design-skills-pack installed. Run: npx ui-design-skills --help\"",
+    "postinstall": "echo \"ui-design-skills-pack installed. Run: npx ui-design-skills-pack --help\"",
     "list": "node scripts/install-apply.js --list",
     "install:dry-run": "node scripts/install-apply.js --target claude --dry-run",
     "validate": "node scripts/validate.js",
-    "test": "node scripts/validate.js"
+    "test": "node scripts/validate.js && node --test scripts/test.js"
   },
   "engines": {
     "node": ">=18"

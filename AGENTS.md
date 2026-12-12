@@ -50,10 +50,21 @@ Bu repoda masaustu uygulama UI/UX tasarimlari icin tekrar kullanilabilir ve kuru
 - Technical Blueprint CAD UI: ozalit lacivert teknik izgara, birimli olcu ve muhendislik semasi.
 - Retro Pixel OS UI: klasik Macintosh System 7 / 1-bit dither piksel pencere arayuzu.
 
+- Neo Industrial: Fabrika, makine, scada, plant controls.
+- AI Agent Workspace: Çoklu ajan, multi-agent, orchestration.
+- Spatial UI: Uzamsal, visionOS, spatial computing.
+- Warm Organic: Doğa, günlük, wellness, journal.
+- Luxury Editorial: Moda, lüks, fashion, premium collection.
+- IDE Workbench: Kod editörü, IDE, source code editor.
+- Geographic GIS: Harita, coğrafi, GIS, mapping, watershed.
+- Monitoring NOC: Ağ operasyon, NOC, uptime, incident.
+- Mobile Adaptive: Mobil, tablet, adaptive, phone.
+- Accessibility First: Erişilebilirlik, yüksek kontrast, screen reader, accessibility.
+
 ## Kurulum ve dagitim
 
 - Paket kurulumu icin `install.sh`, `install.ps1` veya `scripts/install-apply.js` kullanilir.
-- Desteklenen hedefler: `claude`, `claude-project`, `codex`, `codex-project`, `cursor`, `opencode`.
+- Desteklenen hedefler: `claude`, `claude-project`, `codex`, `codex-project`, `cursor`, `opencode`, `antigravity`, `agents`.
 - Claude plugin manifesti `.claude-plugin/plugin.json` icindedir.
 - Codex plugin manifesti `.codex-plugin/plugin.json` icindedir.
 - `manifests/skills.json` skill katalog manifestidir.

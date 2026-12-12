@@ -1,7 +1,7 @@
 <h1 align="center">UI Design Skills Pack</h1>
 
 <p align="center">
-  33 installable desktop UI/UX design skills for Claude Code, Codex, Cursor, OpenCode, Antigravity, and AI coding agents.
+  43 installable desktop UI/UX design skills for Claude Code, Codex, Cursor, OpenCode, Antigravity, and AI coding agents.
 </p>
 
 <p align="center">
@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <img alt="Skills" src="https://img.shields.io/badge/skills-33-4f46e5?style=flat-square">
-  <img alt="Version" src="https://img.shields.io/badge/version-0.2.0-0ea5e9?style=flat-square">
+  <img alt="Skills" src="https://img.shields.io/badge/skills-43-4f46e5?style=flat-square">
+  <img alt="Version" src="https://img.shields.io/badge/version-0.3.0-0ea5e9?style=flat-square">
   <img alt="Node" src="https://img.shields.io/badge/node-%3E%3D18-339933?style=flat-square&logo=node.js&logoColor=white">
   <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-plugin-f59e0b?style=flat-square">
   <img alt="Codex" src="https://img.shields.io/badge/Codex-plugin-10b981?style=flat-square">
@@ -26,7 +26,7 @@
 
 ## Overview
 
-**UI Design Skills Pack** is a portable, installable Markdown skill library for AI coding agents. Each of the 33 skills defines one complete desktop UI style: visual identity, color palette and usage rules, typography hierarchy, responsive desktop layout, component states, CSS/design tokens, spacing standards, accessibility checklist, starter project skeleton, implementation prompt, and acceptance criteria.
+**UI Design Skills Pack** is a portable, installable Markdown skill library for AI coding agents. Each of the 43 skills defines one complete desktop UI style: visual identity, color palette and usage rules, typography hierarchy, responsive desktop layout, component states, CSS/design tokens, spacing standards, accessibility checklist, starter project skeleton, implementation prompt, and acceptance criteria.
 
 Works across **Electron, Tauri, WinUI, WPF, WinForms, Avalonia, PyQt, and web-based desktop shells**.
 
@@ -38,7 +38,7 @@ Live interactive playground: [https://desktop-ui-design-skills.vercel.app](https
   <tr>
     <td width="50%" align="center">
       <img src="docs/screenshots/playground-overview.png" alt="Interactive Playground Overview" width="100%">
-      <br><sub><b>Interactive Playground</b> - Browse all 33 desktop styles</sub>
+      <br><sub><b>Interactive Playground</b> - Browse all 43 desktop styles</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/screenshots/glassmorphism-dashboard.png" alt="Skill 01 - Glassmorphism Dashboard" width="100%">
@@ -59,7 +59,7 @@ Live interactive playground: [https://desktop-ui-design-skills.vercel.app](https
 
 ## Key Features
 
-- **33 Complete Desktop UI Styles:** Covering both visual/aesthetic systems (Liquid Glass macOS, Swiss Editorial, Material 3 Expressive, Linear Precision, Tactile Hardware, E-Ink Paper, Blueprint CAD, Retro Pixel OS) and professional desktop layouts (Bento Grid, Node-Based Graph Editor, Timeline & DAW, Infinite Canvas + Inspector, Master-Detail 3-Pane, Dense Telemetry Terminal).
+- **43 Complete Desktop UI Styles:** Covering both visual/aesthetic systems (Liquid Glass macOS, Swiss Editorial, Material 3 Expressive, Linear Precision, Tactile Hardware, E-Ink Paper, Blueprint CAD, Retro Pixel OS) and professional desktop layouts (Bento Grid, Node-Based Graph Editor, Timeline & DAW, Infinite Canvas + Inspector, Master-Detail 3-Pane, Dense Telemetry Terminal).
 - **Composable Layer Metadata:** `manifests/skills.json` tags every skill as `aesthetic`, `layout`, or `hybrid` so coding agents can combine a visual style with a structural layout cleanly.
 - **Bilingual Trigger Descriptions:** Every `SKILL.md` frontmatter includes English and Turkish trigger keywords so agents match reliably regardless of prompt language.
 - **Flat-First Agent Discovery:** Installs directly into `~/.claude/skills/<skill-id>`, `~/.codex/skills/<skill-id>`, `~/.gemini/antigravity/skills/<skill-id>`, `~/.config/opencode/skills/<skill-id>`, or `~/.agents/skills/<skill-id>` so agents detect skills automatically.
@@ -72,7 +72,7 @@ Live interactive playground: [https://desktop-ui-design-skills.vercel.app](https
 ```mermaid
 flowchart LR
     Repo["ui-design-skills-pack"] --> Manifest["manifests/skills.json"]
-    Repo --> Skills["skills/01..33/SKILL.md"]
+    Repo --> Skills["skills/01..43/SKILL.md"]
     Repo --> Demos["demo/ + playground.html"]
     Skills --> Sync["scripts/sync-all-skills.js"]
     Sync --> Bundle["ALL_SKILLS.md"]
@@ -90,7 +90,7 @@ flowchart LR
 ### One-Command Install via npx
 
 ```bash
-# Install all 33 skills for Claude Code
+# Install all 43 skills for Claude Code
 npx github:umutc6230/ui-design-skills-pack --target claude
 
 # Install for Codex
@@ -141,6 +141,38 @@ node scripts/install-apply.js --list
 node scripts/install-apply.js --target claude --uninstall
 node scripts/install-apply.js --target codex --uninstall --skills 17,18
 ```
+
+### Safe upgrades
+
+Run a dry run first. An install stops before copying if a selected folder is unmanaged, linked or contains local changes. Uninstall only removes recorded, unchanged skills. A missing record never authorizes deletion. Back up conflicting folders outside the skills directory, inspect them and merge your changes manually. Version 0.2 records cover only the last selection. Earlier unrecorded folders stay protected. Each target and nested installation has its own record.
+
+### Design tools
+
+From a local checkout, run the following with Node 18 or later. The installed CLI also accepts these commands with `ui-design-skills` in place of `node scripts/install-apply.js`.
+
+```sh
+node scripts/install-apply.js design route "GIS harita"
+node scripts/install-apply.js design mix 09 36
+node scripts/install-apply.js design tokens 36 css
+node scripts/install-apply.js design audit
+node scripts/install-apply.js design save 09 36
+node scripts/install-apply.js design recall
+```
+
+Routing ranks up to three matches by words in the title, category and bilingual description. Mixing retains the first skill's layout and borrows the second's typography and palette. Save writes a new project-local `.ui-design.json` without overwriting existing decisions. Recall resolves the recorded style IDs against the installed catalog. Keep the file local or review it before sharing.
+
+Export derived canvas, text, accent and onAccent colors as JSON, CSS, Tailwind config, WPF resources or Flutter constants using `json`, `css`, `tailwind`, `wpf` or `flutter`. Audit checks these pairs only. Inspect real rendered text, gradients, overlays and focus states separately.
+
+### Optional browser review
+
+For trusted local pages, use Python 3 with Playwright, Pillow and Chromium. Pass `--channel msedge` for installed Edge. Capture the same page with the same data before and after changes. Use separate, private output directories as screenshots can contain sensitive data.
+
+```sh
+python scripts/visual-review.py index.html review/before
+python scripts/visual-review.py index.html review/after --before review/before
+```
+
+The output includes two viewport sizes, side-by-side images, pixel differences and a JSON report. The six checks cover horizontal overflow, common missing control names, missing alt attributes, clipped text, initial tab focus and JavaScript errors. Manually verify keyboard flow, screen reader output, zoom, readability and task completion. This is a smoke test, not accessibility certification.
 
 ## Install Targets
 
@@ -194,6 +226,16 @@ Pass `--nested` if you prefer grouping all skills under a `<target>/desktop-ui-d
 | 31 | [E-Ink Paper Focus UI](./skills/31-eink-paper-ui/SKILL.md) | [Preview](./demo/31-eink-paper-ui-register.html) | Distraction-free writers, PDF/book readers, deep study apps |
 | 32 | [Technical Blueprint CAD UI](./skills/32-blueprint-cad-ui/SKILL.md) | [Preview](./demo/32-blueprint-cad-ui-register.html) | CAD/CAM, PCB design, robotics, 3D slicers, simulators |
 | 33 | [Retro Pixel OS UI](./skills/33-retro-pixel-os-ui/SKILL.md) | [Preview](./demo/33-retro-pixel-os-ui-register.html) | Pixel-art tools, chiptune apps, retro game launchers |
+| 34 | [Neo Industrial](./skills/34-neo-industrial/SKILL.md) | [Preview](./demo/34-neo-industrial-register.html) | Line B / Pressure |
+| 35 | [AI Agent Workspace](./skills/35-ai-agent-workspace/SKILL.md) | [Preview](./demo/35-ai-agent-workspace-register.html) | Review queue |
+| 36 | [Spatial UI](./skills/36-spatial-ui/SKILL.md) | [Preview](./demo/36-spatial-ui-register.html) | Listening room |
+| 37 | [Warm Organic](./skills/37-warm-organic/SKILL.md) | [Preview](./demo/37-warm-organic-register.html) | Garden notes |
+| 38 | [Luxury Editorial](./skills/38-luxury-editorial/SKILL.md) | [Preview](./demo/38-luxury-editorial-register.html) | Atelier Nord |
+| 39 | [IDE Workbench](./skills/39-ide-workbench/SKILL.md) | [Preview](./demo/39-ide-workbench-register.html) | src / theme.ts |
+| 40 | [Geographic GIS](./skills/40-geographic-gis/SKILL.md) | [Preview](./demo/40-geographic-gis-register.html) | River survey |
+| 41 | [Monitoring NOC](./skills/41-monitoring-noc/SKILL.md) | [Preview](./demo/41-monitoring-noc-register.html) | Edge latency |
+| 42 | [Mobile Adaptive](./skills/42-mobile-adaptive/SKILL.md) | [Preview](./demo/42-mobile-adaptive-register.html) | My trips |
+| 43 | [Accessibility First](./skills/43-accessibility-first/SKILL.md) | [Preview](./demo/43-accessibility-first-register.html) | Reading preferences |
 
 ## Project Structure
 
@@ -202,14 +244,14 @@ ui-design-skills-pack/
 ├── .claude-plugin/          # Claude Code plugin manifest
 ├── .codex-plugin/           # Codex plugin manifest
 ├── .github/workflows/       # GitHub Actions CI validation
-├── demo/                    # 33 standalone interactive HTML demos
+├── demo/                    # 43 standalone interactive HTML demos
 ├── docs/screenshots/        # Real rendered screenshots for README & plugins
 ├── manifests/skills.json    # Machine-readable skill catalog
 ├── scripts/
 │   ├── install-apply.js     # Cross-agent CLI installer & uninstaller
 │   ├── sync-all-skills.js   # Rebuilds ALL_SKILLS.md from skills/
 │   └── validate.js          # Structure, parity, version & URL validator
-├── skills/                  # 33 individual SKILL.md directories
+├── skills/                  # 43 individual SKILL.md directories
 ├── ALL_SKILLS.md            # Bundled single-file edition
 ├── index.html               # Landing page
 ├── playground.html          # Unified interactive playground

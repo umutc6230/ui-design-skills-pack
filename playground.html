@@ -163,6 +163,25 @@
             background: #475569;
         }
     </style>
+<style>@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}</style>
+<style>
+#mobileStyle{display:none}
+#demoContainer>section{padding:var(--custom-padding);border-radius:var(--custom-radius)}
+#demoContainer>section[style*="--accent-color"] summary{background:var(--accent-color);color:var(--accent-text)}
+@media(max-width:1279px){
+ body.h-screen{height:auto;overflow:auto}
+ body>div.flex-1,body main,body main>div.flex-1{overflow:visible!important;display:block!important}
+ body>div>aside{display:none!important}
+ #mobileStyle{display:block;margin:12px 16px;width:calc(100% - 32px);padding:10px;background:inherit;color:inherit;border:1px solid #9099ad;border-radius:8px}
+ #mobileStyle option{background:white;color:#162038}
+ body main>div.flex-1>div:first-child{padding:8px;min-height:360px}
+ body main>div.flex-1>div:last-child{min-height:390px}
+ #demoContainer{padding:8px;height:auto;justify-content:safe center;align-items:safe center}
+ body header{padding:10px!important}
+ body header h1 span{display:none}
+ body main>div:first-child{padding:16px}
+}
+</style>
 </head>
 <body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 font-sans transition-colors duration-200 antialiased overflow-hidden h-screen flex flex-col">
 
@@ -174,9 +193,9 @@
             </div>
             <div>
                 <h1 class="font-extrabold text-base tracking-tight flex items-center gap-2">
-                    UI Design Lab v3.0 <span class="bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs px-2.5 py-0.5 rounded-full font-medium">33 Premium Styles</span>
+                    UI Design Lab <span class="bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs px-2.5 py-0.5 rounded-full font-medium">43 Premium Styles</span>
                 </h1>
-                <p class="text-[11px] text-slate-500 dark:text-slate-400">At Least 10 Active Form Components Per Style & Live Event Log</p>
+
             </div>
         </div>
 
@@ -186,6 +205,7 @@
                 <i class="fa-solid fa-moon dark:hidden"></i>
                 <i class="fa-solid fa-sun hidden dark:inline"></i>
             </button>
+            <details class="relative text-sm"><summary class="cursor-pointer">About</summary><div class="absolute right-0 z-50 w-56 p-3 bg-white text-slate-900 shadow-lg">Product Owner: Umut Çelik<br><a class="underline" href="https://x.com/umutc6230">X</a> · <a class="underline" href="https://github.com/umutc6230">GitHub</a></div></details>
             <a href="https://github.com/umutc6230/ui-design-skills-pack" target="_blank" rel="noopener" class="flex items-center gap-1.5 px-3 py-2 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 rounded-xl text-xs font-semibold transition-all" title="GitHub Repo">
                 <i class="fa-brands fa-github text-base"></i> GitHub
             </a>
@@ -195,6 +215,7 @@
         </div>
     </header>
 
+    <select id="mobileStyle" aria-label="Design style" onchange="selectStyle(Number(this.value))"></select>
     <!-- MAIN AREA -->
     <div class="flex-1 flex overflow-hidden">
         
@@ -365,7 +386,7 @@
         <div class="bg-white dark:bg-slate-900 w-full max-w-7xl h-full max-h-[90vh] rounded-2xl shadow-2xl flex flex-col overflow-hidden border border-slate-200 dark:border-slate-800">
             <div class="p-6 border-b border-slate-200 dark:border-slate-800 flex justify-between items-center bg-slate-50 dark:bg-slate-950/50">
                 <div>
-                    <h3 class="text-lg font-bold">19 Design Style Matrix</h3>
+                    <h3 class="text-lg font-bold">Design Style Matrix</h3>
                     <p class="text-xs text-slate-500">A quick overview of all newly added styles.</p>
                 </div>
                 <button onclick="hideStylesMatrix()" class="bg-slate-200 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700 p-2 rounded-xl transition-all">
@@ -388,7 +409,7 @@
     </div>
 
     <script>
-        // DESIGN DATA (19 styles - each fully expanded to contain at least 10 different active form elements)
+        // DESIGN DATA (styles)
         const designStyles = [
             {
                 id: 1,
@@ -2647,11 +2668,11 @@ Generate code utilizing Tailwind CSS.</textarea>
                         <div class="px-2 py-1 text-slate-500 flex justify-between"><span>Starred</span><span>1</span></div>
                     </div>
                     <div class="col-span-4 border-r border-slate-200 dark:border-slate-800 divide-y divide-slate-100 dark:divide-slate-800">
-                        <div class="p-2.5 bg-blue-50/70 dark:bg-blue-950/30"><strong class="block">● Maya Lin</strong><span class="text-[10px] text-slate-500">v0.2.0 Tokens Ready</span></div>
-                        <div class="p-2.5"><strong class="block font-medium">DevOps Bot</strong><span class="text-[10px] text-slate-500">CI Passed (33 skills)</span></div>
+                        <div class="p-2.5 bg-blue-50/70 dark:bg-blue-950/30"><strong class="block">● Maya Lin</strong><span class="text-[10px] text-slate-500">v0.3.0 Tokens Ready</span></div>
+                        <div class="p-2.5"><strong class="block font-medium">DevOps Bot</strong><span class="text-[10px] text-slate-500">CI Passed (43 skills)</span></div>
                     </div>
                     <div class="col-span-5 p-3 space-y-2">
-                        <strong class="text-sm block">v0.2.0 Tokens Ready</strong>
+                        <strong class="text-sm block">v0.3.0 Tokens Ready</strong>
                         <p class="text-[11px] text-slate-500 leading-relaxed">All 14 new desktop templates passed automated validation.</p>
                         <input id="md_reply" type="text" placeholder="Quick reply..." class="w-full px-2 py-1 rounded border border-slate-200 dark:border-slate-700 bg-transparent">
                     </div>
@@ -2770,13 +2791,125 @@ Generate code utilizing Tailwind CSS.</textarea>
                         </div>
                     </div>
                 </div>`
-            }
+            },
+{
+    "id": 34,
+    "name": "Neo Industrial",
+    "desc": "Group readings by machine and keep the unit beside each value. Mark stale measurements with a timestamp.",
+    "app": "Line B / Pressure",
+    "icon": "fa-solid fa-window-maximize",
+    "classes": "bg-[#181B1C] text-[#F5F4EC] rounded-[2px]",
+    "tips": ["Group readings by machine and keep the unit beside each value", "Mark stale measurements with a timestamp"],
+    "useCases": ["Line B / Pressure"],
+    "html": "<style>.s34{background:#181B1C;color:#F5F4EC;font:16px/1.55 monospace;padding:clamp(18px,5vw,40px);border-radius:2px;width:100%;max-width:520px;text-align:left;overflow-wrap:anywhere;box-shadow:0 14px 36px #10203020}\n.s34 h1{font:inherit;font-size:1.45em;margin:0 0 24px}.s34 strong{display:block;font-size:2em;line-height:1.2;margin:12px 0}.s34 article,.s34 pre{padding:14px 0;border-top:1px solid currentColor;display:flex;justify-content:space-between;flex-wrap:wrap;white-space:pre-wrap}.s34 summary{cursor:pointer;padding:12px 16px;background:#FFC354;color:#181B1C;border-radius:2px;margin:24px 0 12px;font-weight:600}.s34 :focus-visible{outline:3px solid #F5F4EC;outline-offset:4px}.s34 svg,.s34 meter{width:100%;display:block}.s34 .disc{width:120px;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(#102336 0 4px,#536884 5px 6px);border:12px solid #ffffff40}.s34 .swatch{height:100px;background:repeating-linear-gradient(85deg,#ccbaa1 0 2px,#d8c9b7 2px 4px)}</style><section class=\"s34\"><h1>Line B / Pressure</h1><meter min=\"0\" max=\"10\" value=\"6.4\"></meter><strong>6.4 bar</strong><details><summary>Show limits</summary>Working range 4 to 8 bar</details></section>"
+},
+{
+    "id": 35,
+    "name": "AI Agent Workspace",
+    "desc": "Pair the task queue with tool calls for the selected agent. Pause for permission and offer cancellation.",
+    "app": "Review queue",
+    "icon": "fa-solid fa-window-maximize",
+    "classes": "bg-[#111825] text-[#F2F6FF] rounded-[10px]",
+    "tips": ["Pair the task queue with tool calls for the selected agent", "Pause for permission and offer cancellation"],
+    "useCases": ["Review queue"],
+    "html": "<style>.s35{background:#111825;color:#F2F6FF;font:16px/1.55 system-ui;padding:clamp(18px,5vw,40px);border-radius:10px;width:100%;max-width:520px;text-align:left;overflow-wrap:anywhere;box-shadow:0 14px 36px #10203020}\n.s35 h1{font:inherit;font-size:1.45em;margin:0 0 24px}.s35 strong{display:block;font-size:2em;line-height:1.2;margin:12px 0}.s35 article,.s35 pre{padding:14px 0;border-top:1px solid currentColor;display:flex;justify-content:space-between;flex-wrap:wrap;white-space:pre-wrap}.s35 summary{cursor:pointer;padding:12px 16px;background:#88D7FF;color:#111825;border-radius:10px;margin:24px 0 12px;font-weight:600}.s35 :focus-visible{outline:3px solid #F2F6FF;outline-offset:4px}.s35 svg,.s35 meter{width:100%;display:block}.s35 .disc{width:120px;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(#102336 0 4px,#536884 5px 6px);border:12px solid #ffffff40}.s35 .swatch{height:100px;background:repeating-linear-gradient(85deg,#ccbaa1 0 2px,#d8c9b7 2px 4px)}</style><section class=\"s35\"><h1>Review queue</h1><article>Planner <b>Complete</b></article><article>Reviewer <b>Waiting</b></article><details><summary>Review request</summary>Reviewer needs read access to src/</details></section>"
+},
+{
+    "id": 36,
+    "name": "Spatial UI",
+    "desc": "Keep keyboard focus on the front panel. Use opaque surfaces when transparency is disabled.",
+    "app": "Listening room",
+    "icon": "fa-solid fa-window-maximize",
+    "classes": "bg-[#20334B] text-[#FFFFFF] rounded-[32px]",
+    "tips": ["Keep keyboard focus on the front panel", "Use opaque surfaces when transparency is disabled"],
+    "useCases": ["Listening room"],
+    "html": "<style>.s36{background:#20334B;color:#FFFFFF;font:16px/1.55 system-ui;padding:clamp(18px,5vw,40px);border-radius:32px;width:100%;max-width:520px;text-align:left;overflow-wrap:anywhere;box-shadow:0 14px 36px #10203020}\n.s36 h1{font:inherit;font-size:1.45em;margin:0 0 24px}.s36 strong{display:block;font-size:2em;line-height:1.2;margin:12px 0}.s36 article,.s36 pre{padding:14px 0;border-top:1px solid currentColor;display:flex;justify-content:space-between;flex-wrap:wrap;white-space:pre-wrap}.s36 summary{cursor:pointer;padding:12px 16px;background:#C4DBFF;color:#20334B;border-radius:32px;margin:24px 0 12px;font-weight:600}.s36 :focus-visible{outline:3px solid #FFFFFF;outline-offset:4px}.s36 svg,.s36 meter{width:100%;display:block}.s36 .disc{width:120px;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(#102336 0 4px,#536884 5px 6px);border:12px solid #ffffff40}.s36 .swatch{height:100px;background:repeating-linear-gradient(85deg,#ccbaa1 0 2px,#d8c9b7 2px 4px)}</style><section class=\"s36\"><h1>Listening room</h1><div class=\"disc\"></div><strong>Blue hour</strong><details><summary>Track details</summary>Piano · 4 min 12 sec</details></section>"
+},
+{
+    "id": 37,
+    "name": "Warm Organic",
+    "desc": "Limit reading width to 62 characters. Keep the date with its entry and reserve olive for selection.",
+    "app": "Garden notes",
+    "icon": "fa-solid fa-window-maximize",
+    "classes": "bg-[#F6EFDB] text-[#302C1F] rounded-[24px]",
+    "tips": ["Limit reading width to 62 characters", "Keep the date with its entry and reserve olive for selection"],
+    "useCases": ["Garden notes"],
+    "html": "<style>.s37{background:#F6EFDB;color:#302C1F;font:16px/1.55 Georgia;padding:clamp(18px,5vw,40px);border-radius:24px;width:100%;max-width:520px;text-align:left;overflow-wrap:anywhere;box-shadow:0 14px 36px #10203020}\n.s37 h1{font:inherit;font-size:1.45em;margin:0 0 24px}.s37 strong{display:block;font-size:2em;line-height:1.2;margin:12px 0}.s37 article,.s37 pre{padding:14px 0;border-top:1px solid currentColor;display:flex;justify-content:space-between;flex-wrap:wrap;white-space:pre-wrap}.s37 summary{cursor:pointer;padding:12px 16px;background:#385939;color:#F6EFDB;border-radius:24px;margin:24px 0 12px;font-weight:600}.s37 :focus-visible{outline:3px solid #302C1F;outline-offset:4px}.s37 svg,.s37 meter{width:100%;display:block}.s37 .disc{width:120px;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(#102336 0 4px,#536884 5px 6px);border:12px solid #ffffff40}.s37 .swatch{height:100px;background:repeating-linear-gradient(85deg,#ccbaa1 0 2px,#d8c9b7 2px 4px)}</style><section class=\"s37\"><h1>Garden notes</h1><i>April 18</i><strong>The first leaves</strong><p>Two new shoots on the kitchen windowsill.</p><details><summary>Read entry</summary>Rotate the pot on Sunday for even light.</details></section>"
+},
+{
+    "id": 38,
+    "name": "Luxury Editorial",
+    "desc": "Set product names in a large serif. Keep price and variant in view while images load.",
+    "app": "Atelier Nord",
+    "icon": "fa-solid fa-window-maximize",
+    "classes": "bg-[#F9F6F0] text-[#261F1A] rounded-[0px]",
+    "tips": ["Set product names in a large serif", "Keep price and variant in view while images load"],
+    "useCases": ["Atelier Nord"],
+    "html": "<style>.s38{background:#F9F6F0;color:#261F1A;font:16px/1.55 Georgia;padding:clamp(18px,5vw,40px);border-radius:0px;width:100%;max-width:520px;text-align:left;overflow-wrap:anywhere;box-shadow:0 14px 36px #10203020}\n.s38 h1{font:inherit;font-size:1.45em;margin:0 0 24px}.s38 strong{display:block;font-size:2em;line-height:1.2;margin:12px 0}.s38 article,.s38 pre{padding:14px 0;border-top:1px solid currentColor;display:flex;justify-content:space-between;flex-wrap:wrap;white-space:pre-wrap}.s38 summary{cursor:pointer;padding:12px 16px;background:#72462E;color:#F9F6F0;border-radius:0px;margin:24px 0 12px;font-weight:600}.s38 :focus-visible{outline:3px solid #261F1A;outline-offset:4px}.s38 svg,.s38 meter{width:100%;display:block}.s38 .disc{width:120px;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(#102336 0 4px,#536884 5px 6px);border:12px solid #ffffff40}.s38 .swatch{height:100px;background:repeating-linear-gradient(85deg,#ccbaa1 0 2px,#d8c9b7 2px 4px)}</style><section class=\"s38\"><h1>Atelier Nord</h1><div class=\"swatch\"></div><strong>Raw linen</strong><i>Sand / 140 cm</i><details><summary>Fabric details</summary>100% flax · 230 g/m²</details></section>"
+},
+{
+    "id": 39,
+    "name": "IDE Workbench",
+    "desc": "Provide keyboard shortcuts between files, editor and diagnostics. Preserve unsaved changes when closing tabs.",
+    "app": "src / theme.ts",
+    "icon": "fa-solid fa-window-maximize",
+    "classes": "bg-[#191A23] text-[#F4F3FF] rounded-[4px]",
+    "tips": ["Provide keyboard shortcuts between files, editor and diagnostics", "Preserve unsaved changes when closing tabs"],
+    "useCases": ["src / theme.ts"],
+    "html": "<style>.s39{background:#191A23;color:#F4F3FF;font:16px/1.55 monospace;padding:clamp(18px,5vw,40px);border-radius:4px;width:100%;max-width:520px;text-align:left;overflow-wrap:anywhere;box-shadow:0 14px 36px #10203020}\n.s39 h1{font:inherit;font-size:1.45em;margin:0 0 24px}.s39 strong{display:block;font-size:2em;line-height:1.2;margin:12px 0}.s39 article,.s39 pre{padding:14px 0;border-top:1px solid currentColor;display:flex;justify-content:space-between;flex-wrap:wrap;white-space:pre-wrap}.s39 summary{cursor:pointer;padding:12px 16px;background:#B7A3FF;color:#191A23;border-radius:4px;margin:24px 0 12px;font-weight:600}.s39 :focus-visible{outline:3px solid #F4F3FF;outline-offset:4px}.s39 svg,.s39 meter{width:100%;display:block}.s39 .disc{width:120px;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(#102336 0 4px,#536884 5px 6px);border:12px solid #ffffff40}.s39 .swatch{height:100px;background:repeating-linear-gradient(85deg,#ccbaa1 0 2px,#d8c9b7 2px 4px)}</style><section class=\"s39\"><h1>src / theme.ts</h1><pre>export const theme = {<br>  gap: 8,<br>  radius: 4<br>}</pre><details><summary>Show references</summary>layout.ts · line 18</details></section>"
+},
+{
+    "id": 40,
+    "name": "Geographic GIS",
+    "desc": "Expose layer order and coordinate system. Update scale on zoom and offer a list for selecting map features.",
+    "app": "River survey",
+    "icon": "fa-solid fa-window-maximize",
+    "classes": "bg-[#E5EFE3] text-[#102F2B] rounded-[6px]",
+    "tips": ["Expose layer order and coordinate system", "Update scale on zoom and offer a list for selecting map features"],
+    "useCases": ["River survey"],
+    "html": "<style>.s40{background:#E5EFE3;color:#102F2B;font:16px/1.55 system-ui;padding:clamp(18px,5vw,40px);border-radius:6px;width:100%;max-width:520px;text-align:left;overflow-wrap:anywhere;box-shadow:0 14px 36px #10203020}\n.s40 h1{font:inherit;font-size:1.45em;margin:0 0 24px}.s40 strong{display:block;font-size:2em;line-height:1.2;margin:12px 0}.s40 article,.s40 pre{padding:14px 0;border-top:1px solid currentColor;display:flex;justify-content:space-between;flex-wrap:wrap;white-space:pre-wrap}.s40 summary{cursor:pointer;padding:12px 16px;background:#154E46;color:#E5EFE3;border-radius:6px;margin:24px 0 12px;font-weight:600}.s40 :focus-visible{outline:3px solid #102F2B;outline-offset:4px}.s40 svg,.s40 meter{width:100%;display:block}.s40 .disc{width:120px;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(#102336 0 4px,#536884 5px 6px);border:12px solid #ffffff40}.s40 .swatch{height:100px;background:repeating-linear-gradient(85deg,#ccbaa1 0 2px,#d8c9b7 2px 4px)}</style><section class=\"s40\"><h1>River survey</h1><svg viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"River crossing two contour lines\"><path d=\"M0 70 Q90 -50 180 60 T320 20 M0 95 Q90 -25 180 85 T320 45\" stroke=\"#74876d\" fill=\"none\"/><path d=\"M50 0 Q60 50 160 50 T280 110\" fill=\"none\" stroke=\"#227aa3\" stroke-width=\"6\"/><circle cx=\"160\" cy=\"50\" r=\"7\"/></svg><details><summary>Inspect crossing</summary>Site C · WGS 84 · 39.10 N, 39.22 E</details></section>"
+},
+{
+    "id": 41,
+    "name": "Monitoring NOC",
+    "desc": "Sort incidents by severity and start time. Retain row focus across refreshes and flag stale data.",
+    "app": "Edge latency",
+    "icon": "fa-solid fa-window-maximize",
+    "classes": "bg-[#071B21] text-[#E5FCF7] rounded-[2px]",
+    "tips": ["Sort incidents by severity and start time", "Retain row focus across refreshes and flag stale data"],
+    "useCases": ["Edge latency"],
+    "html": "<style>.s41{background:#071B21;color:#E5FCF7;font:16px/1.55 monospace;padding:clamp(18px,5vw,40px);border-radius:2px;width:100%;max-width:520px;text-align:left;overflow-wrap:anywhere;box-shadow:0 14px 36px #10203020}\n.s41 h1{font:inherit;font-size:1.45em;margin:0 0 24px}.s41 strong{display:block;font-size:2em;line-height:1.2;margin:12px 0}.s41 article,.s41 pre{padding:14px 0;border-top:1px solid currentColor;display:flex;justify-content:space-between;flex-wrap:wrap;white-space:pre-wrap}.s41 summary{cursor:pointer;padding:12px 16px;background:#66E6BB;color:#071B21;border-radius:2px;margin:24px 0 12px;font-weight:600}.s41 :focus-visible{outline:3px solid #E5FCF7;outline-offset:4px}.s41 svg,.s41 meter{width:100%;display:block}.s41 .disc{width:120px;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(#102336 0 4px,#536884 5px 6px);border:12px solid #ffffff40}.s41 .swatch{height:100px;background:repeating-linear-gradient(85deg,#ccbaa1 0 2px,#d8c9b7 2px 4px)}</style><section class=\"s41\"><h1>Edge latency</h1><strong>38 ms</strong><svg viewBox=\"0 0 320 70\" role=\"img\" aria-label=\"Peak 96 ms, now 38\"><polyline points=\"0,60 40,54 70,56 108,10 126,34 150,48 220,53 270,42 320,50\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"3\"/></svg><details><summary>Show peak</summary>96 ms at 14:32 UTC</details></section>"
+},
+{
+    "id": 42,
+    "name": "Mobile Adaptive",
+    "desc": "Stack list and detail on phones and split them on tablets. Restore selection and scroll on return.",
+    "app": "My trips",
+    "icon": "fa-solid fa-window-maximize",
+    "classes": "bg-[#F1F4FE] text-[#121D43] rounded-[16px]",
+    "tips": ["Stack list and detail on phones and split them on tablets", "Restore selection and scroll on return"],
+    "useCases": ["My trips"],
+    "html": "<style>.s42{background:#F1F4FE;color:#121D43;font:16px/1.55 system-ui;padding:clamp(18px,5vw,40px);border-radius:16px;width:100%;max-width:520px;text-align:left;overflow-wrap:anywhere;box-shadow:0 14px 36px #10203020}\n.s42 h1{font:inherit;font-size:1.45em;margin:0 0 24px}.s42 strong{display:block;font-size:2em;line-height:1.2;margin:12px 0}.s42 article,.s42 pre{padding:14px 0;border-top:1px solid currentColor;display:flex;justify-content:space-between;flex-wrap:wrap;white-space:pre-wrap}.s42 summary{cursor:pointer;padding:12px 16px;background:#294BBC;color:#F1F4FE;border-radius:16px;margin:24px 0 12px;font-weight:600}.s42 :focus-visible{outline:3px solid #121D43;outline-offset:4px}.s42 svg,.s42 meter{width:100%;display:block}.s42 .disc{width:120px;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(#102336 0 4px,#536884 5px 6px);border:12px solid #ffffff40}.s42 .swatch{height:100px;background:repeating-linear-gradient(85deg,#ccbaa1 0 2px,#d8c9b7 2px 4px)}</style><section class=\"s42\"><h1>My trips</h1><article>Lisbon <b>08:15</b></article><article>Porto <b>11:02</b></article><details><summary>Ticket details</summary>Coach 4 · Seat 12A</details></section>"
+},
+{
+    "id": 43,
+    "name": "Accessibility First",
+    "desc": "Provide a skip link and visible field labels. Link errors to controls and preserve reading order at high zoom.",
+    "app": "Reading preferences",
+    "icon": "fa-solid fa-window-maximize",
+    "classes": "bg-[#FFFFFF] text-[#111111] rounded-[4px]",
+    "tips": ["Provide a skip link and visible field labels", "Link errors to controls and preserve reading order at high zoom"],
+    "useCases": ["Reading preferences"],
+    "html": "<style>.s43{background:#FFFFFF;color:#111111;font:18px/1.55 system-ui;padding:clamp(18px,5vw,40px);border-radius:4px;width:100%;max-width:520px;text-align:left;overflow-wrap:anywhere;box-shadow:0 14px 36px #10203020}\n.s43 h1{font:inherit;font-size:1.45em;margin:0 0 24px}.s43 strong{display:block;font-size:2em;line-height:1.2;margin:12px 0}.s43 article,.s43 pre{padding:14px 0;border-top:1px solid currentColor;display:flex;justify-content:space-between;flex-wrap:wrap;white-space:pre-wrap}.s43 summary{cursor:pointer;padding:12px 16px;background:#003EAD;color:#FFFFFF;border-radius:4px;margin:24px 0 12px;font-weight:600}.s43 :focus-visible{outline:3px solid #111111;outline-offset:4px}.s43 svg,.s43 meter{width:100%;display:block}.s43 .disc{width:120px;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(#102336 0 4px,#536884 5px 6px);border:12px solid #ffffff40}.s43 .swatch{height:100px;background:repeating-linear-gradient(85deg,#ccbaa1 0 2px,#d8c9b7 2px 4px)}</style><section class=\"s43\"><h1>Reading preferences</h1><label><input type=\"checkbox\" onchange=\"this.closest('section').style.fontSize=this.checked?'1.4em':'1em'\"> Large text</label><p>Next appointment on Friday.</p><details><summary>Appointment time</summary>Friday at 10:30 AM</details></section>"
+}
         ];
 
         let activeStyle = designStyles[0];
 
         // INITIALIZE ON PAGE LOAD
         window.onload = function() {
+            const picker = document.getElementById("mobileStyle");
+            for (const item of designStyles) picker.add(new Option(item.name, item.id));
             renderSidebar();
             selectStyle(1);
             generateMatrix();
@@ -2826,7 +2959,7 @@ Generate code utilizing Tailwind CSS.</textarea>
             document.getElementById('labelPadding').innerText = `${padding}px`;
 
             // Apply CSS variables to the HTML element
-            const previewEl = document.querySelector('#demoContainer > div');
+            const previewEl = document.querySelector('#demoContainer > :is(div,section)');
             if (previewEl) {
                 previewEl.style.setProperty('--custom-radius', `${radius}px`);
                 previewEl.style.setProperty('--custom-padding', `${padding}px`);
@@ -2844,9 +2977,10 @@ Generate code utilizing Tailwind CSS.</textarea>
                 'cyan-400': '#22d3ee',
                 'amber-500': '#f59e0b'
             };
-            const previewEl = document.querySelector('#demoContainer > div');
+            const previewEl = document.querySelector('#demoContainer > :is(div,section)');
             if (previewEl) {
                 previewEl.style.setProperty('--accent-color', colors[colorName]);
+                previewEl.style.setProperty('--accent-text', colorName === 'indigo-600' ? '#fff' : '#111');
             }
             logEvent(`Accent color changed: ${colorName}`);
             generateMdRules();
@@ -2910,6 +3044,7 @@ Generate code utilizing Tailwind CSS.</textarea>
         function selectStyle(id) {
             activeStyle = designStyles.find(s => s.id === id);
             if (!activeStyle) return;
+            document.getElementById("mobileStyle").value = id;
 
             // Update the active item in the sidebar
             designStyles.forEach(s => {
@@ -2970,6 +3105,7 @@ Generate code utilizing Tailwind CSS.</textarea>
         // FUNCTION THAT DYNAMICALLY GENERATES THE MD RULE FILE
         function generateMdRules() {
             if (!activeStyle) return;
+
 
             const radius = document.getElementById('inputRadius')?.value || '12';
             const padding = document.getElementById('inputPadding')?.value || '20';

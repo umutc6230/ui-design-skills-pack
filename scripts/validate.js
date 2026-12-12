@@ -19,8 +19,18 @@ const skills = fs.readdirSync(skillsDir, { withFileTypes: true })
   .map((entry) => entry.name)
   .sort();
 
-if (skills.length !== 33) {
-  fail(`expected 33 skills, found ${skills.length}`);
+if (!skills.length) fail("empty skill catalog");
+for (const page of ["README.md", "index.html", "playground.html"]) {
+  const content = fs.readFileSync(path.join(root,page), "utf8");
+  if (!content.includes(skills.length + " ")) fail("stale count in " + page);
+  for (const skill of skills) {
+    const id = Number(skill.split("-")[0]);
+    const expected = page === "index.html" ? JSON.stringify(skill.slice(3)) :
+      page === "README.md" ? skill + "-register.html" : null;
+    if (expected ? !content.includes(expected) : !new RegExp('"?id"?: *'+id+',').test(content)) {
+      fail("missing " + skill + " in " + page);
+    }
+  }
 }
 
 const requiredSections = [
@@ -62,6 +72,7 @@ for (const skill of skills) {
   if (!/^description:\s+.+/m.test(text)) {
     fail(`${skill} is missing frontmatter description`);
   }
+  if (!text.includes("prefers-reduced-motion")) fail(skill + " lacks motion guidance");
   for (const heading of requiredSections) {
     if (!text.includes(heading)) {
       fail(`${skill} is missing section "${heading}"`);
@@ -134,6 +145,7 @@ if (!fs.existsSync(allSkillsPath)) {
   fail("missing ALL_SKILLS.md");
 } else {
   const allSkillsText = fs.readFileSync(allSkillsPath, "utf8");
+  if (allSkillsText.replace(/\r\n/g,"\n") !== require("./sync-all-skills").replace(/\r\n/g,"\n")) fail("Run node scripts/sync-all-skills.js");
   for (const skill of skills) {
     const num = skill.slice(0, 2);
     if (!allSkillsText.includes(`Skill ${num}`)) {

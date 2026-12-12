@@ -1,6 +1,6 @@
 # Desktop UI Design Skills Pack - All Skills
 
-This file bundles all 33 skills from `./skills/` into a single Markdown document for context-only AI workflows.
+This file bundles all 43 skills from `./skills/` into a single Markdown document for context-only AI workflows.
 
 Generated automatically by `node scripts/sync-all-skills.js`.
 
@@ -193,6 +193,13 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 02 — Dark Developer UI
@@ -382,6 +389,13 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Bileşen durumları eksik değil.
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
 
 ---
 
@@ -574,6 +588,13 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 04 — Command Palette UI
@@ -764,6 +785,13 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Bileşen durumları eksik değil.
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
 
 ---
 
@@ -956,6 +984,13 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 06 — Neumorphism UI
@@ -1145,6 +1180,13 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Bileşen durumları eksik değil.
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
 
 ---
 
@@ -1338,6 +1380,13 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 08 — Split Panel Workspace
@@ -1528,6 +1577,13 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Bileşen durumları eksik değil.
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
 
 ---
 
@@ -1721,6 +1777,13 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 10 — Terminal + GUI Hybrid
@@ -1912,6 +1975,13 @@ Tasarımı gerçek bir masaüstü uygulaması gibi üret. Bileşenleri token tab
 - Renk, spacing, radius ve shadow sistemi tutarlı.
 - Tasarım hem 1366×768 hem de 1920×1080 masaüstü çözünürlükte bozulmuyor.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 11 - Floating Tool Window
@@ -2087,6 +2157,13 @@ Floating Tool Window stilinde kompakt bir masaustu arac penceresi tasarla. 280-3
 - Icon-only aksiyonlarda tooltip/accessibility dusunulmus.
 - 1366x768 ekranda pencere ana icerigi gereksiz kapatmiyor.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 12 - Workspace UI
@@ -2260,6 +2337,13 @@ Workspace UI stilinde yogun bir masaustu calisma alani tasarla. Solda activity r
 - Klavye/focus akisi workbench icinde kesintisiz.
 - 1366x768 ve 1920x1080 masaustu ekranlarda yogunluk bozulmuyor.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 13 - Settings-First UI
@@ -2423,6 +2507,13 @@ Settings-First UI stilinde bir API/model ayar paneli tasarla. Sol kategori navig
 - Inline validation ve sticky save bar var.
 - Hata, basari, warning ve unsaved state gorunuyor.
 - Klavye navigasyonu ve focus state eksik degil.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
 
 ---
 
@@ -2591,6 +2682,13 @@ Data Table Admin UI stilinde yogun bir admin liste ekrani tasarla. Ust toolbar, 
 - Empty/loading/error durumlari var.
 - Dar pencerede tablo yatay scroll veya kart listeye donusebiliyor.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 15 - AI Chat + Tool Panel UI
@@ -2757,6 +2855,13 @@ AI Chat + Tool Panel UI stilinde iki panelli bir masaustu arayuzu tasarla. Solda
 - Composer sticky ve klavye davranisi net.
 - Export/copy/download aksiyonlari gorunur.
 - Dar pencerede sag panel davranisi tanimli.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
 
 ---
 
@@ -2932,6 +3037,13 @@ Classic Windows Form UI stilinde retro bir masaustu ayar/dialog penceresi tasarl
 - Klavye/focus davranisi klasik masaustu beklentisine uygun.
 - Modern blur/gradient/dekoratif kart dili kullanilmamis.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 17 - Cyberpunk HUD UI
@@ -3102,6 +3214,13 @@ Cyberpunk HUD UI stilinde siyah zeminli, cyan neon border'li, keskin koseli bir 
 - Animasyon ve glow metin okunabilirligini bozmuyor.
 - Kritik aksiyonlar onayli.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 18 - Neo-Brutalism UI
@@ -3262,6 +3381,13 @@ Neo-Brutalism UI stilinde kalin siyah border'li, sert offset shadow'lu, pastel r
 - Form kontrolleri, kartlar ve butonlar ayni gorsel dile sahip.
 - Focus/error/disabled durumlari eksik degil.
 - Stil cesur ama okunabilir.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
 
 ---
 
@@ -3430,6 +3556,13 @@ Claymorphism UI stilinde pastel renkli, buyuk radiuslu ve ic/dis yumusak golgeli
 - Form kontrolleri ve butonlar ayni radius/golge diline sahip.
 - Focus, error, disabled ve loading durumlari tanimli.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 20 - Liquid Glass macOS UI
@@ -3583,6 +3716,13 @@ Liquid Glass macOS UI stilinde çapraz platform bir masaüstü uygulama penceres
 - Metin kontrastı hem açık hem koyu temada WCAG AA standardını karşılıyor.
 - Reduce-transparency yedek stili tanımlı.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 21 - Bento Grid Dashboard
@@ -3733,6 +3873,13 @@ Bento Grid Dashboard stilinde 12 sütunlu asimetrik bir masaüstü özet ekranı
 - Sayısal metrikler `tabular-nums` ile hizalanmış.
 - Küçük ekranlarda taşma olmadan akıcı şekilde yeniden diziliyor.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 22 - Swiss Editorial UI
@@ -3882,6 +4029,13 @@ Swiss Editorial UI stilinde bir doküman ve yayın yönetim masaüstü ekranı t
 - Vurgu rengi kontrollü ve seyrek kullanılmış.
 - Form kontrolleri ve butonlar keskin, temiz ve tutarlı.
 - WCAG AA kontrast ve klavye odak kuralları eksiksiz.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
 
 ---
 
@@ -4039,6 +4193,13 @@ Material 3 Expressive UI stilinde bir masaüstü görev/üretkenlik uygulaması 
 - Hover/active state-layer ve focus-visible durumları çalışıyor.
 - Kontrast tüm tonal kombinasyonlarda WCAG AA üzerinde.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 24 - Linear Precision Dark UI
@@ -4190,6 +4351,13 @@ Linear Precision Dark UI stilinde klavye öncelikli bir masaüstü görev/issue 
 - Kayıt ID'leri ve kısayol rozetleri monospace ile tutarlı.
 - Vurgu rengi yalnızca birincil aksiyon ve odak durumunda öne çıkıyor.
 - Klavye ve fare etkileşimleri anlık ve tutarlı.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
 
 ---
 
@@ -4345,6 +4513,13 @@ Node-Based Graph Editor stilinde bir AI iş akışı masaüstü editörü tasarl
 - Noktalı tuval, yüzen toolbar ve minimap dengeli yerleşmiş.
 - Tuvalde taşma ve karmaşa olmadan düğümler okunaklı.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 26 - Timeline & DAW Editor
@@ -4497,6 +4672,13 @@ Timeline & DAW Editor stilinde çok kanallı bir medya/ses zaman çizelgesi masa
 - Klip türleri tutarlı renk + etiketle ayrışıyor.
 - Nötr koyu stüdyo paleti uzun çalışmada göz yormuyor.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 27 - Infinite Canvas + Inspector
@@ -4647,6 +4829,13 @@ Infinite Canvas + Inspector stilinde Figma benzeri bir masaüstü tasarım arac�
 - Kabuk rengi nötr; seçim mavisi ve hizalama kılavuzları net.
 - Araçlar kısayol ipuçları ve aktif durum göstergesiyle çalışıyor.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 28 - Master-Detail 3-Pane UI
@@ -4795,6 +4984,13 @@ Master-Detail 3-Pane UI stilinde bir masaüstü e-posta/not istemcisi tasarla. S
 - Detay üst aksiyon çubuğu sabit ve erişilebilir.
 - Liste filtreleme ve öğe seçimi anında detay panelini güncelliyor.
 - Dar ekranlarda sol sütun katlanabiliyor, yatay taşma oluşmuyor.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
 
 ---
 
@@ -4948,6 +5144,13 @@ Dense Telemetry Terminal stilinde Bloomberg/Grafana benzeri yüksek yoğunluklu 
 - Pause Stream ve Stale/Disconnected durumları düşünülmüş.
 - Sıfır gereksiz süsleme; yüksek kontrastlı ve anlık taranabilir.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 30 - Tactile Hardware UI
@@ -5099,6 +5302,13 @@ Tactile Hardware UI (Teenage Engineering / Braun) stilinde bir masaüstü ses/pa
 - Tüm kontroller sıkı bir endüstriyel ızgaraya hizalı.
 - Teknik etiketler okunaklı ve erişilebilir.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 31 - E-Ink Paper Focus UI
@@ -5243,6 +5453,13 @@ E-Ink Paper Focus UI stilinde dikkat dağıtmayan bir okuma ve yazma masaüstü 
 - Aktif/seçili durumlar ters mürekkep kontrastıyla net anlaşılıyor.
 - Arayüz uzun okuma ve yazmada göz yormuyor.
 - Klavye odağı ve boş/hata durumları aynı monokrom dille çözülmüş.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
 
 ---
 
@@ -5393,6 +5610,13 @@ Technical Blueprint CAD UI stilinde bir mühendislik şema ve parametre masaüst
 - Cyberpunk neon karmaşasına kaymadan mühendislik netliği korunmuş.
 - Metin ve çizgi kontrastı WCAG AA gereksinimlerini karşılıyor.
 
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
 ---
 
 # Skill 33 - Retro Pixel OS UI
@@ -5539,3 +5763,750 @@ Retro Pixel OS UI (Classic Macintosh System 7 / 1-bit OS) stilinde nostaljik bir
 - Uzun metinler okunaklı, piksel estetiği başlık ve kontrollerde dengeli.
 - Win98 3D bevel veya Neo-Brutalism ile karışmadan özgün 1-bit OS kimliği korunmuş.
 - Kontrast WCAG AAA düzeyinde ve odak/hata durumları tam.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
+---
+
+# Skill 34 - Neo Industrial
+
+## Amaç
+Line B / Pressure örneğindeki temel işi merkeze al. Basınç göstergesini birimiyle hizala. Eşik aşımını metinle bildir, eski ölçümü canlı gösterme.
+
+## Ne zaman kullanılmalı?
+Fabrika, makine, scada, plant controls. Kullanıcının mevcut tasarım sistemiyle çakışıyorsa yalnız ilgili bileşeni uyarla.
+
+## Görsel kimlik
+monospace yazı, 2px köşe ve #181B1C zemin. Ana eylem: Show limits.
+
+## Renk paleti
+- #181B1C canvas
+- #FFC354 accent
+- #F5F4EC text
+
+### Renk kullanım kuralları
+Vurgu üzerinde zemin rengini kullan. Hata durumunu ikon ve metinle de belirt.
+
+## Tipografi
+monospace, sistem yedekli. Metin büyütmeyi engelleme.
+
+### Hiyerarşi
+Başlık 28/34, içerik 16/26, etiket 14/20. Sayılarda eş genişlik.
+
+## Yerleşim sistemi
+Basınç göstergesini birimiyle hizala. Eşik aşımını metinle bildir, eski ölçümü canlı gösterme.
+
+### Responsive masaüstü davranışı
+1024px altında yardımcı bölmeyi çekmeceye taşı. 640px altında tek sütun ve 16px kenar kullan.
+
+## Bileşenler
+Başlık, Line B / Pressure görünümü, Show limits kontrolü ve ayrıntı alanı.
+
+### Bileşen üretim kuralları
+Ayrıntı açıldığında açık durumunu bildir. Kapanınca odağı tetikleyiciye döndür.
+
+### Spacing standardı
+4px temel birim, 8px öğe arası, 16px grup içi, 24px bölüm arası.
+
+## Etkileşim kuralları
+default metin, hover alt çizgi, active dolgu, focus 3px halka, disabled gerekçe.
+loading sırasında tekrar çalıştırmayı önle. empty için ilk adım, error için tekrar dene sun.
+
+## Yap
+Basınç göstergesini birimiyle hizala. Uzun içerikte başlığı ve işlemleri erişilebilir tut.
+
+## Yapma
+Gecikmiş ölçümü güncel değer gibi gösterme.
+
+## Derinleştirme kontrol listesi
+- Show limits işlemini yalnız klavyeyle açıp kapat.
+- Working range 4 to 8 bar yerine uzun bir çeviri ve eksik veri dene.
+
+## Uygulama iskeleti önerisi
+Theme → Neo IndustrialView → DetailDisclosure. Veriyi ayrı bir adaptörden al.
+Web CSS değişkenleri, WPF kaynak sözlüğü, Qt palet veya WinForms token sınıfı kullan.
+
+## AI üretim promptu
+Build a Neo Industrial interface for Line B / Pressure. Implement "Show limits" with a keyboard-accessible disclosure showing "Working range 4 to 8 bar". Preserve the host theme and navigation.
+
+## Kabul kriterleri
+- Show limits açıldığında Working range 4 to 8 bar görünür, kapatıldığında gizlenir.
+- 390px ve 1280px genişlikte ana eylem görünür kalır.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
+---
+
+# Skill 35 - AI Agent Workspace
+
+## Amaç
+Review queue örneğindeki temel işi merkeze al. Görev kuyruğunu solda, seçili ajanın araç çağrılarını sağda tut. İzin beklerken akışı durdur ve iptali sun.
+
+## Ne zaman kullanılmalı?
+Çoklu ajan, multi-agent, orchestration. Kullanıcının mevcut tasarım sistemiyle çakışıyorsa yalnız ilgili bileşeni uyarla.
+
+## Görsel kimlik
+system-ui yazı, 10px köşe ve #111825 zemin. Ana eylem: Review request.
+
+## Renk paleti
+- #111825 canvas
+- #88D7FF accent
+- #F2F6FF text
+
+### Renk kullanım kuralları
+Vurgu üzerinde zemin rengini kullan. Hata durumunu ikon ve metinle de belirt.
+
+## Tipografi
+system-ui, sistem yedekli. Metin büyütmeyi engelleme.
+
+### Hiyerarşi
+Başlık 28/34, içerik 16/26, etiket 14/20. Sayılarda eş genişlik.
+
+## Yerleşim sistemi
+Görev kuyruğunu solda, seçili ajanın araç çağrılarını sağda tut. İzin beklerken akışı durdur ve iptali sun.
+
+### Responsive masaüstü davranışı
+1024px altında yardımcı bölmeyi çekmeceye taşı. 640px altında tek sütun ve 16px kenar kullan.
+
+## Bileşenler
+Başlık, Review queue görünümü, Review request kontrolü ve ayrıntı alanı.
+
+### Bileşen üretim kuralları
+Ayrıntı açıldığında açık durumunu bildir. Kapanınca odağı tetikleyiciye döndür.
+
+### Spacing standardı
+4px temel birim, 8px öğe arası, 16px grup içi, 24px bölüm arası.
+
+## Etkileşim kuralları
+default metin, hover alt çizgi, active dolgu, focus 3px halka, disabled gerekçe.
+loading sırasında tekrar çalıştırmayı önle. empty için ilk adım, error için tekrar dene sun.
+
+## Yap
+Görev kuyruğunu solda, seçili ajanın araç çağrılarını sağda tut. Uzun içerikte başlığı ve işlemleri erişilebilir tut.
+
+## Yapma
+Kullanıcı izni gerektiren bir çağrıyı kendiliğinden başlatma.
+
+## Derinleştirme kontrol listesi
+- Review request işlemini yalnız klavyeyle açıp kapat.
+- Reviewer needs read access to src/ yerine uzun bir çeviri ve eksik veri dene.
+
+## Uygulama iskeleti önerisi
+Theme → AI Agent WorkspaceView → DetailDisclosure. Veriyi ayrı bir adaptörden al.
+Web CSS değişkenleri, WPF kaynak sözlüğü, Qt palet veya WinForms token sınıfı kullan.
+
+## AI üretim promptu
+Build a AI Agent Workspace interface for Review queue. Implement "Review request" with a keyboard-accessible disclosure showing "Reviewer needs read access to src/". Preserve the host theme and navigation.
+
+## Kabul kriterleri
+- Review request açıldığında Reviewer needs read access to src/ görünür, kapatıldığında gizlenir.
+- 390px ve 1280px genişlikte ana eylem görünür kalır.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
+---
+
+# Skill 36 - Spatial UI
+
+## Amaç
+Listening room örneğindeki temel işi merkeze al. Öndeki panelin odak sırasını koru. Derinliği örtüşme ve gölgeyle anlat, bulanıklık kapalıyken opak yüzeye geç.
+
+## Ne zaman kullanılmalı?
+Uzamsal, visionOS, spatial computing. Kullanıcının mevcut tasarım sistemiyle çakışıyorsa yalnız ilgili bileşeni uyarla.
+
+## Görsel kimlik
+system-ui yazı, 32px köşe ve #20334B zemin. Ana eylem: Track details.
+
+## Renk paleti
+- #20334B canvas
+- #C4DBFF accent
+- #FFFFFF text
+
+### Renk kullanım kuralları
+Vurgu üzerinde zemin rengini kullan. Hata durumunu ikon ve metinle de belirt.
+
+## Tipografi
+system-ui, sistem yedekli. Metin büyütmeyi engelleme.
+
+### Hiyerarşi
+Başlık 28/34, içerik 16/26, etiket 14/20. Sayılarda eş genişlik.
+
+## Yerleşim sistemi
+Öndeki panelin odak sırasını koru. Derinliği örtüşme ve gölgeyle anlat, bulanıklık kapalıyken opak yüzeye geç.
+
+### Responsive masaüstü davranışı
+1024px altında yardımcı bölmeyi çekmeceye taşı. 640px altında tek sütun ve 16px kenar kullan.
+
+## Bileşenler
+Başlık, Listening room görünümü, Track details kontrolü ve ayrıntı alanı.
+
+### Bileşen üretim kuralları
+Ayrıntı açıldığında açık durumunu bildir. Kapanınca odağı tetikleyiciye döndür.
+
+### Spacing standardı
+4px temel birim, 8px öğe arası, 16px grup içi, 24px bölüm arası.
+
+## Etkileşim kuralları
+default metin, hover alt çizgi, active dolgu, focus 3px halka, disabled gerekçe.
+loading sırasında tekrar çalıştırmayı önle. empty için ilk adım, error için tekrar dene sun.
+
+## Yap
+Öndeki panelin odak sırasını koru. Uzun içerikte başlığı ve işlemleri erişilebilir tut.
+
+## Yapma
+Odaklanılan kontrolü arkadaki yüzeyde bırakma.
+
+## Derinleştirme kontrol listesi
+- Track details işlemini yalnız klavyeyle açıp kapat.
+- Piano · 4 min 12 sec yerine uzun bir çeviri ve eksik veri dene.
+
+## Uygulama iskeleti önerisi
+Theme → Spatial UIView → DetailDisclosure. Veriyi ayrı bir adaptörden al.
+Web CSS değişkenleri, WPF kaynak sözlüğü, Qt palet veya WinForms token sınıfı kullan.
+
+## AI üretim promptu
+Build a Spatial UI interface for Listening room. Implement "Track details" with a keyboard-accessible disclosure showing "Piano · 4 min 12 sec". Preserve the host theme and navigation.
+
+## Kabul kriterleri
+- Track details açıldığında Piano · 4 min 12 sec görünür, kapatıldığında gizlenir.
+- 390px ve 1280px genişlikte ana eylem görünür kalır.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
+---
+
+# Skill 37 - Warm Organic
+
+## Amaç
+Garden notes örneğindeki temel işi merkeze al. Okuma sütununu 62 karakterle sınırla. Zeytin tonunu yalnız seçime ayır, tarih başlığını kayıtla birlikte taşı.
+
+## Ne zaman kullanılmalı?
+Doğa, günlük, wellness, journal. Kullanıcının mevcut tasarım sistemiyle çakışıyorsa yalnız ilgili bileşeni uyarla.
+
+## Görsel kimlik
+Georgia yazı, 24px köşe ve #F6EFDB zemin. Ana eylem: Read entry.
+
+## Renk paleti
+- #F6EFDB canvas
+- #385939 accent
+- #302C1F text
+
+### Renk kullanım kuralları
+Vurgu üzerinde zemin rengini kullan. Hata durumunu ikon ve metinle de belirt.
+
+## Tipografi
+Georgia, sistem yedekli. Metin büyütmeyi engelleme.
+
+### Hiyerarşi
+Başlık 28/34, içerik 16/26, etiket 14/20. Sayılarda eş genişlik.
+
+## Yerleşim sistemi
+Okuma sütununu 62 karakterle sınırla. Zeytin tonunu yalnız seçime ayır, tarih başlığını kayıtla birlikte taşı.
+
+### Responsive masaüstü davranışı
+1024px altında yardımcı bölmeyi çekmeceye taşı. 640px altında tek sütun ve 16px kenar kullan.
+
+## Bileşenler
+Başlık, Garden notes görünümü, Read entry kontrolü ve ayrıntı alanı.
+
+### Bileşen üretim kuralları
+Ayrıntı açıldığında açık durumunu bildir. Kapanınca odağı tetikleyiciye döndür.
+
+### Spacing standardı
+4px temel birim, 8px öğe arası, 16px grup içi, 24px bölüm arası.
+
+## Etkileşim kuralları
+default metin, hover alt çizgi, active dolgu, focus 3px halka, disabled gerekçe.
+loading sırasında tekrar çalıştırmayı önle. empty için ilk adım, error için tekrar dene sun.
+
+## Yap
+Okuma sütununu 62 karakterle sınırla. Uzun içerikte başlığı ve işlemleri erişilebilir tut.
+
+## Yapma
+Gövde metninin arkasında dokulu desen kullanma.
+
+## Derinleştirme kontrol listesi
+- Read entry işlemini yalnız klavyeyle açıp kapat.
+- Rotate the pot on Sunday for even light. yerine uzun bir çeviri ve eksik veri dene.
+
+## Uygulama iskeleti önerisi
+Theme → Warm OrganicView → DetailDisclosure. Veriyi ayrı bir adaptörden al.
+Web CSS değişkenleri, WPF kaynak sözlüğü, Qt palet veya WinForms token sınıfı kullan.
+
+## AI üretim promptu
+Build a Warm Organic interface for Garden notes. Implement "Read entry" with a keyboard-accessible disclosure showing "Rotate the pot on Sunday for even light.". Preserve the host theme and navigation.
+
+## Kabul kriterleri
+- Read entry açıldığında Rotate the pot on Sunday for even light. görünür, kapatıldığında gizlenir.
+- 390px ve 1280px genişlikte ana eylem görünür kalır.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
+---
+
+# Skill 38 - Luxury Editorial
+
+## Amaç
+Atelier Nord örneğindeki temel işi merkeze al. Ürün adını geniş serif başlıkla öne çıkar. Fiyatı ve varyantı aynı bakış alanında tut, görsel yüklenmezse ölçüleri koru.
+
+## Ne zaman kullanılmalı?
+Moda, lüks, fashion, premium collection. Kullanıcının mevcut tasarım sistemiyle çakışıyorsa yalnız ilgili bileşeni uyarla.
+
+## Görsel kimlik
+Georgia yazı, 0px köşe ve #F9F6F0 zemin. Ana eylem: Fabric details.
+
+## Renk paleti
+- #F9F6F0 canvas
+- #72462E accent
+- #261F1A text
+
+### Renk kullanım kuralları
+Vurgu üzerinde zemin rengini kullan. Hata durumunu ikon ve metinle de belirt.
+
+## Tipografi
+Georgia, sistem yedekli. Metin büyütmeyi engelleme.
+
+### Hiyerarşi
+Başlık 28/34, içerik 16/26, etiket 14/20. Sayılarda eş genişlik.
+
+## Yerleşim sistemi
+Ürün adını geniş serif başlıkla öne çıkar. Fiyatı ve varyantı aynı bakış alanında tut, görsel yüklenmezse ölçüleri koru.
+
+### Responsive masaüstü davranışı
+1024px altında yardımcı bölmeyi çekmeceye taşı. 640px altında tek sütun ve 16px kenar kullan.
+
+## Bileşenler
+Başlık, Atelier Nord görünümü, Fabric details kontrolü ve ayrıntı alanı.
+
+### Bileşen üretim kuralları
+Ayrıntı açıldığında açık durumunu bildir. Kapanınca odağı tetikleyiciye döndür.
+
+### Spacing standardı
+4px temel birim, 8px öğe arası, 16px grup içi, 24px bölüm arası.
+
+## Etkileşim kuralları
+default metin, hover alt çizgi, active dolgu, focus 3px halka, disabled gerekçe.
+loading sırasında tekrar çalıştırmayı önle. empty için ilk adım, error için tekrar dene sun.
+
+## Yap
+Ürün adını geniş serif başlıkla öne çıkar. Uzun içerikte başlığı ve işlemleri erişilebilir tut.
+
+## Yapma
+Fiyat ve varyantı yalnız fareyle üzerine gelince gösterme.
+
+## Derinleştirme kontrol listesi
+- Fabric details işlemini yalnız klavyeyle açıp kapat.
+- 100% flax · 230 g/m² yerine uzun bir çeviri ve eksik veri dene.
+
+## Uygulama iskeleti önerisi
+Theme → Luxury EditorialView → DetailDisclosure. Veriyi ayrı bir adaptörden al.
+Web CSS değişkenleri, WPF kaynak sözlüğü, Qt palet veya WinForms token sınıfı kullan.
+
+## AI üretim promptu
+Build a Luxury Editorial interface for Atelier Nord. Implement "Fabric details" with a keyboard-accessible disclosure showing "100% flax · 230 g/m²". Preserve the host theme and navigation.
+
+## Kabul kriterleri
+- Fabric details açıldığında 100% flax · 230 g/m² görünür, kapatıldığında gizlenir.
+- 390px ve 1280px genişlikte ana eylem görünür kalır.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
+---
+
+# Skill 39 - IDE Workbench
+
+## Amaç
+src / theme.ts örneğindeki temel işi merkeze al. Dosya ağacı, editör ve tanı paneli arasında klavye geçişi sağla. Sekme kapanınca odağı son dosyaya döndür, kaydedilmemiş değişikliği koru.
+
+## Ne zaman kullanılmalı?
+Kod editörü, IDE, source code editor. Kullanıcının mevcut tasarım sistemiyle çakışıyorsa yalnız ilgili bileşeni uyarla.
+
+## Görsel kimlik
+monospace yazı, 4px köşe ve #191A23 zemin. Ana eylem: Show references.
+
+## Renk paleti
+- #191A23 canvas
+- #B7A3FF accent
+- #F4F3FF text
+
+### Renk kullanım kuralları
+Vurgu üzerinde zemin rengini kullan. Hata durumunu ikon ve metinle de belirt.
+
+## Tipografi
+monospace, sistem yedekli. Metin büyütmeyi engelleme.
+
+### Hiyerarşi
+Başlık 28/34, içerik 16/26, etiket 14/20. Sayılarda eş genişlik.
+
+## Yerleşim sistemi
+Dosya ağacı, editör ve tanı paneli arasında klavye geçişi sağla. Sekme kapanınca odağı son dosyaya döndür, kaydedilmemiş değişikliği koru.
+
+### Responsive masaüstü davranışı
+1024px altında yardımcı bölmeyi çekmeceye taşı. 640px altında tek sütun ve 16px kenar kullan.
+
+## Bileşenler
+Başlık, src / theme.ts görünümü, Show references kontrolü ve ayrıntı alanı.
+
+### Bileşen üretim kuralları
+Ayrıntı açıldığında açık durumunu bildir. Kapanınca odağı tetikleyiciye döndür.
+
+### Spacing standardı
+4px temel birim, 8px öğe arası, 16px grup içi, 24px bölüm arası.
+
+## Etkileşim kuralları
+default metin, hover alt çizgi, active dolgu, focus 3px halka, disabled gerekçe.
+loading sırasında tekrar çalıştırmayı önle. empty için ilk adım, error için tekrar dene sun.
+
+## Yap
+Dosya ağacı, editör ve tanı paneli arasında klavye geçişi sağla. Uzun içerikte başlığı ve işlemleri erişilebilir tut.
+
+## Yapma
+Dosya değiştirirken imleç konumunu sıfırlama.
+
+## Derinleştirme kontrol listesi
+- Show references işlemini yalnız klavyeyle açıp kapat.
+- layout.ts · line 18 yerine uzun bir çeviri ve eksik veri dene.
+
+## Uygulama iskeleti önerisi
+Theme → IDE WorkbenchView → DetailDisclosure. Veriyi ayrı bir adaptörden al.
+Web CSS değişkenleri, WPF kaynak sözlüğü, Qt palet veya WinForms token sınıfı kullan.
+
+## AI üretim promptu
+Build a IDE Workbench interface for src / theme.ts. Implement "Show references" with a keyboard-accessible disclosure showing "layout.ts · line 18". Preserve the host theme and navigation.
+
+## Kabul kriterleri
+- Show references açıldığında layout.ts · line 18 görünür, kapatıldığında gizlenir.
+- 390px ve 1280px genişlikte ana eylem görünür kalır.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
+---
+
+# Skill 40 - Geographic GIS
+
+## Amaç
+River survey örneğindeki temel işi merkeze al. Katman sırası ve koordinat sistemini görünür tut. Yakınlaştırmada ölçeği güncelle, seçili objeye listeden erişim ver.
+
+## Ne zaman kullanılmalı?
+Harita, coğrafi, GIS, mapping, watershed. Kullanıcının mevcut tasarım sistemiyle çakışıyorsa yalnız ilgili bileşeni uyarla.
+
+## Görsel kimlik
+system-ui yazı, 6px köşe ve #E5EFE3 zemin. Ana eylem: Inspect crossing.
+
+## Renk paleti
+- #E5EFE3 canvas
+- #154E46 accent
+- #102F2B text
+
+### Renk kullanım kuralları
+Vurgu üzerinde zemin rengini kullan. Hata durumunu ikon ve metinle de belirt.
+
+## Tipografi
+system-ui, sistem yedekli. Metin büyütmeyi engelleme.
+
+### Hiyerarşi
+Başlık 28/34, içerik 16/26, etiket 14/20. Sayılarda eş genişlik.
+
+## Yerleşim sistemi
+Katman sırası ve koordinat sistemini görünür tut. Yakınlaştırmada ölçeği güncelle, seçili objeye listeden erişim ver.
+
+### Responsive masaüstü davranışı
+1024px altında yardımcı bölmeyi çekmeceye taşı. 640px altında tek sütun ve 16px kenar kullan.
+
+## Bileşenler
+Başlık, River survey görünümü, Inspect crossing kontrolü ve ayrıntı alanı.
+
+### Bileşen üretim kuralları
+Ayrıntı açıldığında açık durumunu bildir. Kapanınca odağı tetikleyiciye döndür.
+
+### Spacing standardı
+4px temel birim, 8px öğe arası, 16px grup içi, 24px bölüm arası.
+
+## Etkileşim kuralları
+default metin, hover alt çizgi, active dolgu, focus 3px halka, disabled gerekçe.
+loading sırasında tekrar çalıştırmayı önle. empty için ilk adım, error için tekrar dene sun.
+
+## Yap
+Katman sırası ve koordinat sistemini görünür tut. Uzun içerikte başlığı ve işlemleri erişilebilir tut.
+
+## Yapma
+Koordinat sistemini belirtmeden konum kopyalama.
+
+## Derinleştirme kontrol listesi
+- Inspect crossing işlemini yalnız klavyeyle açıp kapat.
+- Site C · WGS 84 · 39.10 N, 39.22 E yerine uzun bir çeviri ve eksik veri dene.
+
+## Uygulama iskeleti önerisi
+Theme → Geographic GISView → DetailDisclosure. Veriyi ayrı bir adaptörden al.
+Web CSS değişkenleri, WPF kaynak sözlüğü, Qt palet veya WinForms token sınıfı kullan.
+
+## AI üretim promptu
+Build a Geographic GIS interface for River survey. Implement "Inspect crossing" with a keyboard-accessible disclosure showing "Site C · WGS 84 · 39.10 N, 39.22 E". Preserve the host theme and navigation.
+
+## Kabul kriterleri
+- Inspect crossing açıldığında Site C · WGS 84 · 39.10 N, 39.22 E görünür, kapatıldığında gizlenir.
+- 390px ve 1280px genişlikte ana eylem görünür kalır.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
+---
+
+# Skill 41 - Monitoring NOC
+
+## Amaç
+Edge latency örneğindeki temel işi merkeze al. Kesintileri şiddete ve başlangıca göre sırala. Yenileme sırasında satır odağını kaybetme, gecikmiş örnekte zaman damgasını göster.
+
+## Ne zaman kullanılmalı?
+Ağ operasyon, NOC, uptime, incident. Kullanıcının mevcut tasarım sistemiyle çakışıyorsa yalnız ilgili bileşeni uyarla.
+
+## Görsel kimlik
+monospace yazı, 2px köşe ve #071B21 zemin. Ana eylem: Show peak.
+
+## Renk paleti
+- #071B21 canvas
+- #66E6BB accent
+- #E5FCF7 text
+
+### Renk kullanım kuralları
+Vurgu üzerinde zemin rengini kullan. Hata durumunu ikon ve metinle de belirt.
+
+## Tipografi
+monospace, sistem yedekli. Metin büyütmeyi engelleme.
+
+### Hiyerarşi
+Başlık 28/34, içerik 16/26, etiket 14/20. Sayılarda eş genişlik.
+
+## Yerleşim sistemi
+Kesintileri şiddete ve başlangıca göre sırala. Yenileme sırasında satır odağını kaybetme, gecikmiş örnekte zaman damgasını göster.
+
+### Responsive masaüstü davranışı
+1024px altında yardımcı bölmeyi çekmeceye taşı. 640px altında tek sütun ve 16px kenar kullan.
+
+## Bileşenler
+Başlık, Edge latency görünümü, Show peak kontrolü ve ayrıntı alanı.
+
+### Bileşen üretim kuralları
+Ayrıntı açıldığında açık durumunu bildir. Kapanınca odağı tetikleyiciye döndür.
+
+### Spacing standardı
+4px temel birim, 8px öğe arası, 16px grup içi, 24px bölüm arası.
+
+## Etkileşim kuralları
+default metin, hover alt çizgi, active dolgu, focus 3px halka, disabled gerekçe.
+loading sırasında tekrar çalıştırmayı önle. empty için ilk adım, error için tekrar dene sun.
+
+## Yap
+Kesintileri şiddete ve başlangıca göre sırala. Uzun içerikte başlığı ve işlemleri erişilebilir tut.
+
+## Yapma
+Yenilemede kullanıcının incelediği satırı taşıma.
+
+## Derinleştirme kontrol listesi
+- Show peak işlemini yalnız klavyeyle açıp kapat.
+- 96 ms at 14:32 UTC yerine uzun bir çeviri ve eksik veri dene.
+
+## Uygulama iskeleti önerisi
+Theme → Monitoring NOCView → DetailDisclosure. Veriyi ayrı bir adaptörden al.
+Web CSS değişkenleri, WPF kaynak sözlüğü, Qt palet veya WinForms token sınıfı kullan.
+
+## AI üretim promptu
+Build a Monitoring NOC interface for Edge latency. Implement "Show peak" with a keyboard-accessible disclosure showing "96 ms at 14:32 UTC". Preserve the host theme and navigation.
+
+## Kabul kriterleri
+- Show peak açıldığında 96 ms at 14:32 UTC görünür, kapatıldığında gizlenir.
+- 390px ve 1280px genişlikte ana eylem görünür kalır.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
+---
+
+# Skill 42 - Mobile Adaptive
+
+## Amaç
+My trips örneğindeki temel işi merkeze al. Dar ekranda liste ve ayrıntıyı sırayla aç, tablette yan yana göster. Geri dönüşte kaydırmayı ve seçimi geri yükle.
+
+## Ne zaman kullanılmalı?
+Mobil, tablet, adaptive, phone. Kullanıcının mevcut tasarım sistemiyle çakışıyorsa yalnız ilgili bileşeni uyarla.
+
+## Görsel kimlik
+system-ui yazı, 16px köşe ve #F1F4FE zemin. Ana eylem: Ticket details.
+
+## Renk paleti
+- #F1F4FE canvas
+- #294BBC accent
+- #121D43 text
+
+### Renk kullanım kuralları
+Vurgu üzerinde zemin rengini kullan. Hata durumunu ikon ve metinle de belirt.
+
+## Tipografi
+system-ui, sistem yedekli. Metin büyütmeyi engelleme.
+
+### Hiyerarşi
+Başlık 28/34, içerik 16/26, etiket 14/20. Sayılarda eş genişlik.
+
+## Yerleşim sistemi
+Dar ekranda liste ve ayrıntıyı sırayla aç, tablette yan yana göster. Geri dönüşte kaydırmayı ve seçimi geri yükle.
+
+### Responsive masaüstü davranışı
+1024px altında yardımcı bölmeyi çekmeceye taşı. 640px altında tek sütun ve 16px kenar kullan.
+
+## Bileşenler
+Başlık, My trips görünümü, Ticket details kontrolü ve ayrıntı alanı.
+
+### Bileşen üretim kuralları
+Ayrıntı açıldığında açık durumunu bildir. Kapanınca odağı tetikleyiciye döndür.
+
+### Spacing standardı
+4px temel birim, 8px öğe arası, 16px grup içi, 24px bölüm arası.
+
+## Etkileşim kuralları
+default metin, hover alt çizgi, active dolgu, focus 3px halka, disabled gerekçe.
+loading sırasında tekrar çalıştırmayı önle. empty için ilk adım, error için tekrar dene sun.
+
+## Yap
+Dar ekranda liste ve ayrıntıyı sırayla aç, tablette yan yana göster. Uzun içerikte başlığı ve işlemleri erişilebilir tut.
+
+## Yapma
+Geri gezinmede filtreleri sıfırlama.
+
+## Derinleştirme kontrol listesi
+- Ticket details işlemini yalnız klavyeyle açıp kapat.
+- Coach 4 · Seat 12A yerine uzun bir çeviri ve eksik veri dene.
+
+## Uygulama iskeleti önerisi
+Theme → Mobile AdaptiveView → DetailDisclosure. Veriyi ayrı bir adaptörden al.
+Web CSS değişkenleri, WPF kaynak sözlüğü, Qt palet veya WinForms token sınıfı kullan.
+
+## AI üretim promptu
+Build a Mobile Adaptive interface for My trips. Implement "Ticket details" with a keyboard-accessible disclosure showing "Coach 4 · Seat 12A". Preserve the host theme and navigation.
+
+## Kabul kriterleri
+- Ticket details açıldığında Coach 4 · Seat 12A görünür, kapatıldığında gizlenir.
+- 390px ve 1280px genişlikte ana eylem görünür kalır.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
+
+---
+
+# Skill 43 - Accessibility First
+
+## Amaç
+Reading preferences örneğindeki temel işi merkeze al. İçeriğe atlama bağlantısı ve açık alan etiketleri sun. Hata özetini ilgili alana bağla, büyütmede okuma sırasını koru.
+
+## Ne zaman kullanılmalı?
+Erişilebilirlik, yüksek kontrast, screen reader, accessibility. Kullanıcının mevcut tasarım sistemiyle çakışıyorsa yalnız ilgili bileşeni uyarla.
+
+## Görsel kimlik
+system-ui yazı, 4px köşe ve #FFFFFF zemin. Ana eylem: Appointment time.
+
+## Renk paleti
+- #FFFFFF canvas
+- #003EAD accent
+- #111111 text
+
+### Renk kullanım kuralları
+Vurgu üzerinde zemin rengini kullan. Hata durumunu ikon ve metinle de belirt.
+
+## Tipografi
+system-ui, sistem yedekli. Metin büyütmeyi engelleme.
+
+### Hiyerarşi
+Başlık 28/34, içerik 18/26, etiket 14/20. Sayılarda eş genişlik.
+
+## Yerleşim sistemi
+İçeriğe atlama bağlantısı ve açık alan etiketleri sun. Hata özetini ilgili alana bağla, büyütmede okuma sırasını koru.
+
+### Responsive masaüstü davranışı
+1024px altında yardımcı bölmeyi çekmeceye taşı. 640px altında tek sütun ve 16px kenar kullan.
+
+## Bileşenler
+Başlık, Reading preferences görünümü, Appointment time kontrolü ve ayrıntı alanı.
+
+### Bileşen üretim kuralları
+Ayrıntı açıldığında açık durumunu bildir. Kapanınca odağı tetikleyiciye döndür.
+
+### Spacing standardı
+4px temel birim, 8px öğe arası, 16px grup içi, 24px bölüm arası.
+
+## Etkileşim kuralları
+default metin, hover alt çizgi, active dolgu, focus 3px halka, disabled gerekçe.
+loading sırasında tekrar çalıştırmayı önle. empty için ilk adım, error için tekrar dene sun.
+
+## Yap
+İçeriğe atlama bağlantısı ve açık alan etiketleri sun. Uzun içerikte başlığı ve işlemleri erişilebilir tut.
+
+## Yapma
+Form hatasını yalnız renk değişimiyle bildirme.
+
+## Derinleştirme kontrol listesi
+- Appointment time işlemini yalnız klavyeyle açıp kapat.
+- Friday at 10:30 AM yerine uzun bir çeviri ve eksik veri dene.
+
+## Uygulama iskeleti önerisi
+Theme → Accessibility FirstView → DetailDisclosure. Veriyi ayrı bir adaptörden al.
+Web CSS değişkenleri, WPF kaynak sözlüğü, Qt palet veya WinForms token sınıfı kullan.
+
+## AI üretim promptu
+Build a Accessibility First interface for Reading preferences. Implement "Appointment time" with a keyboard-accessible disclosure showing "Friday at 10:30 AM". Preserve the host theme and navigation.
+
+## Kabul kriterleri
+- Appointment time açıldığında Friday at 10:30 AM görünür, kapatıldığında gizlenir.
+- 390px ve 1280px genişlikte ana eylem görünür kalır.
+
+## Design review workflow
+- Read project design decisions first. Choose one primary workflow. If mixing styles, borrow only color and typography from the second. Preserve navigation, spacing and keyboard order.
+- Remove decorative counters, repeated subtitles, fake status dots and generic card grids. Keep real status, accessible labels and product credits.
+- Check normal text at 4.5:1, large text and essential controls at 3:1. Test Tab, Shift+Tab, Escape, visible focus, meaningful names, screen reader announcements and 200% zoom. Respect prefers-reduced-motion and native equivalents by removing nonessential motion.
+- Capture before and after with identical data, theme and viewport at 390x844 and 1440x900. Inspect clipping, overlap, alignment, empty, loading and error states. Report untested checks explicitly.
+- Score task completion, keyboard access, contrast, layout and feedback separately (0 broken, 1 partial, 2 verified). Attach evidence and fix blockers before rescoring. Record agreed tokens and decisions in the project design notes, excluding secrets and user data.
